@@ -1,34 +1,20 @@
 {
- "updated": "2026-11-27T18:07:44.633Z",
+ "updated": "2026-11-28T16:48:51.496Z",
  "day": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "picks": [
-   "35",
-   "48061",
-   "7317",
-   "250301",
-   "7884",
-   "240352",
-   "229327",
-   "110685",
-   "39028"
+   "245071",
+   "245702",
+   "183835",
+   "230859",
+   "81438",
+   "233653",
+   "45734",
+   "236482",
+   "195459"
   ]
  },
  "history": [
-  {
-   "date": "2026-10-28",
-   "picks": [
-    "249988",
-    "242594",
-    "183835",
-    "245702",
-    "210364",
-    "54012",
-    "230859",
-    "47810",
-    "237409"
-   ]
-  },
   {
    "date": "2026-10-29",
    "picks": [
@@ -448,9 +434,330 @@
     "110685",
     "39028"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "picks": [
+    "245071",
+    "245702",
+    "183835",
+    "230859",
+    "81438",
+    "233653",
+    "45734",
+    "236482",
+    "195459"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81452",
+   "title": "Saytouché",
+   "url": "https://fontsinuse.com/uses/81452/saytouche",
+   "date": "2026-11-28T10:22:58.000Z",
+   "author": "JulyType",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "65",
+     "name": "Adobe Caslon",
+     "url": "https://fontsinuse.com/typefaces/65/adobe-caslon",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/65/400/4/6b0aab83/adobe-caslon.png"
+    },
+    {
+     "id": "234166",
+     "name": "JT Peleton",
+     "url": "https://fontsinuse.com/typefaces/234166/jt-peleton",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13261/440/4/665d8cef/jt-peleton.png"
+    },
+    {
+     "id": "218787",
+     "name": "Saans",
+     "url": "https://fontsinuse.com/typefaces/218787/saans",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11662/440/4/64690846/saans.png"
+    },
+    {
+     "id": "4919",
+     "name": "Courier New",
+     "url": "https://fontsinuse.com/typefaces/4919/courier-new",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4919/400/4/6b0aab83/courier-new.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310366/upto-700xauto/6b0abc85/1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310368/upto-700xauto/6af448ac/3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310369/upto-700xauto/6af448ac/4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310370/upto-700xauto/6af448ad/JT%20Peleton%201080%20x%201350.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310371/upto-700xauto/6af448ad/JT%20Peleton%201080%20x%2013505.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310372/upto-700xauto/6af448ae/JT%20Peleton%201080%20x%2013506.jpeg"
+   ],
+   "excerpt": "Saytouché in Seoul has a new look for its website and packaging, designed by design agency MHTL , and set in JT Peleton Headline and Saans . Their logo is set in Adobe Caslon with a swash S ."
+  },
+  {
+   "id": "80293",
+   "title": "AGI Congress and Open Trieste 2022, “Together”",
+   "url": "https://fontsinuse.com/uses/80293/agi-congress-and-open-trieste-2022-together",
+   "date": "2026-11-28T10:12:22.000Z",
+   "author": "Alex Slobzheninov",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "250292",
+     "name": "Ft Together",
+     "url": "https://fontsinuse.com/typefaces/250292/ft-together",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19196/440/4/6ab3c4ce/ft-together.png"
+    },
+    {
+     "id": "195459",
+     "name": "FT Aktual",
+     "url": "https://fontsinuse.com/typefaces/195459/ft-aktual",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9963/440/4/628f88d7/ft-aktual.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/305/304754/upto-700xauto/6ab3c37b/652013043_17960006808066852_2715603700164146904_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304761/upto-700xauto/6b0aa91c/655001766_18098004391807451_1438639406497312952_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304748/upto-700xauto/6ab3c37b/658539013_18103978283493628_3713541719849577568_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304759/upto-700xauto/6ab3c695/662524512_18357355807232984_4573846943087606398_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304749/upto-700xauto/6ab3c695/655152462_18105461947852035_5222724737680278301_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304750/upto-700xauto/6ab3c691/656361429_18020297480814251_3335137806428369451_n.jpeg"
+   ],
+   "excerpt": "The Identity for the AGI Congress and AGI Open 2022 is set in FT Aktual designed by Alberto Moreu , and FT Together by Piero Di Biase . Both are distributed by Formula Type . The visual identity was designed by Piero Di Base and Studio Mut :"
+  },
+  {
+   "id": "80788",
+   "title": "Arketyp",
+   "url": "https://fontsinuse.com/uses/80788/arketyp",
+   "date": "2026-11-28T10:04:44.000Z",
+   "author": "Johannes Pejas (Kimera)",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "233306",
+     "name": "KMR Melange Grotesk",
+     "url": "https://fontsinuse.com/typefaces/233306/kmr-melange-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13077/440/4/65eaa85c/kmr-melange-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307171/upto-700xauto/6b0aa741/171025_FIU_Arketype_Melange4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307169/upto-700xauto/6ad23355/171025_FIU_Arketype_Melange2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307177/upto-700xauto/6ad232eb/171025_FIU_Arketype_Melange10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307176/upto-700xauto/6ad232eb/171025_FIU_Arketype_Melange9.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307175/upto-700xauto/6ad232ec/171025_FIU_Arketype_Melange8.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307179/upto-700xauto/6ad232e5/171025_FIU_Arketype_Melange12.jpeg"
+   ],
+   "excerpt": "Arketyp Group is the self proclaimed “Stockholm Music Authority” – bringing together several record labels, a recording studio, a record store (Stockholm’s best), a publishing house, and more. As pioneers in their field, they aim to seek out what others…"
+  },
+  {
+   "id": "67803",
+   "title": "La Tendresse Des Pierres by Marion Fayolle",
+   "url": "https://fontsinuse.com/uses/67803/la-tendresse-des-pierres-by-marion-fayolle",
+   "date": "2026-11-28T09:56:20.000Z",
+   "author": "Antoine Pazat",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "26133",
+     "name": "Preissig Antikva",
+     "url": "https://fontsinuse.com/typefaces/26133/preissig-antikva",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18970/440/4/6a73ae1c/preissig-antikva.png"
+    },
+    {
+     "id": "7385",
+     "name": "LL Brown",
+     "url": "https://fontsinuse.com/typefaces/7385/ll-brown",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/104/440/4/5788cfc4/ll-brown.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/256/255132/upto-700xauto/6b0aa5bd/fayolle_tendressepierres_couvok-901x1024.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312476/upto-700xauto/6b0aa59f/DSC_0019_2x.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312477/upto-700xauto/6b0aa5a2/page2_o.jpeg"
+   ],
+   "excerpt": "La Tendresse des Pierres is a comic book by French artist Marion Fayolle . It was published in 2013 by Editions Magnani ."
+  },
+  {
+   "id": "81407",
+   "title": "Tusitala Poche collection",
+   "url": "https://fontsinuse.com/uses/81407/tusitala-poche-collection",
+   "date": "2026-11-28T09:46:45.000Z",
+   "author": "Arthur Calame",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250692",
+     "name": "Pyrah",
+     "url": "https://fontsinuse.com/typefaces/250692/pyrah",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19609/440/4/6af4540e/pyrah.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310137/upto-700xauto/6af18e59/07_POCHE-COUV_Abonne-ligne-U.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310139/upto-700xauto/6af18eb1/TUSITALA_EDITIONS.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310348/upto-700xauto/6b0aa338/694656903_18175156300410238_4096750854992793513_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312478/upto-700xauto/6b0aa7d1/708015579_18360900979230315_3813060983885930245_n%20%281%29.webp"
+   ],
+   "excerpt": "The Tusitala Poche collection, with stories by Claude Aveline , was published by Tusitala in a design by Félicité Landrivon who combined Pyrah Medium with a monospaced serif similar to Century Schoolbook Monospace and ABC Synt Mono ."
+  },
+  {
+   "id": "81363",
+   "title": "Chocolate Mouth brand identity and packaging",
+   "url": "https://fontsinuse.com/uses/81363/chocolate-mouth-brand-identity-and-packaging",
+   "date": "2026-11-28T09:31:47.000Z",
+   "author": "Olha",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "249472",
+     "name": "Fatkat",
+     "url": "https://fontsinuse.com/typefaces/249472/fatkat",
+     "sample": "https://assets.fontsinuse.com/static/renders/395/249472/400/4/6b0a9f84/fatkat.png"
+    },
+    {
+     "id": "250688",
+     "name": "Graffiti City",
+     "url": "https://fontsinuse.com/typefaces/250688/graffiti-city",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19605/440/4/6af341f6/graffiti-city.png"
+    },
+    {
+     "id": "141695",
+     "name": "HVD Peace",
+     "url": "https://fontsinuse.com/typefaces/141695/hvd-peace",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7270/440/4/5f7c8ded/hvd-peace.png"
+    },
+    {
+     "id": "250689",
+     "name": "Broken 15",
+     "url": "https://fontsinuse.com/typefaces/250689/broken-15",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19604/440/4/6af33de3/broken-15.png"
+    },
+    {
+     "id": "250690",
+     "name": "Stora",
+     "url": "https://fontsinuse.com/typefaces/250690/stora",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19606/440/4/6af34335/stora.png"
+    },
+    {
+     "id": "233021",
+     "name": "Climate Crisis",
+     "url": "https://fontsinuse.com/typefaces/233021/climate-crisis",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16122/440/4/6a4e4d6c/climate-crisis.png"
+    },
+    {
+     "id": "45323",
+     "name": "Poppins",
+     "url": "https://fontsinuse.com/typefaces/45323/poppins",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
+    },
+    {
+     "id": "4983",
+     "name": "Impact",
+     "url": "https://fontsinuse.com/typefaces/4983/impact",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/4983/400/4/6b0a9f84/impact.png"
+    },
+    {
+     "id": "44993",
+     "name": "Ivystyle Tw",
+     "url": "https://fontsinuse.com/typefaces/44993/ivystyle-tw",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3530/440/4/58ef782c/ivystyle-tw.png"
+    },
+    {
+     "id": "87904",
+     "name": "Ballinger",
+     "url": "https://fontsinuse.com/typefaces/87904/ballinger",
+     "sample": "https://assets.fontsinuse.com/static/renders/74/87904/400/4/6b0a9f84/ballinger.png"
+    },
+    {
+     "id": "184605",
+     "name": "Impact Label",
+     "url": "https://fontsinuse.com/typefaces/184605/impact-label",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9637/440/4/621e1adf/impact-label.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309965/upto-700xauto/6aee83f8/chocolate-mouth-packaging-sotdesign-3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309967/upto-700xauto/6aee840e/chocolate-mouth-packaging-sotdesign-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309966/upto-700xauto/6aee840e/chocolate-mouth-packaging-sotdesign-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309968/upto-700xauto/6aee8404/chocolate-mouth-packaging-sotdesign-4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309969/upto-700xauto/6aee8406/chocolate-mouth-packaging-sotdesign-5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310320/upto-700xauto/6af34036/8-767x1024.webp"
+   ],
+   "excerpt": "Brand identity and packaging for Chocolate Mouth , a handmade chocolate brand from Austin, Texas. The brief was to get away from the quiet, gold-foil look of the chocolate aisle and give the boxes the personality of the city: loud, funny and a little offbeat."
+  },
+  {
+   "id": "69599",
+   "title": "Glavonja",
+   "url": "https://fontsinuse.com/uses/69599/glavonja",
+   "date": "2026-11-28T09:29:12.000Z",
+   "author": "JAF",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "21615",
+     "name": "Jaf Peacock",
+     "url": "https://fontsinuse.com/typefaces/21615/jaf-peacock",
+     "sample": "https://assets.fontsinuse.com/static/renders/57/21615/400/4/6b0a9ee9/jaf-peacock.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/306/305394/upto-700xauto/6b0a9eef/1080x1350_GLAVONJA_HR.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305397/upto-700xauto/6abebfe9/Group%201.png",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305398/upto-700xauto/6abebfe9/Screenshot%202026-10-01%20at%2022-03-19%201.png",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305395/upto-700xauto/6abebfe9/641149305_17962116150040828_6087083482334619669_n.jpeg"
+   ],
+   "excerpt": "The Croatian-Slovak family comedy film Glavonja features JAF Peacock throughout its visual identity, matching the playfulness of the imagery."
+  },
+  {
+   "id": "81458",
+   "title": "Playmaker Collection, “Polar Child”",
+   "url": "https://fontsinuse.com/uses/81458/playmaker-collection-polar-child",
+   "date": "2026-11-28T05:50:00.000Z",
+   "author": "Julian Grönberg",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "990",
+     "name": "Mesquite",
+     "url": "https://fontsinuse.com/typefaces/990/mesquite-adobe",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/990/400/4/6b0aa3f8/mesquite-adobe.png"
+    },
+    {
+     "id": "33695",
+     "name": "Nautica",
+     "url": "https://fontsinuse.com/typefaces/33695/nautica",
+     "sample": "https://assets.fontsinuse.com/static/renders/37/33695/400/4/6b0aa3f8/nautica.png"
+    },
+    {
+     "id": "7153",
+     "name": "Vivaldi",
+     "url": "https://fontsinuse.com/typefaces/7153/vivaldi",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/7153/400/4/6b0aa3f8/vivaldi.png"
+    },
+    {
+     "id": "5117",
+     "name": "Times New Roman",
+     "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b0aa3f8/times-new-roman.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310399/upto-700xauto/6af4689e/Frame%208272512.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310400/upto-700xauto/6af4689f/Frame%208272513.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310401/upto-700xauto/6af468a0/Frame%208272515.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310402/upto-700xauto/6af468a2/Frame%208272516.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310403/upto-700xauto/6af468a5/Frame%208272517.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310404/upto-700xauto/6af468a6/Frame%208272519.png"
+   ],
+   "excerpt": "For Finnish rap artist Costi ’s latest Playmaker drop, the creative direction introduces a new visual theme titled “Polar Child”, inspired by late-90s collegiate aesthetics and rugged northern landscapes. Combining bold college-inspired graphics, polar…"
+  },
   {
    "id": "81431",
    "title": "FREOCAST",
@@ -594,7 +901,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/311/310171/upto-700xauto/6af1e100/05.webp",
     "https://assets.fontsinuse.com/static/use-media-items/311/310172/upto-700xauto/6af1e100/07.webp"
    ],
-   "excerpt": "Published in December 2025, Cucina di Famiglia is a cooking book by Denny Imbroisy, designed by Juste Ciel and Benjamin Heuzé. Benjamin used Gaya Medium Upright and Italic for titles and some texts, Pitch and some parts are set in all caps Brother 1816 ."
+   "excerpt": "Published in December 2025, Cucina di Famiglia is a cooking book by Denny Imbroisi, designed by Justeciel and Benjamin Heuzé. Benjamin used Gaya Medium Upright and Italic for titles and some texts, Pitch and some parts are set in all caps Brother 1816 ."
   },
   {
    "id": "81414",
@@ -666,7 +973,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/311/310131/upto-700xauto/6af17948/hamish_childs_1727333092_3465443606872467976_3525384220.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/311/310130/upto-700xauto/6af1793e/hamish_childs_1727333092_3465443606880939816_3525384220.jpeg"
    ],
-   "excerpt": "Identity refresh for the talented architects of prau (Phil redmond). The business cards were masterfully printed by Jot Press , on extract shell 380gsm by GF Smith and finished with matt black foil embossing/debossing plus a matt foil on the back, applied…"
+   "excerpt": "Identity refresh for the talented architects of prau (Phil Redmond). The business cards were masterfully printed by Jot Press , on extract shell 380gsm by GF Smith and finished with matt black foil embossing/debossing plus a matt foil on the back, applied…"
   },
   {
    "id": "81382",
@@ -715,7 +1022,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/311/310037/upto-700xauto/6b093ac4/Artboard%203_optimized.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/311/310038/upto-700xauto/6aefba22/Artboard%204_optimized.jpeg"
    ],
-   "excerpt": "QUACK QUACK: Loud Fantasy is a self-initiated zine by Moscow-based designer Dima Nislin , self-published in April 2025 as a 16-page A5 booklet with a laminated cover. It is about everyday anxiety, paranoia, and exhaustion that gradually build up over time."
+   "excerpt": "QUACK QUACK: Loud Fantasy is a self-initiated zine by me, Moscow-based designer Dima Nislin , self-published in April 2025 as a 16-page A5 booklet with a laminated cover. It is about everyday anxiety, paranoia, and exhaustion that gradually build up over time."
   },
   {
    "id": "81394",
