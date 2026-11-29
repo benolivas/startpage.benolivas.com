@@ -1,34 +1,20 @@
 {
- "updated": "2026-11-28T16:48:51.496Z",
+ "updated": "2026-11-29T16:54:52.864Z",
  "day": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "picks": [
-   "245071",
-   "245702",
-   "183835",
-   "230859",
-   "81438",
-   "233653",
-   "45734",
-   "236482",
-   "195459"
+   "242594",
+   "210364",
+   "229542",
+   "245069",
+   "231307",
+   "250302",
+   "133120",
+   "250336",
+   "232874"
   ]
  },
  "history": [
-  {
-   "date": "2026-10-29",
-   "picks": [
-    "234417",
-    "250442",
-    "237400",
-    "82627",
-    "83214",
-    "239916",
-    "38883",
-    "4027",
-    "166536"
-   ]
-  },
   {
    "date": "2026-10-30",
    "picks": [
@@ -448,9 +434,363 @@
     "236482",
     "195459"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "picks": [
+    "242594",
+    "210364",
+    "229542",
+    "245069",
+    "231307",
+    "250302",
+    "133120",
+    "250336",
+    "232874"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "79113",
+   "title": "Alka-Seltzer International ad series",
+   "url": "https://fontsinuse.com/uses/79113/alka-seltzer-international-ad-series",
+   "date": "2026-11-29T15:33:17.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45095",
+     "name": "Norton Yankee",
+     "url": "https://fontsinuse.com/typefaces/45095/norton-dandy-and-yankee",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4806/440/4/6775009f/norton-dandy-and-yankee.png"
+    },
+    {
+     "id": "21410",
+     "name": "Becker",
+     "url": "https://fontsinuse.com/typefaces/21410/becker",
+     "sample": "https://assets.fontsinuse.com/static/renders/25/21410/400/4/6b0c45be/becker.png"
+    },
+    {
+     "id": "250822",
+     "name": "Black",
+     "url": "https://fontsinuse.com/typefaces/250822/black",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19705/440/4/6b0b45c5/black.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312492/upto-700xauto/6b0b0a46/America.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312489/upto-700xauto/6b0b0a33/Italy.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312490/upto-700xauto/6b0b0a33/Spain.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312491/upto-700xauto/6b0b0a33/Germany.png"
+   ],
+   "excerpt": "Now that the Thanksgiving weekend in the US is drawing to a close, how about something that claims to help with stomach ache, indigestion, acid reflux, and hangovers?"
+  },
+  {
+   "id": "81549",
+   "title": "Lalo Schifrin – Black Widow album art",
+   "url": "https://fontsinuse.com/uses/81549/lalo-schifrin-black-widow-album-art",
+   "date": "2026-11-29T14:35:58.000Z",
+   "author": "Patrick Nell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "10234",
+     "name": "ITC Ronda",
+     "url": "https://fontsinuse.com/typefaces/10234/itc-ronda",
+     "sample": "https://assets.fontsinuse.com/static/renders/11/10234/400/4/6b0c384f/itc-ronda.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0c384f/futura.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310877/upto-700xauto/6afaf8ca/Front.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310876/upto-700xauto/6afaf8cf/Back.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310879/upto-700xauto/6afaf8db/Sequence.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310878/upto-700xauto/6afaf8ec/Liner.png"
+   ],
+   "excerpt": "Black Widow (1976) is an album by Argentine composer, pianist, and conductor Lalo Schifrin (1932–2025), best known for his film and television scores. Recorded at Mediasound in New York and released on CTI Records (CTI 5000), the album blends orchestral…"
+  },
+  {
+   "id": "81504",
+   "title": "McGuffin magazine no. 9, “The Rug”",
+   "url": "https://fontsinuse.com/uses/81504/mcguffin-magazine-no-9-the-rug",
+   "date": "2026-11-29T14:02:34.000Z",
+   "author": "Quentin Astie",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "24686",
+     "name": "Churchward Newstype",
+     "url": "https://fontsinuse.com/typefaces/24686/churchward-newstype",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19706/440/4/6b0c4782/churchward-newstype.png"
+    },
+    {
+     "id": "5518",
+     "name": "Gothic 725",
+     "url": "https://fontsinuse.com/typefaces/5518/gothic-725",
+     "sample": "https://assets.fontsinuse.com/static/renders/6/5518/400/4/6b0c307b/gothic-725.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310662/upto-700xauto/6b0c478e/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0NTE0MzUyNi9vcmlnaW5hbF80ZTllNzk2NjBlM2ZjZjBjNmZlNTJjMDdkMjEzMDdiNi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjI0MDAsImhlaWdodCI6MjQwMCwiZml0IjoiaW5zaWRlIiwi.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312702/upto-700xauto/6b0c2d2a/5fe1c904b3c000f5af03c898_MacGuffin%25239-Cover-p-800.jpeg"
+   ],
+   "excerpt": "MacGuffin is a platform featuring extraordinary stories about the life of ordinary things. In magazines, presentations and collaborations it discusses the numerous and sometimes curious relationships we have with the design that surrounds us. Each edition…"
+  },
+  {
+   "id": "81727",
+   "title": "The Hives – Your New Favourite Band album art",
+   "url": "https://fontsinuse.com/uses/81727/the-hives-your-new-favourite-band-album-art",
+   "date": "2026-11-29T13:11:46.000Z",
+   "author": "veora",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4070",
+     "name": "Futura Display",
+     "url": "https://fontsinuse.com/typefaces/4070/futura-display",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4070/400/4/6b0c2493/futura-display.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311664/upto-700xauto/6b02cf05/https___images-genius-com_b73f9eb400473c6b21053014f649d726-1000x1000x1.png"
+   ],
+   "excerpt": "Your New Favourite Band is a collection of The Hives ’ best tracks from their previous albums, released under Alan McGee ’s UK-based Poptones record label in order to promote the band outside of Sweden."
+  },
+  {
+   "id": "78604",
+   "title": "Carly Rae Jepsen – Emotion album art",
+   "url": "https://fontsinuse.com/uses/78604/carly-rae-jepsen-emotion-album-art",
+   "date": "2026-11-29T12:12:33.000Z",
+   "author": "Javi Gonzalez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "1591",
+     "name": "Alternate Gothic",
+     "url": "https://fontsinuse.com/typefaces/1591/alternate-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1591/400/4/6b0c16b2/alternate-gothic.png"
+    },
+    {
+     "id": "249508",
+     "name": "Colors Of Autumn",
+     "url": "https://fontsinuse.com/typefaces/249508/colors-of-autumn",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19597/440/4/6af2fbad/colors-of-autumn.png"
+    },
+    {
+     "id": "43",
+     "name": "Garamond",
+     "url": "https://fontsinuse.com/typefaces/43/garamond",
+     "sample": "https://assets.fontsinuse.com/static/renders/12/43/400/4/6b0c16b2/garamond.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/297/296462/upto-700xauto/6a413eae/00000003-1755016819-9494orig.jpeg"
+   ],
+   "excerpt": "Emotion (stylized as E•MO•TION ) is the third studio album by Canadian singer and songwriter Carly Rae Jepsen . It was initially released on June 24, 2015, in Japan, and later was released internationally on August 21. Looking to transition from the…"
+  },
+  {
+   "id": "81739",
+   "title": "The Holdovers movie posters",
+   "url": "https://fontsinuse.com/uses/81739/the-holdovers-movie-posters",
+   "date": "2026-11-29T12:12:00.000Z",
+   "author": "Aarya",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "1913",
+     "name": "ITC Souvenir",
+     "url": "https://fontsinuse.com/typefaces/1913/itc-souvenir",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1913/400/4/6b0c3708/itc-souvenir.png"
+    },
+    {
+     "id": "7238",
+     "name": "Knockout",
+     "url": "https://fontsinuse.com/typefaces/7238/knockout",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/322/440/4/570e2012/knockout.png"
+    },
+    {
+     "id": "40071",
+     "name": "Peachy Keen JF",
+     "url": "https://fontsinuse.com/typefaces/40071/peachy-keen-jf",
+     "sample": "https://assets.fontsinuse.com/static/renders/43/40071/400/4/6b0c3708/peachy-keen-jf.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311705/upto-700xauto/6b0c368b/holdovers_xlg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311704/upto-700xauto/6b0c3695/holdovers_ver2_xxlg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311703/upto-700xauto/6b038d42/holdovers_ver3_xlg.jpeg"
+   ],
+   "excerpt": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker."
+  },
+  {
+   "id": "81506",
+   "title": "Fair Seas General Election Manifesto",
+   "url": "https://fontsinuse.com/uses/81506/fair-seas-general-election-manifesto",
+   "date": "2026-11-29T12:11:41.000Z",
+   "author": "Brian Byrne",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "48059",
+     "name": "Ibm Plex Sans",
+     "url": "https://fontsinuse.com/typefaces/48059/ibm-plex-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4061/440/4/5a01768e/ibm-plex-sans.png"
+    },
+    {
+     "id": "141642",
+     "name": "Dashiell",
+     "url": "https://fontsinuse.com/typefaces/141642/dashiell",
+     "sample": "https://assets.fontsinuse.com/static/renders/364/141642/400/4/6b0c167e/dashiell.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310672/upto-700xauto/6af637ae/IMG_5270.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310668/upto-700xauto/6af637cc/IMG_5296.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310667/upto-700xauto/6af637cc/IMG_5300.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310669/upto-700xauto/6af63697/IMG_5287.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310670/upto-700xauto/6af63697/IMG_5279.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310671/upto-700xauto/6af63698/IMG_5274.webp"
+   ],
+   "excerpt": "The Fair Seas General Election Manifesto urges the next Irish government to prioritise environmental goals by 2030, including designating 30% of Irish waters as Marine Protected Areas, with 10% under strict protection. It calls for robust management of…"
+  },
+  {
+   "id": "81189",
+   "title": "Big Horn BBQ website",
+   "url": "https://fontsinuse.com/uses/81189/big-horn-bbq-website",
+   "date": "2026-11-29T07:59:15.000Z",
+   "author": "WeType Co",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246618",
+     "name": "Spur",
+     "url": "https://fontsinuse.com/typefaces/246618/spur",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17326/440/4/6948757b/spur.png"
+    },
+    {
+     "id": "41957",
+     "name": "Aleo",
+     "url": "https://fontsinuse.com/typefaces/41957/aleo",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2745/440/4/573aeda0/aleo.png"
+    },
+    {
+     "id": "44421",
+     "name": "Gt America",
+     "url": "https://fontsinuse.com/typefaces/44421/gt-america",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3096/440/4/5808b3eb/gt-america.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309015/upto-700xauto/6ae88845/Project-Thumbnail-Large-OFF-1846x1234.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309014/upto-700xauto/6ae88845/Big-Horn-Coasters.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309016/upto-700xauto/6ae45c5a/Big-Horn_napkins-1430x872.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309017/upto-700xauto/6ae45c5b/upscaled-2x-Big-Horn-BBQ-Small-8-1429x1765.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309018/upto-700xauto/6ae45c5c/Big-Horn-BBQ-Small-4B-1430x872.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312646/upto-700xauto/6b0bdc34/Screenshot%202026-11-29%20at%2009-01-50%20Big%20Horn%20%E2%80%93%20Barbeque%20%26%20Burgers.jpeg"
+   ],
+   "excerpt": "Big Horn brings Texas-style hospitality to its community through “quality barbecue, friendly service, and a welcoming, family-oriented atmosphere”."
+  },
+  {
+   "id": "80776",
+   "title": "SurrealScapes logo and website",
+   "url": "https://fontsinuse.com/uses/80776/surrealscapes-logo-and-website",
+   "date": "2026-11-29T07:56:12.000Z",
+   "author": "Mude Agency",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "555",
+     "name": "Big Caslon CC",
+     "url": "https://fontsinuse.com/typefaces/555/big-caslon",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/555/400/4/6b0bda9d/big-caslon.png"
+    },
+    {
+     "id": "250678",
+     "name": "Manop Variable",
+     "url": "https://fontsinuse.com/typefaces/250678/manop",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19610/440/4/6af452cf/manop.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307073/upto-700xauto/6af25664/SurrealScapes_BRAND_CaseStudyAsset_Horizontal_3%204.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310221/upto-700xauto/6af257db/web_01_home_hero_frosted-glass.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310223/upto-700xauto/6af25869/web_03_home_intro_great-indoors.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310224/upto-700xauto/6af2588e/web_05_home_services_design.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310222/upto-700xauto/6af2588e/web_10_home_featured-project_native-entryway.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310220/upto-700xauto/6af2588f/web_13_home_field-notes.jpeg"
+   ],
+   "excerpt": "SurrealScapes is a Sydney landscape design studio run by two horticulturists with a focus on Australian native plants. For its brand identity and website, Mude paired two revivals, which seems only right for a studio this fussy about where things come from."
+  },
+  {
+   "id": "77524",
+   "title": "A Little Curious end credits",
+   "url": "https://fontsinuse.com/uses/77524/a-little-curious-end-credits",
+   "date": "2026-11-29T07:27:00.000Z",
+   "author": "Daniel Dell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "1002",
+     "name": "Jacoby",
+     "url": "https://fontsinuse.com/typefaces/1002/jacoby",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1002/400/4/6b0c2858/jacoby.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312701/upto-700xauto/6b0c2734/A%20Little%20Curious%20end%20credits%201%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312700/upto-700xauto/6b0c2749/A%20Little%20Curious%20end%20credits%202%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312698/upto-700xauto/6b0c2733/A%20Little%20Curious%20end%20credits%204%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312699/upto-700xauto/6b0c2741/A%20Little%20Curious%20end%20credits%203%281%29.png"
+   ],
+   "excerpt": "A Little Curious is an American children’s animated TV series that ran on HBO and its multiplex channel HBO Family for two seasons. The series premiered on February 1, 1999 until its last episode aired on May 1, 2000. The series, produced by cel -and-…"
+  },
+  {
+   "id": "81632",
+   "title": "Anthrocon",
+   "url": "https://fontsinuse.com/uses/81632/anthrocon",
+   "date": "2026-11-29T07:04:00.000Z",
+   "author": "Spot Ventura",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "19734",
+     "name": "Gadget",
+     "url": "https://fontsinuse.com/typefaces/19734/gadget-apple",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14644/440/4/678940a8/gadget-apple.png"
+    },
+    {
+     "id": "4901",
+     "name": "Century Gothic",
+     "url": "https://fontsinuse.com/typefaces/4901/century-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4901/400/4/6b0c22ee/century-gothic.png"
+    },
+    {
+     "id": "132647",
+     "name": "Barlow",
+     "url": "https://fontsinuse.com/typefaces/132647/barlow",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6866/440/4/5efd91dd/barlow.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311253/upto-700xauto/6afd323e/IMG_0852.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311254/upto-700xauto/6afd323e/281B3286-19D1-435C-8031-F0821E26600E.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311255/upto-700xauto/6afd323f/IMG_0854.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312697/upto-700xauto/6b0c260a/_MG_2967_hu_6ad882b15dc52e72.webp"
+   ],
+   "excerpt": "Anthrocon is an annual furry convention held every June or July. When it was founded in 1997, it was originally held in Albany, New York, before moving to the Philadelphia area by 1999 and eventually hosting in Pittsburgh by 2006, where it has remained since."
+  },
   {
    "id": "81452",
    "title": "Saytouché",
@@ -2907,7 +3247,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b093a44/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0c384f/futura.png"
     },
     {
      "id": "233945",
