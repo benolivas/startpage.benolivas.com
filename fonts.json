@@ -1,34 +1,20 @@
 {
- "updated": "2026-11-29T16:54:52.864Z",
+ "updated": "2026-11-30T21:18:09.038Z",
  "day": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "picks": [
-   "242594",
-   "210364",
-   "229542",
-   "245069",
-   "231307",
-   "250302",
-   "133120",
-   "250336",
-   "232874"
+   "250333",
+   "159408",
+   "247697",
+   "156780",
+   "139321",
+   "218787",
+   "250442",
+   "249988",
+   "198482"
   ]
  },
  "history": [
-  {
-   "date": "2026-10-30",
-   "picks": [
-    "247697",
-    "94263",
-    "42363",
-    "248120",
-    "41793",
-    "248",
-    "219881",
-    "160549",
-    "4776"
-   ]
-  },
   {
    "date": "2026-10-31",
    "picks": [
@@ -448,9 +434,323 @@
     "250336",
     "232874"
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "picks": [
+    "250333",
+    "159408",
+    "247697",
+    "156780",
+    "139321",
+    "218787",
+    "250442",
+    "249988",
+    "198482"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81009",
+   "title": "Robson Rak | Permanent Residence",
+   "url": "https://fontsinuse.com/uses/81009/robson-rak-permanent-residence",
+   "date": "2026-11-30T09:33:18.000Z",
+   "author": "NaN",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245651",
+     "name": "Nan Superx Serif",
+     "url": "https://fontsinuse.com/typefaces/245651/nan-superx-serif",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16785/440/4/68ee5c4e/nan-superx-serif.png"
+    },
+    {
+     "id": "219916",
+     "name": "Instrument Sans",
+     "url": "https://fontsinuse.com/typefaces/219916/instrument-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11813/440/4/648c6080/instrument-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308035/upto-700xauto/6af2f825/9781760765590-spread-6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308032/upto-700xauto/6af2f848/9781760765590-spread-3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308031/upto-700xauto/6af2f849/9781760765590-spread-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308033/upto-700xauto/6af2f825/9781760765590-spread-4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308034/upto-700xauto/6af2f825/9781760765590-spread-5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310272/upto-700xauto/6af2fc94/Screenshot%202026-11-10%20at%2012-09-16%20Home%20%E2%80%A2%20Robson%20Rak.png"
+   ],
+   "excerpt": "Published by Thames & Hudson to mark twenty years of practice, Permanent Residence surveys the work of architecture studio Robson Rak , whose interiors combine architectural precision, sculptural form and a rich use of materials in homes designed to last.…"
+  },
+  {
+   "id": "81038",
+   "title": "Grande Traversée du Massif Central routing",
+   "url": "https://fontsinuse.com/uses/81038/grande-traversee-du-massif-central-routing",
+   "date": "2026-11-30T09:25:12.000Z",
+   "author": "Antonin Bertrand",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "250556",
+     "name": "Vallon",
+     "url": "https://fontsinuse.com/typefaces/250556/vallon",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19465/440/4/6ae778f7/vallon.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308203/upto-700xauto/6adb7823/tp-gtmc-22-2267x1134-crop-q90-sharpen5.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308201/upto-700xauto/6adba1cf/tp-gtmc-porte-chateau-chinon-2-1043x1043-crop-q90-sharpen5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308202/upto-700xauto/6adb793c/tp-gtmc-totem-salagou-carre-1043x1043-crop-q90-sharpen5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308206/upto-700xauto/6adb9bad/TP-gtmc-18.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308205/upto-700xauto/6adb9b59/TP-gtmc-16_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308204/upto-700xauto/6adb7915/LELIEVRE-TP-GMTC-A31A7261.jpeg"
+   ],
+   "excerpt": "The Grande Traversée du Massif Central (GTMC) is well known among mountain bikers. Discontinued for several years, the route is now being revived by Ipamac and its partners. Stretching 1,380 km, it now starts in Avallon, crosses the volcanic landscapes of…"
+  },
+  {
+   "id": "81343",
+   "title": "EXIST",
+   "url": "https://fontsinuse.com/uses/81343/exist-2",
+   "date": "2026-11-30T09:20:07.000Z",
+   "author": "Bold-Decisions.biz",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "134023",
+     "name": "True Sans",
+     "url": "https://fontsinuse.com/typefaces/134023/true-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6897/440/4/5f0d98ce/true-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310087/upto-700xauto/6af080e6/exist-by-republique-studio-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310088/upto-700xauto/6b0d76e4/exist-post-2_6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310089/upto-700xauto/6af080e9/exist-post-2_8.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310090/upto-700xauto/6af080ea/Slide_07.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310091/upto-700xauto/6af080eb/Slide_08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310092/upto-700xauto/6af080ec/Slide_13.jpeg"
+   ],
+   "excerpt": "EXIST is a beauty brand exploring the intersection of biotechnology, design and self-expression. Founded by Lauren Bowker, the brand develops vegan, cruelty-free products that combine scientific innovation with a more responsible approach to beauty."
+  },
+  {
+   "id": "81212",
+   "title": "The Wes Anderson Archive: Ten Films, Twenty-Five Years by Criterion Collection",
+   "url": "https://fontsinuse.com/uses/81212/the-wes-anderson-archive-ten-films-twenty-fiv",
+   "date": "2026-11-30T09:19:41.000Z",
+   "author": "Aarya",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    },
+    {
+     "id": "4393",
+     "name": "Prestige Elite",
+     "url": "https://fontsinuse.com/typefaces/4393/prestige-elite",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4393/400/4/6b0d3fae/prestige-elite.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0d3fae/futura.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309112/upto-700xauto/6b0d4118/wes_anderson_beth_mathews_criterion_4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309115/upto-700xauto/6ae660e6/wes_anderson_beth_mathews_criterion.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309109/upto-700xauto/6ae660eb/U3I5zYUvx4yZscKQW2sy6bMuuJ8oTU_original%252B%25281%2529.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309107/upto-700xauto/6ae660ef/wes_anderson_beth_mathews4.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309100/upto-700xauto/6ae660ef/wes_anderson_beth_mathews6.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309108/upto-700xauto/6ae660ef/wes_anderson_beth_mathews2.webp"
+   ],
+   "excerpt": "Wes Anderson’s first ten features represent twenty-five years of irrepressible creativity, an ongoing ode to outsiders and quixotic dreamers, and a world unto themselves, graced with a mischievous wit and a current of existential melancholy that flows…"
+  },
+  {
+   "id": "81167",
+   "title": "Ibsen 200",
+   "url": "https://fontsinuse.com/uses/81167/ibsen-200",
+   "date": "2026-11-30T09:16:49.000Z",
+   "author": "Store Norske Skriftkompani",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "234332",
+     "name": "Store Norske Leif",
+     "url": "https://fontsinuse.com/typefaces/234332/store-norske-leif",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13320/440/4/6639ee54/store-norske-leif.png"
+    },
+    {
+     "id": "217860",
+     "name": "Store Norske Skandia",
+     "url": "https://fontsinuse.com/typefaces/217860/store-norske-skandia",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11235/440/4/640076d4/store-norske-skandia.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308914/upto-700xauto/6ae2f83c/5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308917/upto-700xauto/6ae2f83d/9.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308913/upto-700xauto/6ae2f83d/4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308916/upto-700xauto/6ae2f83c/8.jpeg"
+   ],
+   "excerpt": "Marking 200 years since Henrik Ibsen ’s birth in 1828, Ibsen 200 is the national bicentenary, led by the National Library of Norway with a identity designed by EY Doberman . The programme will celebrate Ibsen’s work and international influence through…"
+  },
+  {
+   "id": "81237",
+   "title": "Spazio Poi",
+   "url": "https://fontsinuse.com/uses/81237/spazio-poi",
+   "date": "2026-11-30T09:15:53.000Z",
+   "author": "Dario Manzo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250605",
+     "name": "Biscottini",
+     "url": "https://fontsinuse.com/typefaces/250605/biscottini",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19472/440/4/6ae8811e/biscottini.png"
+    },
+    {
+     "id": "250606",
+     "name": "Evans",
+     "url": "https://fontsinuse.com/typefaces/250606/evans",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19473/440/4/6ae88124/evans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309318/upto-700xauto/6ae87fe6/step1catalogo.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309310/upto-700xauto/6ae87fea/insegna.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309309/upto-700xauto/6ae87ff1/cover.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309304/upto-700xauto/6ae87ff0/catalogo-spaziopoi.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309307/upto-700xauto/6ae87fe6/catalogo.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309308/upto-700xauto/6ae87fe7/catalogo.jpeg"
+   ],
+   "excerpt": "Spazio Poi is a community space in Caltagirone, Sicily, born from the regeneration of a former fish market by Extopia, a local association committed to urban and social transformation. The project aims to turn the disused historic building into an open,…"
+  },
+  {
+   "id": "81261",
+   "title": "Vogue Japan (2026)",
+   "url": "https://fontsinuse.com/uses/81261/vogue-japan-2026",
+   "date": "2026-11-30T09:05:18.000Z",
+   "author": "Out of the Dark",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "154658",
+     "name": "Rauschen Max",
+     "url": "https://fontsinuse.com/typefaces/154658/rauschen-max",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7996/440/4/605639bd/rauschen-max.png"
+    },
+    {
+     "id": "38531",
+     "name": "Plain",
+     "url": "https://fontsinuse.com/typefaces/38531/plain",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2008/440/4/66aa38d1/plain.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309396/upto-700xauto/6b0d3c61/589971562_18550074715012031_2450719274555098426_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309395/upto-700xauto/6ae9b513/589140056_18554834947012031_1400507306500930716_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309398/upto-700xauto/6ae9b2b6/621374603_18561010915012031_4518377058740073558_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309397/upto-700xauto/6ae9b2b0/590518570_18554834923012031_9075267483185321285_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309399/upto-700xauto/6ae9b2a8/640487774_18573466834012031_5005529828507856235_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309402/upto-700xauto/6ae9b64c/673127998_18582112330035603_6999518117278103177_n.jpeg"
+   ],
+   "excerpt": "Rauschen Max is used throughout the 2026 issues of Vogue Japan . The secondary typefaces include Plain . Others including the Japanese font(s) are yet unidentified."
+  },
+  {
+   "id": "81274",
+   "title": "Diada Nacional de Catalunya 2024",
+   "url": "https://fontsinuse.com/uses/81274/diada-nacional-de-catalunya-2024",
+   "date": "2026-11-30T09:02:38.000Z",
+   "author": "Sergi Delgado",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "80781",
+     "name": "Aribau Grotesk",
+     "url": "https://fontsinuse.com/typefaces/80781/aribau-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/93/80781/400/4/6b0d3baf/aribau-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309463/upto-700xauto/6b06c774/Sergi%20Delgado%20Poster%20%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309457/upto-700xauto/6b0d3bbc/Diada%20nacional%20de%20Catalunya%20Poster%20by%20Sergi%20Delgado%288%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309458/upto-700xauto/6aea0e13/Diada%20nacional%20de%20Catalunya%20Poster%20by%20Sergi%20Delgado%2810%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309459/upto-700xauto/6aea0e13/Diada%20nacional%20de%20Catalunya%20Poster%20by%20Sergi%20Delgado%2811%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309460/upto-700xauto/6b06c600/Diada%20nacional%20de%20Catalunya%20Poster%20by%20Sergi%20Delgado%2812%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309464/upto-700xauto/6aea0eb0/Sergi%20Delgado%20Poster%20%282%29.png"
+   ],
+   "excerpt": "The institutional identity and campaign for the 2024 Diada Nacional de Catalunya , Catalonia’s National Day, was designed by me, Sergi Delgado of Diatomic Studio, for the Generalitat de Catalunya."
+  },
+  {
+   "id": "81357",
+   "title": "Alex Fulton",
+   "url": "https://fontsinuse.com/uses/81357/alex-fulton",
+   "date": "2026-11-30T08:57:15.000Z",
+   "author": "Dominik Thieme",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "231230",
+     "name": "Diverse A",
+     "url": "https://fontsinuse.com/typefaces/231230/diverse-a",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12427/440/4/65256c0b/diverse-a.png"
+    },
+    {
+     "id": "250827",
+     "name": "Reformat A",
+     "url": "https://fontsinuse.com/typefaces/250827/reformat-a",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19711/440/4/6b0d38f0/reformat-a.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309940/upto-700xauto/6aee2d5a/6a57043d9eb54491507ab203_AF-POSTERS-1.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309942/upto-700xauto/6b0d3a84/6a570630b5ccf02d2df4d276_AF-CARD-2.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309943/upto-700xauto/6aee2d80/6a570867ef8929dda9c3e9da_AF-POSTER-3.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309944/upto-700xauto/6aee2dac/6a57038ff9c3e0c7ffebbfb4_AF-SPLITPANEL-1.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309945/upto-700xauto/6aee2de3/6a57098b6f87cf0231c9c487_AF-CUSHION.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309946/upto-700xauto/6aee2df6/6a5703d09225b885853c89c1_AF-STATEMENT.webp"
+   ],
+   "excerpt": "Alex Fulton ’s identity pairs Diverse A with Reformat A , in a branding by Bathgate Design , who write:"
+  },
+  {
+   "id": "81228",
+   "title": "Bermuda Coffee Studio",
+   "url": "https://fontsinuse.com/uses/81228/bermuda-coffee-studio",
+   "date": "2026-11-30T08:32:36.000Z",
+   "author": "ONETOO",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "232465",
+     "name": "Haffer",
+     "url": "https://fontsinuse.com/typefaces/232465/haffer",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12830/440/4/65a9541f/haffer.png"
+    },
+    {
+     "id": "250598",
+     "name": "Concrette",
+     "url": "https://fontsinuse.com/typefaces/250598/concrette",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19556/440/4/6aeca7a8/concrette.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309235/upto-700xauto/6ae7c903/BCS-BusinessCard_1-1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309236/upto-700xauto/6ae7c905/BCS-CoffeeFindsYou_3-4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309237/upto-700xauto/6ae7c907/BCS-GetLostHero_3-2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309238/upto-700xauto/6ae7c90f/BCS-SocialMedia_16-9.png"
+   ],
+   "excerpt": "Bermuda Coffee Roasters was an industrial roastery with walk-in customers, an online store and a growing wholesale wing. Bermuda now hosts cuppings and workshops at a community-focused studio."
+  },
   {
    "id": "79113",
    "title": "Alka-Seltzer International ad series",
@@ -504,7 +804,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0c384f/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0d3fae/futura.png"
     }
    ],
    "images": [
@@ -667,8 +967,8 @@
   },
   {
    "id": "81189",
-   "title": "Big Horn BBQ website",
-   "url": "https://fontsinuse.com/uses/81189/big-horn-bbq-website",
+   "title": "Big Horn BBQ",
+   "url": "https://fontsinuse.com/uses/81189/big-horn-bbq",
    "date": "2026-11-29T07:59:15.000Z",
    "author": "WeType Co",
    "staffPick": false,
@@ -687,9 +987,15 @@
     },
     {
      "id": "44421",
-     "name": "Gt America",
+     "name": "GT America",
      "url": "https://fontsinuse.com/typefaces/44421/gt-america",
      "sample": "https://assets.fontsinuse.com/static/samples/4/3096/440/4/5808b3eb/gt-america.png"
+    },
+    {
+     "id": "87171",
+     "name": "Captain Howdy",
+     "url": "https://fontsinuse.com/typefaces/87171/captain-howdy",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5070/440/4/5bd302d8/captain-howdy.png"
     }
    ],
    "images": [
@@ -2066,7 +2372,7 @@
    "url": "https://fontsinuse.com/uses/81262/les-enchanteurs-by-stephane-lavoue",
    "date": "2026-11-24T07:46:18.000Z",
    "author": "Out of the Dark",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "139321",
@@ -2799,12 +3105,12 @@
     }
    ],
    "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/311/310936/upto-700xauto/6b030b5b/868056915_18639152422056082_2927399735077617815_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310932/upto-700xauto/6afb31c6/731173341_18601342330056082_5564532315646098909_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310931/upto-700xauto/6afb31c6/686079152_18584044060056082_462610424466557482_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310933/upto-700xauto/6afb31c6/734313831_18601343005056082_3883937884064620031_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310929/upto-700xauto/6afb31c6/637233638_18558983431056082_5434262132313428197_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310930/upto-700xauto/6afb31c9/671122783_18580916677056082_3716048994829135256_n.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/313/312915/upto-700xauto/6b0dae46/MSG%20-%20IMPOSSIBLE%20-%20F4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310932/upto-700xauto/6b0dae5c/731173341_18601342330056082_5564532315646098909_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312917/upto-700xauto/6b0dae70/MSG%2025-26_F4_TABOU_print.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310933/upto-700xauto/6b0dae93/734313831_18601343005056082_3883937884064620031_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310929/upto-700xauto/6b0dae93/637233638_18558983431056082_5434262132313428197_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312916/upto-700xauto/6b0dae93/MSG%2025-26_F4_CHAOS%20BALLAD_print%202.jpeg"
    ],
    "excerpt": "Located in the heart of the city, the Maison Saint-Gervais is a vibrant space that fosters creativity and interdisciplinary collaboration within Geneva’s urban landscape. This building, a striking example of 1960s architecture, hosts scientific research,…"
   },
@@ -3247,7 +3553,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0c384f/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0d3fae/futura.png"
     },
     {
      "id": "233945",
