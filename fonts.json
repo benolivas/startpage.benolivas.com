@@ -1,34 +1,20 @@
 {
- "updated": "2026-11-30T21:18:09.038Z",
+ "updated": "2026-12-02T05:42:40.992Z",
  "day": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "picks": [
-   "250333",
-   "159408",
-   "247697",
-   "156780",
-   "139321",
-   "218787",
-   "250442",
-   "249988",
-   "198482"
+   "168710",
+   "3483",
+   "6789",
+   "250292",
+   "236362",
+   "12",
+   "54012",
+   "210409",
+   "217443"
   ]
  },
  "history": [
-  {
-   "date": "2026-10-31",
-   "picks": [
-    "47973",
-    "12",
-    "243123",
-    "4325",
-    "162439",
-    "168478",
-    "170116",
-    "32901",
-    "45667"
-   ]
-  },
   {
    "date": "2026-11-01",
    "picks": [
@@ -448,9 +434,351 @@
     "249988",
     "198482"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "picks": [
+    "168710",
+    "3483",
+    "6789",
+    "250292",
+    "236362",
+    "12",
+    "54012",
+    "210409",
+    "217443"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81419",
+   "title": "Bloomberg Businessweek, November 1, 2026,“The Future of Sports”",
+   "url": "https://fontsinuse.com/uses/81419/bloomberg-businessweek-november-1-2026-the-fu",
+   "date": "2026-12-01T11:27:19.000Z",
+   "author": "Mykyta Ovsiannikov",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "170074",
+     "name": "Ktf Rublena",
+     "url": "https://fontsinuse.com/typefaces/170074/ktf-rublena",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9056/440/4/617a592b/ktf-rublena.png"
+    },
+    {
+     "id": "12",
+     "name": "Neue Haas Grotesk",
+     "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b0eaf18/neue-haas-grotesk.png"
+    },
+    {
+     "id": "187865",
+     "name": "Neue Haas Grotesk Mono",
+     "url": "https://fontsinuse.com/typefaces/187865/neue-haas-grotesk-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9717/440/4/6236ff47/neue-haas-grotesk-mono.png"
+    },
+    {
+     "id": "15",
+     "name": "Publico",
+     "url": "https://fontsinuse.com/typefaces/15/publico",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/390/440/4/570e201f/publico.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310179/upto-700xauto/6af1ec00/SPORTS_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310180/upto-700xauto/6af1ec02/SPORTS_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310181/upto-700xauto/6af1ec05/SPORTS_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310182/upto-700xauto/6af1ec08/SPORTS_4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310183/upto-700xauto/6af1ec0b/SPORTS_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310184/upto-700xauto/6af1ec0e/SPORTS_6.jpeg"
+   ],
+   "excerpt": "Bloomberg Businessweek ’s November 2026 issue, “The Future of Sports,” covers the boom in women’s sports. It was designed by Jordi Ng , using KTF Rublena ( Kyiv Type Foundry ), Neue Haas Grotesk , Neue Haas Grotesk Mono and Publico ."
+  },
+  {
+   "id": "81416",
+   "title": "Linda Boronkay studio website",
+   "url": "https://fontsinuse.com/uses/81416/linda-boronkay-studio-website",
+   "date": "2026-12-01T11:26:32.000Z",
+   "author": "Altiplano Typefaces",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "109457",
+     "name": "Millionaire",
+     "url": "https://fontsinuse.com/typefaces/109457/millionaire",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5959/440/4/5d84a9b7/millionaire.png"
+    },
+    {
+     "id": "234166",
+     "name": "JT Peleton",
+     "url": "https://fontsinuse.com/typefaces/234166/jt-peleton",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13261/440/4/665d8cef/jt-peleton.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310176/upto-700xauto/6b0eaebb/ALT_Boronkay_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310174/upto-700xauto/6b0eaede/ALT_Boronkay_07.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310175/upto-700xauto/6b0efb25/ALT_Boronkay_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310177/upto-700xauto/6b0eaebf/ALT_Boronkay_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310178/upto-700xauto/6b0eaec9/ALT_Boronkay_05.jpeg"
+   ],
+   "excerpt": "The website for interior designer Linda Boronkay pairs Millionaire Script from Altiplano with the Text and Headline styles of July Type ’s JT Peleton , used in Regular and Bold weights."
+  },
+  {
+   "id": "81485",
+   "title": "Herland by Charlotte Perkins Gilman, Open Editions",
+   "url": "https://fontsinuse.com/uses/81485/herland-by-charlotte-perkins-gilman-open-edit",
+   "date": "2026-12-01T11:21:37.000Z",
+   "author": "Thomas BOUILLET",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250487",
+     "name": "Implicit Display",
+     "url": "https://fontsinuse.com/typefaces/250487/implicit-display",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19383/440/4/6ad1048e/implicit-display.png"
+    },
+    {
+     "id": "239928",
+     "name": "Article",
+     "url": "https://fontsinuse.com/typefaces/239928/article",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14206/440/4/6717e965/article.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310560/upto-700xauto/6af85b18/HerLand%20front%20opt.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310561/upto-700xauto/6af59b02/HerLand%20back%20opt.jpeg"
+   ],
+   "excerpt": "Open Editions published a limited edition reprint of Herland , a 1915 feminist utopian novel written by American feminist Charlotte Perkins Gilman . From the publisher :"
+  },
+  {
+   "id": "81443",
+   "title": "Kelp kombucha",
+   "url": "https://fontsinuse.com/uses/81443/kelp-kombucha",
+   "date": "2026-12-01T09:19:00.000Z",
+   "author": "EDITO",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246144",
+     "name": "Sirca Display",
+     "url": "https://fontsinuse.com/typefaces/246144/sirca-display",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17131/440/4/6a9f101a/sirca-display.png"
+    },
+    {
+     "id": "250691",
+     "name": "Selectric Century Kutilek",
+     "url": "https://fontsinuse.com/typefaces/250691/selectric-century-kutilek",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19697/440/4/6b09a678/selectric-century-kutilek.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310338/upto-700xauto/6af351b5/kelp39578-1600.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310340/upto-700xauto/6af35135/market-05-bf14-792.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310343/upto-700xauto/6b0e9101/kelp-img.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310341/upto-700xauto/6af35132/market-04-bf47-792.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310344/upto-700xauto/6af35172/Capture%20d%E2%80%99e%CC%81cran%202026-11-10%20a%CC%80%2018-16-02.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312975/upto-700xauto/6b0e900b/Screenshot%202026-12-01%20at%2010-14-33%20Kelp.png"
+   ],
+   "excerpt": "Kelp is a small-batch kombucha producer based in Nordvest, Copenhagen, run by Caro and Philip. Their backgrounds span sustainable food and conservation: Caro founded Eat Grim, while Philip has worked at WWF Denmark, including on Denmark’s inner waters."
+  },
+  {
+   "id": "80594",
+   "title": "Utopia Libri",
+   "url": "https://fontsinuse.com/uses/80594/utopia-libri-1",
+   "date": "2026-12-01T09:09:38.000Z",
+   "author": "Heavyweight",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248754",
+     "name": "Clin",
+     "url": "https://fontsinuse.com/typefaces/248754/clin",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18409/440/4/6a1ea6fb/clin.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306183/upto-700xauto/6ac7b7ed/HW_Utopia.png",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306185/upto-700xauto/6ac7b819/Fw_RKT2WIAAquEI.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306777/upto-700xauto/6ad5f1a5/UtopiaLibri_clin.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307521/upto-700xauto/6ad5f4c5/UtopiaLibri_clin_orange.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306778/upto-700xauto/6ad5f1aa/FxTUNNnXoAIlq3F.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306184/upto-700xauto/6acf8f4c/Fw_RKUbXsAAs3Ea.jpeg"
+   ],
+   "excerpt": "Utopia Libri is an independent cooperative publishing house founded in 2021. Its books form a thematic mosaic spanning politics, visual art, philosophy, queer feminism, sociology, fiction, ecology, and transdisciplinary and anarchist perspectives more…"
+  },
+  {
+   "id": "81473",
+   "title": "Casa Gay",
+   "url": "https://fontsinuse.com/uses/81473/casa-gay",
+   "date": "2026-12-01T04:41:11.000Z",
+   "author": "Daniel McQueen (TDF)",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "6789",
+     "name": "Craw Modern",
+     "url": "https://fontsinuse.com/typefaces/6789/craw-modern",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/6789/400/4/6b0e4fe8/craw-modern.png"
+    },
+    {
+     "id": "168710",
+     "name": "Romek",
+     "url": "https://fontsinuse.com/typefaces/168710/romek",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8949/440/4/615d7aae/romek.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310501/upto-700xauto/6af4dbf2/clase-casa-gay-03-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310497/upto-700xauto/6af4dbf2/clase-casa-gay-08b-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310498/upto-700xauto/6b0e4ffd/clase-casa-gay-04b-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310499/upto-700xauto/6af5a9be/clase-casa-gay-08a-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310500/upto-700xauto/6af4dbf0/clase-casa-gay-09b-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310502/upto-700xauto/6af4dc22/Screenshot%202026-11-12%20at%2010-10-08%E2%80%AFAM.png"
+   ],
+   "excerpt": "Founded by Josep Gay Vila at the end of the 19th century, Casa Gay was born as a furniture rental service that would soon become a benchmark in Barcelona. With an entrepreneurial spirit and vision of the future, the family expanded the business, which…"
+  },
+  {
+   "id": "81456",
+   "title": "Drawing Papers 162, “Certainly an Act: Works on Paper by Pope.L”",
+   "url": "https://fontsinuse.com/uses/81456/drawing-papers-162-certainly-an-act-works-on-",
+   "date": "2026-12-01T04:40:10.000Z",
+   "author": "Edouard Berard",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245646",
+     "name": "Sita Sans",
+     "url": "https://fontsinuse.com/typefaces/245646/sita-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16782/440/4/68ee3122/sita-sans.png"
+    },
+    {
+     "id": "7886",
+     "name": "Suisse Works",
+     "url": "https://fontsinuse.com/typefaces/7886/suisse-works",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1815/440/4/570e210f/suisse-works.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310447/upto-700xauto/6b0e4b36/Scan.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310429/upto-700xauto/6af47c46/Scan%201.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310450/upto-700xauto/6af492d7/Scan%206.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310422/upto-700xauto/6af47c3c/CertainlyAnAct_PopeL_PacificPAcific_SitaSans_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310421/upto-700xauto/6af4929f/CertainlyAnAct_PopeL_PacificPAcific_SitaSans_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310428/upto-700xauto/6af492d8/CertainlyAnAct_PopeL_PacificPAcific_SitaSans_09.jpeg"
+   ],
+   "excerpt": "The exhibition Certainly an Act: Works on Paper by Pope.L in The Drawing Center brings together more than two-hundred works, many never before publicly exhibited, ranging from the early 1980s to the artist’s final years. Drawing Papers 162 was published to…"
+  },
+  {
+   "id": "81384",
+   "title": "Interculturalidade: III Semana de História",
+   "url": "https://fontsinuse.com/uses/81384/interculturalidade-iii-semana-de-historia",
+   "date": "2026-12-01T04:19:24.000Z",
+   "author": "josé djalma",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45942",
+     "name": "Sharp Grotesk",
+     "url": "https://fontsinuse.com/typefaces/45942/sharp-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/391/45942/400/4/6b0e4acd/sharp-grotesk.png"
+    },
+    {
+     "id": "250664",
+     "name": "Fiesta",
+     "url": "https://fontsinuse.com/typefaces/250664/fiesta-nowak",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19583/440/4/6af478ba/fiesta-nowak.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310074/upto-700xauto/6af06962/SEMANA%20HISTORIA.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310076/upto-700xauto/6af06ab4/SEMANA%20HISTORIA%20miniatura.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310075/upto-700xauto/6af06ab0/IMG-20260425-WA0000%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310077/upto-700xauto/6af06aa5/IMG-20260523-.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310078/upto-700xauto/6af06acd/IMG_20261108_090206.jpeg"
+   ],
+   "excerpt": "The III Semana de História “3rd History Week”) at University for International Integration of the Afro-Brazilian Lusophony (UNILAB) explores interculturality through the theme of different peoples, teaching practices and traditional knowledge in history.…"
+  },
+  {
+   "id": "81351",
+   "title": "Bendito",
+   "url": "https://fontsinuse.com/uses/81351/bendito",
+   "date": "2026-12-01T04:18:23.000Z",
+   "author": "Andrei Robu",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "73976",
+     "name": "Robu Bold",
+     "url": "https://fontsinuse.com/typefaces/73976/robu-bold",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9073/440/4/617bfcf4/robu-bold.png"
+    },
+    {
+     "id": "73973",
+     "name": "Motorino",
+     "url": "https://fontsinuse.com/typefaces/73973/motorino",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9095/440/4/617c2145/motorino.png"
+    },
+    {
+     "id": "138155",
+     "name": "Herbus",
+     "url": "https://fontsinuse.com/typefaces/138155/herbus",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7115/440/4/631b1f19/herbus.png"
+    },
+    {
+     "id": "47695",
+     "name": "Garda Nova No. 2",
+     "url": "https://fontsinuse.com/typefaces/47695/garda-nova-no-2",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6102/440/4/5dcea734/garda-nova-no-2.png"
+    },
+    {
+     "id": "42903",
+     "name": "Adelia",
+     "url": "https://fontsinuse.com/typefaces/42903/adelia",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13537/440/4/66783214/adelia.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309880/upto-700xauto/6aedf96d/@benditosomos%20by%20@lalibertad-studio%20Bendito%20is%20an%20extra%20virgin%20olive%20oil%20from%20Mendoza,%20packaged%20.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309916/upto-700xauto/6aedf96d/Bendito.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309887/upto-700xauto/6aedf971/Typeverything_RobuBold_Motorino_Bendito_13.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309894/upto-700xauto/6aedf971/Typeverything_RobuBold_Motorino_Bendito_3.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309886/upto-700xauto/6aedf94c/Typeverything_RobuBold_Motorino_Bendito_12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309895/upto-700xauto/6aedf94c/Typeverything_RobuBold_Motorino_Bendito_5.gif"
+   ],
+   "excerpt": "La Libertad did the brand redesign for the olive oil producer Bendito from Mendoza, Argentina, packaged in a squeezable PET bottle."
+  },
+  {
+   "id": "81353",
+   "title": "Schöner Wohnen",
+   "url": "https://fontsinuse.com/uses/81353/schoener-wohnen",
+   "date": "2026-12-01T04:16:05.000Z",
+   "author": "TypeType",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "205531",
+     "name": "Tt Fors",
+     "url": "https://fontsinuse.com/typefaces/205531/tt-fors",
+     "sample": "https://assets.fontsinuse.com/static/renders/380/205531/400/4/6b0e4a06/tt-fors.png"
+    },
+    {
+     "id": "193902",
+     "name": "TT Livret",
+     "url": "https://fontsinuse.com/typefaces/193902/tt-livret",
+     "sample": "https://assets.fontsinuse.com/static/renders/333/193902/400/4/6b0e4a06/tt-livret.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309896/upto-700xauto/6aedea0a/tt_fiu_schonerwohnen_web_cover.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309897/upto-700xauto/6aedea0d/tt_fiu_schonerwohnen_web_1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309898/upto-700xauto/6aedea11/tt_fiu_schonerwohnen_web_2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309899/upto-700xauto/6aedea13/tt_fiu_schonerwohnen_web_3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309900/upto-700xauto/6aedea17/tt_fiu_schonerwohnen_web_4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309901/upto-700xauto/6aedea19/tt_fiu_schonerwohnen_web_5.png"
+   ],
+   "excerpt": "TT Fors has become part of the brand identity for Schöner Wohnen (“Better Living”), a brand and magazine dedicated to interior design, architecture, and lifestyle. The company also produces its own collection of home goods. Our functional TT Fors…"
+  },
   {
    "id": "81009",
    "title": "Robson Rak | Permanent Residence",
