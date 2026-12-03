@@ -1,48 +1,20 @@
 {
- "updated": "2026-12-02T05:42:40.992Z",
+ "updated": "2026-12-03T10:09:42.786Z",
  "day": {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "picks": [
-   "168710",
-   "3483",
-   "6789",
-   "250292",
-   "236362",
-   "12",
-   "54012",
-   "210409",
-   "217443"
+   "239928",
+   "156779",
+   "237278",
+   "47973",
+   "44626",
+   "109442",
+   "47160",
+   "217693",
+   "15"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-01",
-   "picks": [
-    "38578",
-    "86662",
-    "22941",
-    "40263",
-    "241217",
-    "160541",
-    "5094",
-    "250593",
-    "45449"
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "picks": [
-    "250492",
-    "45594",
-    "5488",
-    "250461",
-    "250600",
-    "31531",
-    "245321",
-    "142610",
-    "250596"
-   ]
-  },
   {
    "date": "2026-11-03",
    "picks": [
@@ -448,9 +420,568 @@
     "210409",
     "217443"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "picks": [
+    "239928",
+    "156779",
+    "237278",
+    "47973",
+    "44626",
+    "109442",
+    "47160",
+    "217693",
+    "15"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81087",
+   "title": "Auto dos anfitriões exhibition catalog",
+   "url": "https://fontsinuse.com/uses/81087/auto-dos-anfitrioes-exhibition-catalog",
+   "date": "2026-12-03T08:07:04.000Z",
+   "author": "Proof of Words",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "229327",
+     "name": "PoW Garnier",
+     "url": "https://fontsinuse.com/typefaces/229327/pow-garnier",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11964/440/4/674de440/pow-garnier.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308391/upto-700xauto/6b112365/garnier-inuse_auto-dos-anfitrioes_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308426/upto-700xauto/6adf5dc9/garnier-inuse_auto-dos-anfitrioes_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308427/upto-700xauto/6adf5dcb/garnier-inuse_auto-dos-anfitrioes_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308428/upto-700xauto/6adf5dce/garnier-inuse_auto-dos-anfitrioes_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308429/upto-700xauto/6adf5dd0/garnier-inuse_auto-dos-anfitrioes_07.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308430/upto-700xauto/6adf5dd2/garnier-inuse_auto-dos-anfitrioes_09.jpeg"
+   ],
+   "excerpt": "Auto dos Antifriões (“The Act of the Hosts”) accompanies the exhibition by the same name, on display at the Serralves Museum of Contemporary Art, in Porto. The exhibition brings together pieces by twenty international and Portuguese contemporary artists,…"
+  },
+  {
+   "id": "81566",
+   "title": "Floreale",
+   "url": "https://fontsinuse.com/uses/81566/floreale",
+   "date": "2026-12-03T07:58:38.000Z",
+   "author": "Céline Hurka",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "229129",
+     "name": "Tonka",
+     "url": "https://fontsinuse.com/typefaces/229129/tonka",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11903/440/4/64a15e12/tonka.png"
+    },
+    {
+     "id": "217561",
+     "name": "Affairs",
+     "url": "https://fontsinuse.com/typefaces/217561/affairs",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11114/440/4/63da3df4/affairs.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310856/upto-700xauto/6afad2e1/Wozere_Floreale_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310853/upto-700xauto/6afad2be/Wozere_Floreale_08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310854/upto-700xauto/6afad2be/Wozere_Floreale_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310855/upto-700xauto/6afad2be/Wozere_Floreale_07.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310857/upto-700xauto/6afacdbd/Wozere_Floreale_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313213/upto-700xauto/6b112086/Screenshot%202026-12-03%20at%2008-52-55%20Bodas.jpeg"
+   ],
+   "excerpt": "Wozere Studio developed the creative concept, brand identity, web and digital design, as well as packaging design, for Floreale , a high end floral studio."
+  },
+  {
+   "id": "80970",
+   "title": "Hans Gerber und Sabine Hertig – Interfaces of Sight",
+   "url": "https://fontsinuse.com/uses/80970/hans-gerber-und-sabine-hertig-interfaces-of-s",
+   "date": "2026-12-03T03:59:00.000Z",
+   "author": "Omnitype",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245167",
+     "name": "Ot Kairo",
+     "url": "https://fontsinuse.com/typefaces/245167/ot-kairo",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16526/440/4/68c2d954/ot-kairo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307895/upto-700xauto/6b10da38/Hertig-Gerber-Catalogue_IG_1080x1350_02-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307896/upto-700xauto/6ad88056/Hertig-Gerber-Catalogue_IG_1080x1350_02-02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307897/upto-700xauto/6ad88058/Hertig-Gerber-Catalogue_IG_1080x1350_02-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307899/upto-700xauto/6ad8805a/Hertig-Gerber-Catalogue_IG_1080x1350_02-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307904/upto-700xauto/6ad8805f/Hertig-Gerber-Catalogue_IG_1080x1350_02-10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307906/upto-700xauto/6ad88061/Hertig-Gerber-Catalogue_IG_1080x1350_02-12.jpeg"
+   ],
+   "excerpt": "The dual exhibition Schnittstellen der Sicht (“Interfaces of Sight”) in Kunstmuseum Thun explores the work of Hans Gerber (1910–1978) and Sabine Hertig (1982–). At the heart of both practices, shaped by different historical contexts, lies the medium of…"
+  },
+  {
+   "id": "81528",
+   "title": "Yan 1956. Jean Dieuzaide et son voyage en Sardaigne",
+   "url": "https://fontsinuse.com/uses/81528/yan-1956-jean-dieuzaide-et-son-voyage-en-sard",
+   "date": "2026-12-03T03:09:47.000Z",
+   "author": "Luigi Stanga",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247836",
+     "name": "Lanterne",
+     "url": "https://fontsinuse.com/typefaces/247836/lanterne",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17830/440/4/69b17a8a/lanterne.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310748/upto-700xauto/6b10dd76/DIEUZAIDETavola%20da%20disegno%201.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310749/upto-700xauto/6af7fa25/DIEUZAIDETavola%20da%20disegno%202.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310750/upto-700xauto/6af7f840/DIEUZAIDETavola%20da%20disegno%203.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310758/upto-700xauto/6af7f959/LS021455%20copia.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310752/upto-700xauto/6af7f959/DIEUZAIDETavola%20da%20disegno%206.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310759/upto-700xauto/6af7f962/LS021456%20copia.jpeg"
+   ],
+   "excerpt": "This catalog accompanies the first retrospective dedicated to the Jean Dieuzaide Collection, held in the Museo della Vita e delle Tradizioni Popolari Sarde from June 2026 to september 2027, in collaboration with ISRE, Creatività Contemporanea, Archives de…"
+  },
+  {
+   "id": "81491",
+   "title": "Xyloplax gazette, #2",
+   "url": "https://fontsinuse.com/uses/81491/xyloplax-gazette-2",
+   "date": "2026-12-03T02:47:09.000Z",
+   "author": "Ariel Martín Pérez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248848",
+     "name": "Ampoule",
+     "url": "https://fontsinuse.com/typefaces/248848/ampoule",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18506/440/4/6a2a7589/ampoule.png"
+    },
+    {
+     "id": "75766",
+     "name": "Paysage",
+     "url": "https://fontsinuse.com/typefaces/75766/paysage",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4345/440/4/629ec561/paysage.png"
+    },
+    {
+     "id": "196512",
+     "name": "Pescante",
+     "url": "https://fontsinuse.com/typefaces/196512/pescante",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10029/440/4/629eccf6/pescante.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310589/upto-700xauto/6b10d847/20261111_1000302.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310588/upto-700xauto/6b10d83f/20261111_1000562.jpeg"
+   ],
+   "excerpt": "Xyloplax gazette is dedicated to open-source culture and design, focusing on little-known literary works and artworks, Risograph printed on an A3 sheet of paper. The second issue was conceived as a collaboration between me, Ariel Martín Pérez and…"
+  },
+  {
+   "id": "81480",
+   "title": "Nodes 27",
+   "url": "https://fontsinuse.com/uses/81480/nodes-27",
+   "date": "2026-12-03T02:37:15.000Z",
+   "author": "numerocromatico",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45497",
+     "name": "Tinos",
+     "url": "https://fontsinuse.com/typefaces/45497/tinos",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3355/440/4/58aeba80/tinos.png"
+    },
+    {
+     "id": "85388",
+     "name": "Obviously",
+     "url": "https://fontsinuse.com/typefaces/85388/obviously",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4969/440/4/61267457/obviously.png"
+    },
+    {
+     "id": "12",
+     "name": "Neue Haas Grotesk",
+     "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b10d5dc/neue-haas-grotesk.png"
+    },
+    {
+     "id": "40295",
+     "name": "Geomanist",
+     "url": "https://fontsinuse.com/typefaces/40295/geomanist",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1997/440/4/570e212e/geomanist.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310536/upto-700xauto/6b10d865/nodes27_cover.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310537/upto-700xauto/6af57ea0/nodes27_6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310538/upto-700xauto/6af57ea1/nodes27_10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310539/upto-700xauto/6af57ea2/nodes27_8.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310540/upto-700xauto/6af57ea4/nodes27_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310541/upto-700xauto/6af57ea6/nodes27_5.jpeg"
+   ],
+   "excerpt": "Nodes 27 has 128 pages measuring 20.5×26 cm. It was Risograph-printed in pink and black on Shiro Echo and Burano Desert papers by Favini."
+  },
+  {
+   "id": "81494",
+   "title": "Converse: Pull Up",
+   "url": "https://fontsinuse.com/uses/81494/converse-pull-up",
+   "date": "2026-12-03T02:35:00.000Z",
+   "author": "Scott Rankin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "104609",
+     "name": "Ll Catalogue",
+     "url": "https://fontsinuse.com/typefaces/104609/ll-catalogue",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5782/440/4/5d278862/ll-catalogue.png"
+    },
+    {
+     "id": "96899",
+     "name": "Mono45",
+     "url": "https://fontsinuse.com/typefaces/96899/mono45",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5527/440/4/5c9c502f/mono45.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310639/upto-700xauto/6af5f1b9/00.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310640/upto-700xauto/6af5f17b/01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310641/upto-700xauto/6af5f17f/02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310642/upto-700xauto/6af5f1ed/03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310643/upto-700xauto/6b10d572/04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310644/upto-700xauto/6af5f1ff/05.jpeg"
+   ],
+   "excerpt": "In early 2026, I collaborated with Amsterdam-based agency Stacks Studio on a publishing project for footwear/streetwear brand Converse."
+  },
+  {
+   "id": "81501",
+   "title": "Smoke Signals",
+   "url": "https://fontsinuse.com/uses/81501/smoke-signals-2",
+   "date": "2026-12-03T02:24:59.000Z",
+   "author": "Johanna Schütze",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "99681",
+     "name": "Tiny",
+     "url": "https://fontsinuse.com/typefaces/99681/tiny",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5628/440/4/5cd31b41/tiny.png"
+    },
+    {
+     "id": "206739",
+     "name": "ABC Repro",
+     "url": "https://fontsinuse.com/typefaces/206739/abc-repro",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10359/440/4/630d05ea/abc-repro.png"
+    },
+    {
+     "id": "218211",
+     "name": "Abc Rom Mono",
+     "url": "https://fontsinuse.com/typefaces/218211/abc-rom-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11394/440/4/641c48f1/abc-rom-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310652/upto-700xauto/6b10d30c/IMG_2039%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310656/upto-700xauto/6af60f51/2507_Smoke_Signals_Magazin_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310657/upto-700xauto/6af60f5a/2507_Smoke_Signals_Magazin_10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310658/upto-700xauto/6af60f65/2507_Smoke_Signals_Magazin_11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310659/upto-700xauto/6af60f67/2507_Smoke_Signals_Magazin_27.jpeg"
+   ],
+   "excerpt": "Smoke Signals is an editorial design project created in 2025 during the third semester of Typography at TH Nürnberg, under the supervision of Professor Burkard Vetter."
+  },
+  {
+   "id": "80060",
+   "title": "Gatluzi",
+   "url": "https://fontsinuse.com/uses/80060/gatluzi",
+   "date": "2026-12-02T09:16:02.000Z",
+   "author": "Outline Online",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32227",
+     "name": "Hiragino Kaku Gothic",
+     "url": "https://fontsinuse.com/typefaces/32227/hiragino-kaku-gothic",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1196/440/4/570e20a4/hiragino-kaku-gothic.png"
+    },
+    {
+     "id": "217958",
+     "name": "Oo Neureal",
+     "url": "https://fontsinuse.com/typefaces/217958/oo-neureal",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11287/440/4/69d4aecc/oo-neureal.png"
+    },
+    {
+     "id": "188449",
+     "name": "Abc Gaisyr Mono",
+     "url": "https://fontsinuse.com/typefaces/188449/abc-gaisyr-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9775/440/4/624eb1ad/abc-gaisyr-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310621/upto-700xauto/6af5e814/Gatluzi%C2%A9ChristianFelber_Gatluzi-Pinonoir-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303528/upto-700xauto/6af5e7d4/IMG_1173%20copy.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310625/upto-700xauto/6af5e7d6/Gatluzi%C2%A9ChristianFelber_Gatluzi-Scholle-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310590/upto-700xauto/6af5e7d6/769251978_18108395858044304_715988962496547115_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310620/upto-700xauto/6af5e7f1/Gatluzi%C2%A9ChristianFelber_Gatluzi-Pinoblanc-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310624/upto-700xauto/6af5e7f1/Gatluzi%C2%A9ChristianFelber_Gatluzi-Rose-scaled.jpeg"
+   ],
+   "excerpt": "Gatluzi is an organic boutique winery located in Fläsch, a wine-growing village in the Bündner Herrschaft region of Graubünden, Switzerland. Run by winemaker Heinz Kunz and his team, the estate is known for small-batch, natural-style wines and local wine…"
+  },
+  {
+   "id": "81489",
+   "title": "Krugom vozmozhno iskusstvo by Gleb Ershov",
+   "url": "https://fontsinuse.com/uses/81489/krugom-vozmozhno-iskusstvo-by-gleb-ershov",
+   "date": "2026-12-02T09:14:33.000Z",
+   "author": "Adelina Shaydullina",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "41420",
+     "name": "Menoe Grotesque",
+     "url": "https://fontsinuse.com/typefaces/41420/menoe-grotesque",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3087/440/4/58025c5f/menoe-grotesque.png"
+    },
+    {
+     "id": "42432",
+     "name": "Kazimir Text",
+     "url": "https://fontsinuse.com/typefaces/42432/kazimir-text",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12391/440/4/651c4ab4/kazimir-text.png"
+    },
+    {
+     "id": "233386",
+     "name": "Retiler",
+     "url": "https://fontsinuse.com/typefaces/233386/retiler",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13101/440/4/65f5c59d/retiler.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310578/upto-700xauto/6af59b7f/preview_preview_image_en-T20UIFkQSIvlTwLO23K0oACRXIfiEz_ESg.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310579/upto-700xauto/6af59c01/image-C7ZqM_BXBzKqLqIKf-Mv98st5PUGgIBSqg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310581/upto-700xauto/6af59c1a/image-OVsY_Lpi7rNrdhKGGpHBZRoQbmLSigNURw.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310582/upto-700xauto/6af59c1e/image-1L7FELXTj3XcKwRAbKcQm2gm1ly36KCARg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310583/upto-700xauto/6af59c21/image-QNvpxhr3VoNxeh9U9bhHBmT_SRBX21yvBA.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310584/upto-700xauto/6af59c25/image-Ggrr9Yf7g4k8Z6M6ycfBMsOB0aQ6UvWMCQ.jpeg"
+   ],
+   "excerpt": "Кругом возможно искусство (“Art Is Possible All Around Us”) is a collection of articles written over the past thirty years by Gleb Ershov, art historian and professor at the European University at St. Petersburg. Published by the university’s press, the…"
+  },
+  {
+   "id": "81858",
+   "title": "The Zed Krant!, “How to feel more Amsterdammer”",
+   "url": "https://fontsinuse.com/uses/81858/the-zed-krant-how-to-feel-more-amsterdammer",
+   "date": "2026-12-02T09:14:00.000Z",
+   "author": "Ramiro Espinoza",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245009",
+     "name": "Brouwer",
+     "url": "https://fontsinuse.com/typefaces/245009/brouwer",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16294/440/4/68910c6a/brouwer.png"
+    },
+    {
+     "id": "75763",
+     "name": "ABC Ginto Nord",
+     "url": "https://fontsinuse.com/typefaces/75763/abc-ginto-nord",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4341/440/4/5a9aaa60/abc-ginto-nord.png"
+    },
+    {
+     "id": "250839",
+     "name": "Barista Script",
+     "url": "https://fontsinuse.com/typefaces/250839/barista-script",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19720/440/4/6b0fd7b6/barista-script.png"
+    },
+    {
+     "id": "27014",
+     "name": "Rollerscript",
+     "url": "https://fontsinuse.com/typefaces/27014/rollerscript",
+     "sample": "https://assets.fontsinuse.com/static/renders/31/27014/400/4/6b0fdaa5/rollerscript.png"
+    },
+    {
+     "id": "247862",
+     "name": "Feroniapi",
+     "url": "https://fontsinuse.com/typefaces/247862/feroniapi",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18448/440/4/6abe7b4d/feroniapi.png"
+    },
+    {
+     "id": "75762",
+     "name": "ABC Ginto Normal",
+     "url": "https://fontsinuse.com/typefaces/75762/abc-ginto-normal",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4340/440/4/5a9aaa52/abc-ginto-normal.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312260/upto-700xauto/6b080795/Z62_5646_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312261/upto-700xauto/6b0807a7/Z62_5649_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312262/upto-700xauto/6b0807af/Z62_5656_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312263/upto-700xauto/6b0807b3/Z62_5657_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312264/upto-700xauto/6b0807b6/Z62_5660_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313078/upto-700xauto/6b101b47/Scherm%C2%ADafbeelding%202026-12-02%20om%2009-23-23.png"
+   ],
+   "excerpt": "Z! (often spelled \"The Zed krant\" to help English speakers pronounce it) is an Amsterdam street newspaper (straatkrant ) founded in 1995 . It gives homeless and unhoused people in Amsterdam a way to earn an income and share their stories. In March 2026, Z!…"
+  },
+  {
+   "id": "81336",
+   "title": "Hotel Tapa Tour 2026",
+   "url": "https://fontsinuse.com/uses/81336/hotel-tapa-tour-2026",
+   "date": "2026-12-02T09:11:44.000Z",
+   "author": "ESIETE",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "23106",
+     "name": "Maax",
+     "url": "https://fontsinuse.com/typefaces/23106/maax",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3456/440/4/5e7dd7a6/maax.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309798/upto-700xauto/6aeda135/BCN-HTT-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309799/upto-700xauto/6aeda464/HTT-BCN-SOCIALMEDIA.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309811/upto-700xauto/6aeda79a/madrid-HTT-11.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309801/upto-700xauto/6aeda79a/madrid-HTT-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309802/upto-700xauto/6aeda798/HTT-MAD-SOCIALMEDIA.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309803/upto-700xauto/6aeda798/HTT-MAD-ROUTES.png"
+   ],
+   "excerpt": "Eleven editions later, Hotel Tapa Tour is still much more than just a bite. The 2026 graphic campaign retains the attitude, freshness and elegance that define the festival, this year illustrating some of the most iconic corners of Madrid and Barcelona."
+  },
+  {
+   "id": "76705",
+   "title": "Pictoplasma",
+   "url": "https://fontsinuse.com/uses/76705/pictoplasma",
+   "date": "2026-12-02T09:09:21.000Z",
+   "author": "Oudin Romain",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "239915",
+     "name": "Melun High",
+     "url": "https://fontsinuse.com/typefaces/239915/melun-high",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14194/440/4/671672e6/melun-high.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310602/upto-700xauto/6af5c9e6/picto4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305191/upto-700xauto/6af5c9ef/PB26_CharacterCamp.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305192/upto-700xauto/6af5c9f7/1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305190/upto-700xauto/6af5c9ef/Pictoplasma.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310606/upto-700xauto/6af5ca71/Augustinas%20Pauks%CC%8Cte%CC%87,%20Partner%20and%20Creative%20Director%20of%20Lithuania%20based%20andstudio,%20turns%20strategy%20i%20%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310605/upto-700xauto/6af5ca7a/picto1.jpeg"
+   ],
+   "excerpt": "Pictoplasma is an international festival and conference dedicated to character design, bringing together artists, illustrators and designers from around the world through events in cities including Berlin, New York and London."
+  },
+  {
+   "id": "81843",
+   "title": "L’Art Brut au LaM",
+   "url": "https://fontsinuse.com/uses/81843/l-art-brut-au-lam",
+   "date": "2026-12-02T09:05:03.000Z",
+   "author": "Arthur Calame",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247308",
+     "name": "Install",
+     "url": "https://fontsinuse.com/typefaces/247308/install",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17505/440/4/696f813b/install.png"
+    },
+    {
+     "id": "41049",
+     "name": "Stratos",
+     "url": "https://fontsinuse.com/typefaces/41049/stratos",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2255/440/4/570e215d/stratos.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312204/upto-700xauto/6b0fdf55/B_1795194424673_.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312205/upto-700xauto/6b073f5c/B_1795537860426_.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312206/upto-700xauto/6b073f5c/B_1795538589312_.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312207/upto-700xauto/6b073f5d/B_1795539223496_.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312208/upto-700xauto/6b073f5e/B_1795539789975_.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312209/upto-700xauto/6b073f5f/B_1795540094408_.webp"
+   ],
+   "excerpt": "The remarkable collection of art brut housed at the LAM brings together works that have long eluded the conventions of artistic recognition. Gathered in this book for the first time, they bear witness to unique creative journeys and a creative impulse…"
+  },
+  {
+   "id": "81830",
+   "title": "Wszystko od razu. Pierwsze 18 lat MSN",
+   "url": "https://fontsinuse.com/uses/81830/wszystko-od-razu-pierwsze-18-lat-msn",
+   "date": "2026-12-02T09:01:57.000Z",
+   "author": "Alex Slobzheninov",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250812",
+     "name": "Lb Qwerty",
+     "url": "https://fontsinuse.com/typefaces/250812/lb-qwerty",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19689/440/4/6b076727/lb-qwerty.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312212/upto-700xauto/6b0765a2/18-lat-msn-object-76112023140214.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312214/upto-700xauto/6b0766cf/18-lat-msn-object-56112023140301.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312215/upto-700xauto/6b0766cf/18-lat-msn-16112023140314.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312216/upto-700xauto/6b0766cf/18-lat-msn-36112023140343.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312217/upto-700xauto/6b0766cf/18-lat-msn-26112023140326.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312218/upto-700xauto/6b0766cf/18-lat-msn-56112023140431.jpeg"
+   ],
+   "excerpt": "Wszystko od razu. Pierwsze 18 lat MSN (“ Everything at a Glance: The First 18 Years of MSN”) was published in 2023 as an anniversary book for the Museum of Modern Art in Warsaw . From a text by curator/historian Stach Szabłowski:"
+  },
+  {
+   "id": "81850",
+   "title": "Amu",
+   "url": "https://fontsinuse.com/uses/81850/amu",
+   "date": "2026-12-02T08:09:31.000Z",
+   "author": "Mathew Prada",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250813",
+     "name": "Hd Sans",
+     "url": "https://fontsinuse.com/typefaces/250813/hd-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19690/440/4/6b07af27/hd-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312233/upto-700xauto/6b07c827/Amu%20es%20un%20libro%20a%CC%81lbum%20que%20reflexiona%20sobre%20la%20relacio%CC%81n%20del%20individuo%20con%20la%20sociedad-%C2%BFQue%CC%81%20tantos.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312227/upto-700xauto/6b07c800/N-RRSS-WEB_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312228/upto-700xauto/6b07c800/N-RRSS-WEB_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312229/upto-700xauto/6b07c7ff/N-RRSS-WEB_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312230/upto-700xauto/6b07c800/N-RRSS-WEB_08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312231/upto-700xauto/6b07c7ff/N-RRSS-WEB_03.jpeg"
+   ],
+   "excerpt": "Amu , written and published by Ene Ediciones , reflects on the relationship between the individual and society. How much do we absorb from others? The cover invites you to look and recognize yourself in the reflection."
+  },
+  {
+   "id": "81864",
+   "title": "Black Space Riders – Amoretum Vol. 1 & 2 album art",
+   "url": "https://fontsinuse.com/uses/81864/black-space-riders-amoretum-vol-1-and-2-album",
+   "date": "2026-12-02T08:08:06.000Z",
+   "author": "Jakob Maser",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "87146",
+     "name": "Ambrosia",
+     "url": "https://fontsinuse.com/typefaces/87146/ambrosia-schnorr",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5039/440/4/5bcdd39d/ambrosia-schnorr.png"
+    },
+    {
+     "id": "3514",
+     "name": "ITC Stoclet",
+     "url": "https://fontsinuse.com/typefaces/3514/itc-stoclet",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3514/400/4/6b0fd1e7/itc-stoclet.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312299/upto-700xauto/6b0fce9d/black-space-riders--amoretum-vol-1-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312300/upto-700xauto/6b0fcea3/black-space-riders--amoretum-vol-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312298/upto-700xauto/6b086094/black-space-riders--amoretum-cd.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312301/upto-700xauto/6b0fcead/black-space-riders--t-shirt.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312302/upto-700xauto/6b0860eb/black-space-riders--tourplakate.jpeg"
+   ],
+   "excerpt": "The visual identity for Amoretum Vol. 1 & 2 (2018) by German heavy psychedelic space rock band Black Space Riders draws on Art Nouveau. This approach was deliberately chosen to reflect the craftsmanship of the band's music and the album’s themes of love…"
+  },
   {
    "id": "81419",
    "title": "Bloomberg Businessweek, November 1, 2026,“The Future of Sports”",
@@ -469,7 +1000,7 @@
      "id": "12",
      "name": "Neue Haas Grotesk",
      "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b0eaf18/neue-haas-grotesk.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b10d5dc/neue-haas-grotesk.png"
     },
     {
      "id": "187865",
@@ -530,7 +1061,7 @@
    "url": "https://fontsinuse.com/uses/81485/herland-by-charlotte-perkins-gilman-open-edit",
    "date": "2026-12-01T11:21:37.000Z",
    "author": "Thomas BOUILLET",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "250487",
