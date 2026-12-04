@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-03T10:09:42.786Z",
+ "updated": "2026-12-04T16:55:25.654Z",
  "day": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "picks": [
-   "239928",
-   "156779",
-   "237278",
-   "47973",
-   "44626",
-   "109442",
-   "47160",
-   "217693",
-   "15"
+   "250486",
+   "248190",
+   "159388",
+   "229524",
+   "234417",
+   "150962",
+   "187865",
+   "213995",
+   "4336"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-03",
-   "picks": [
-    "236",
-    "229524",
-    "248190",
-    "150962",
-    "7239",
-    "47527",
-    "250623",
-    "248634",
-    "1712"
-   ]
-  },
   {
    "date": "2026-11-04",
    "picks": [
@@ -434,9 +420,287 @@
     "217693",
     "15"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "picks": [
+    "250486",
+    "248190",
+    "159388",
+    "229524",
+    "234417",
+    "150962",
+    "187865",
+    "213995",
+    "4336"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "74590",
+   "title": "Colloque SHESL 2026",
+   "url": "https://fontsinuse.com/uses/74590/colloque-shesl-2026-1",
+   "date": "2026-12-04T11:17:17.000Z",
+   "author": "Yorel Cayla",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "184618",
+     "name": "HEX Franklin",
+     "url": "https://fontsinuse.com/typefaces/184618/hex-franklin",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9647/440/4/6351bae5/hex-franklin.png"
+    },
+    {
+     "id": "247190",
+     "name": "Olivier 75",
+     "url": "https://fontsinuse.com/typefaces/247190/olivier-75",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17450/440/4/6b035c69/olivier-75.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/305/304743/upto-700xauto/6ab3c052/wa75-affiche-sorbonne-00.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304744/upto-700xauto/6b12a16f/wa75-affiche-sorbonne-02.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304745/upto-700xauto/6ab3db54/wa75-affiche-sorbonne-04.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304747/upto-700xauto/6ab3c07a/wa75-depliant-sorbonne-03.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304746/upto-700xauto/6ab3c07a/wa75-affiche-sorbonne-06.webp"
+   ],
+   "excerpt": "The conference Versification et histoire des idées linguistiques (“Versification and the History of Linguistic Ideas”), organized by Romain Benini and Pierre-Yves Testenoire, took place from 21 to 23 January 2026 at the Sorbonne Nouvelle University in Paris."
+  },
+  {
+   "id": "80749",
+   "title": "Marked Territory by Seba Kurtis",
+   "url": "https://fontsinuse.com/uses/80749/marked-territory-by-seba-kurtis",
+   "date": "2026-12-04T11:14:50.000Z",
+   "author": "Swiss Typefaces",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "244625",
+     "name": "Only Extended",
+     "url": "https://fontsinuse.com/typefaces/244625/only-extended",
+     "sample": "https://assets.fontsinuse.com/static/samples/16/15964/440/4/68541281/only-extended.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306951/upto-700xauto/6ad0e384/markedterritory_2048x1638_crop_center.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306953/upto-700xauto/6ad0e33d/markedterritory-8_2048x1638_crop_center.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306954/upto-700xauto/6ad0e33d/markedterritory-4_2048x2048.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306955/upto-700xauto/6ad0e340/markedterritory-3_2048x2048.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308925/upto-700xauto/6ae31187/markedterritory-5_2048x2048.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306952/upto-700xauto/6aec5952/SnapInsta-to_709770786_18551574538068557_5001725234529740616_n.jpeg"
+   ],
+   "excerpt": "Marked Territory is a photobook by Seba Kurtis , published by Milan-based Cult Pictures in summer 2026. It brings together photographs taken in East Jerusalem, the West Bank, and Tel Aviv, many of them altered with red overlays through which Kurtis redraws…"
+  },
+  {
+   "id": "78361",
+   "title": "La Fabrique du Regard",
+   "url": "https://fontsinuse.com/uses/78361/la-fabrique-du-regard",
+   "date": "2026-12-04T11:10:36.000Z",
+   "author": "NaN",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "219986",
+     "name": "Nan Metrify A",
+     "url": "https://fontsinuse.com/typefaces/219986/nan-metrify-a",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11828/440/4/6491dbdc/nan-metrify-a.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/296/295118/upto-700xauto/6b129fcd/01_affiche.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/296/295123/upto-700xauto/6afb0986/lebal-fdr4-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/296/295120/upto-700xauto/6afb0986/03_postinstagram-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/296/295122/upto-700xauto/6afb0986/05_lebal-fdr4-supports.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/296/295119/upto-700xauto/6afb0986/02_lebal-fdr4-affiche.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/296/295121/upto-700xauto/6afb0986/04_lebal-fdr4-png%20.png"
+   ],
+   "excerpt": "Located on the site of a former ballroom behind Place de Clichy, le Bal is an exhibition space dedicated to documentary imagery that opened in 2010. Its educational program, La Fabrique du Regard (“The fabric of the sight”), aims to use images to teach…"
+  },
+  {
+   "id": "81581",
+   "title": "RUFA Annual Report 2025",
+   "url": "https://fontsinuse.com/uses/81581/rufa-annual-report-2025",
+   "date": "2026-12-04T10:41:29.000Z",
+   "author": "intornodesign",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "81040",
+     "name": "Blacker",
+     "url": "https://fontsinuse.com/typefaces/81040/blacker",
+     "sample": "https://assets.fontsinuse.com/static/renders/93/81040/400/4/6b1298da/blacker.png"
+    },
+    {
+     "id": "175611",
+     "name": "Marcovaldo",
+     "url": "https://fontsinuse.com/typefaces/175611/marcovaldo",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9429/440/4/61ea6719/marcovaldo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310964/upto-700xauto/6afb3098/post_annual_25_behance-09.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310956/upto-700xauto/6b129950/post_annual_25_behance-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310973/upto-700xauto/6afb3021/post_annual_25_behance-12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310965/upto-700xauto/6afb3021/post_annual_25_behance-10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310958/upto-700xauto/6afb3021/post_annual_25_behance-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310972/upto-700xauto/6afb3021/post_annual_25_behance-11.jpeg"
+   ],
+   "excerpt": "The new edition of the Rome University of Fine Arts (RUFA) Annual Report, conceived as an act of cultural and collective rebirth, goes beyond documenting the year’s activities to become a visual manifesto of awareness, humanity, and shared vision."
+  },
+  {
+   "id": "81541",
+   "title": "Middlemen. Literary Agents and the Making of American Fiction by Laura B. McGrath",
+   "url": "https://fontsinuse.com/uses/81541/middlemen-literary-agents-and-the-making-of-a",
+   "date": "2026-12-04T10:31:56.000Z",
+   "author": "CJ Dunn",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "102260",
+     "name": "Louvette",
+     "url": "https://fontsinuse.com/typefaces/102260/louvette",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5705/440/4/5cfec4ae/louvette.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310805/upto-700xauto/6af8c17f/Louvette_in_use_Middlemen_cover_IMG_4743_v2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310803/upto-700xauto/6af8c214/Louvette_in_use_Middlemen_back_cover_IMG_4745_v2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310807/upto-700xauto/6af8c214/Louvette_in_use_Middlemen_inside_left_IMG_4746_v2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310806/upto-700xauto/6af8c214/Louvette_in_use_Middlemen_inside_right_IMG_4748_v2.jpeg"
+   ],
+   "excerpt": "The typography of the Middlemen jacket is a great example of how to use multiple optical sizes, weights, and italics of a single typeface family together: Louvette . The cover uses Louvette Display Ultra, with a center-aligned layout and only the title…"
+  },
+  {
+   "id": "81499",
+   "title": "Kaleido",
+   "url": "https://fontsinuse.com/uses/81499/kaleido",
+   "date": "2026-12-04T10:30:00.000Z",
+   "author": "Flavia Basile",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "124067",
+     "name": "Sprat",
+     "url": "https://fontsinuse.com/typefaces/124067/sprat",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6541/440/4/69c23f09/sprat.png"
+    },
+    {
+     "id": "13320",
+     "name": "Alegreya",
+     "url": "https://fontsinuse.com/typefaces/13320/alegreya",
+     "sample": "https://assets.fontsinuse.com/static/renders/17/13320/400/4/6b12d510/alegreya.png"
+    },
+    {
+     "id": "32485",
+     "name": "Alegreya Sans",
+     "url": "https://fontsinuse.com/typefaces/32485/alegreya-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1358/440/4/5b894881/alegreya-sans.png"
+    },
+    {
+     "id": "39843",
+     "name": "Oswald",
+     "url": "https://fontsinuse.com/typefaces/39843/oswald",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1897/440/4/570e211d/oswald.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310727/upto-700xauto/6af71f9b/kaleido3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310728/upto-700xauto/6af71f9b/kaleido4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310729/upto-700xauto/6af71f9c/kaleido5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310726/upto-700xauto/6af71f99/kaleido2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310730/upto-700xauto/6af71f59/kaleido6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310731/upto-700xauto/6af71f5a/kaleido7.jpeg"
+   ],
+   "excerpt": "Kaleido is a concept for an atypical mineralogic magazine. Born to bring something special to the Bachelor’s Degree table of the Rome University of Fine Arts (RUFA) , it shows different points of view on crystals and minerals through it's intertwined…"
+  },
+  {
+   "id": "72569",
+   "title": "Serendipity in the Kitchen and Beyond. 30 Untold Food Stories",
+   "url": "https://fontsinuse.com/uses/72569/serendipity-in-the-kitchen-and-beyond-30-unto",
+   "date": "2026-12-04T10:27:23.000Z",
+   "author": "Netta Szabo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32007",
+     "name": "Gt Sectra",
+     "url": "https://fontsinuse.com/typefaces/32007/gt-sectra",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1056/440/4/570e208b/gt-sectra.png"
+    },
+    {
+     "id": "7494",
+     "name": "Gt Haptik",
+     "url": "https://fontsinuse.com/typefaces/7494/gt-haptik",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/152/440/4/570e1ff6/gt-haptik.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310858/upto-700xauto/6b1295b5/Thumbnail-1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310862/upto-700xauto/6afacf8b/Netta%20Szabo%2030%20Untold%20Food%20Stories%20Book%20Design%20Large.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310863/upto-700xauto/6afacfc7/Netta%20Szabo%2030%20Untold%20Food%20Stories%20Book%20Design%202.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310865/upto-700xauto/6afad063/Netta%20Szabo%2030%20Untold%20Food%20Stories%20Book%20Design%203.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310866/upto-700xauto/6afad06b/Netta%20Szabo%2030%20Untold%20Food%20Stories%20Detail%204.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310867/upto-700xauto/6afad095/Netta%20Szabo%2030%20Untold%20Food%20Stories%20Detail%205.png"
+   ],
+   "excerpt": "This is my graduation book project at LUCA School of Arts , Ghent, featuring 30 self-collected food stories that were invented accidentally. The book has three main sections: The Fairy Tales, The Blurry Myths and The True Legends. The design has been…"
+  },
+  {
+   "id": "81551",
+   "title": "The Value Keeper",
+   "url": "https://fontsinuse.com/uses/81551/the-value-keeper",
+   "date": "2026-12-04T10:01:29.000Z",
+   "author": "Stan Partalev",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "209690",
+     "name": "Bion",
+     "url": "https://fontsinuse.com/typefaces/209690/bion",
+     "sample": "https://assets.fontsinuse.com/static/renders/357/209690/400/4/6b128f7a/bion.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310826/upto-700xauto/6b129024/IMG_5869.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310825/upto-700xauto/6af9fc85/IMG_5847.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310827/upto-700xauto/6b129007/IMG_5938.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310828/upto-700xauto/6af9fc82/IMG_5990.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310829/upto-700xauto/6af9fc84/IMG_6006%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310830/upto-700xauto/6af9fc87/IMG_6055.jpeg"
+   ],
+   "excerpt": "Created for Tavex , a leading precious metals dealer, The Value Keeper / пазителят на стойност is Bulgaria’s first interactive exhibition on gold investment. Its five chapters make complex financial history accessible, presenting gold as a guardian of…"
+  },
+  {
+   "id": "81598",
+   "title": "Zyme Kombucha",
+   "url": "https://fontsinuse.com/uses/81598/zyme-kombucha",
+   "date": "2026-12-04T08:36:00.000Z",
+   "author": "WrittenShape Type Foundry",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "167778",
+     "name": "Gaya",
+     "url": "https://fontsinuse.com/typefaces/167778/gaya",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8746/440/4/6145a85d/gaya.png"
+    },
+    {
+     "id": "191940",
+     "name": "Messina Sans Mono",
+     "url": "https://fontsinuse.com/typefaces/191940/messina-sans-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9877/440/4/6274e989/messina-sans-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311059/upto-700xauto/6afc3e51/00.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311060/upto-700xauto/6afc3e52/01.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311061/upto-700xauto/6afc3e53/02.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311062/upto-700xauto/6afc3e54/03.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311063/upto-700xauto/6afc3e55/04.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311064/upto-700xauto/6afc3e55/05.webp"
+   ],
+   "excerpt": "In 2026, Bureau Carvalho used Gaya from WrittenShape for the logo and the social media communication of Zyme Kombucha , alongside Messina Sans Mono from Luzi Type . The designer added an interesting bubble effect to the contours of the font to refer to the…"
+  },
   {
    "id": "81087",
    "title": "Auto dos anfitriões exhibition catalog",
@@ -460,7 +724,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/309/308429/upto-700xauto/6adf5dd0/garnier-inuse_auto-dos-anfitrioes_07.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/309/308430/upto-700xauto/6adf5dd2/garnier-inuse_auto-dos-anfitrioes_09.jpeg"
    ],
-   "excerpt": "Auto dos Antifriões (“The Act of the Hosts”) accompanies the exhibition by the same name, on display at the Serralves Museum of Contemporary Art, in Porto. The exhibition brings together pieces by twenty international and Portuguese contemporary artists,…"
+   "excerpt": "Auto dos Antifriões / The Act of the Hosts accompanies the exhibition by the same name , on display at the Serralves Museum of Contemporary Art, in Porto. The exhibition brings together pieces by twenty international and Portuguese contemporary artists,…"
   },
   {
    "id": "81566",
@@ -495,11 +759,11 @@
   },
   {
    "id": "80970",
-   "title": "Hans Gerber und Sabine Hertig – Interfaces of Sight",
-   "url": "https://fontsinuse.com/uses/80970/hans-gerber-und-sabine-hertig-interfaces-of-s",
+   "title": "Hans Gerber and Sabine Hertig – Interfaces of Sight exhibition catalog",
+   "url": "https://fontsinuse.com/uses/80970/hans-gerber-and-sabine-hertig-interfaces-of-s",
    "date": "2026-12-03T03:59:00.000Z",
    "author": "Omnitype",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "245167",
@@ -512,16 +776,16 @@
     "https://assets.fontsinuse.com/static/use-media-items/308/307895/upto-700xauto/6b10da38/Hertig-Gerber-Catalogue_IG_1080x1350_02-01.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/308/307896/upto-700xauto/6ad88056/Hertig-Gerber-Catalogue_IG_1080x1350_02-02.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/308/307897/upto-700xauto/6ad88058/Hertig-Gerber-Catalogue_IG_1080x1350_02-03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307899/upto-700xauto/6ad8805a/Hertig-Gerber-Catalogue_IG_1080x1350_02-05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307904/upto-700xauto/6ad8805f/Hertig-Gerber-Catalogue_IG_1080x1350_02-10.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307906/upto-700xauto/6ad88061/Hertig-Gerber-Catalogue_IG_1080x1350_02-12.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/308/307899/upto-700xauto/6b118200/Hertig-Gerber-Catalogue_IG_1080x1350_02-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313267/upto-700xauto/6b118200/FastDL-io_instagram_720p_hd%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307904/upto-700xauto/6b1181fe/Hertig-Gerber-Catalogue_IG_1080x1350_02-10.jpeg"
    ],
-   "excerpt": "The dual exhibition Schnittstellen der Sicht (“Interfaces of Sight”) in Kunstmuseum Thun explores the work of Hans Gerber (1910–1978) and Sabine Hertig (1982–). At the heart of both practices, shaped by different historical contexts, lies the medium of…"
+   "excerpt": "The dual exhibition Schnittstellen der Sicht / Interfaces of Sight at Kunstmuseum Thun explores the work of Hans Gerber (1910–1978) and Sabine Hertig (1982–). At the heart of both practices, shaped by different historical contexts, lies the medium of collage."
   },
   {
    "id": "81528",
-   "title": "Yan 1956. Jean Dieuzaide et son voyage en Sardaigne",
-   "url": "https://fontsinuse.com/uses/81528/yan-1956-jean-dieuzaide-et-son-voyage-en-sard",
+   "title": "Yan 1956. Jean Dieuzaide e il suo viaggio in Sardegna / Jean Dieuzaide et son voyage en Sardaigne",
+   "url": "https://fontsinuse.com/uses/81528/yan-1956-jean-dieuzaide-e-il-suo-viaggio-in-s",
    "date": "2026-12-03T03:09:47.000Z",
    "author": "Luigi Stanga",
    "staffPick": false,
@@ -541,7 +805,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/311/310752/upto-700xauto/6af7f959/DIEUZAIDETavola%20da%20disegno%206.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/311/310759/upto-700xauto/6af7f962/LS021456%20copia.jpeg"
    ],
-   "excerpt": "This catalog accompanies the first retrospective dedicated to the Jean Dieuzaide Collection, held in the Museo della Vita e delle Tradizioni Popolari Sarde from June 2026 to september 2027, in collaboration with ISRE, Creatività Contemporanea, Archives de…"
+   "excerpt": "This catalog accompanies the first retrospective dedicated to the Jean Dieuzaide Collection, held in the Museo della Vita e delle Tradizioni Popolari Sarde from June 2026 to September 2027, in collaboration with ISRE, Creatività Contemporanea, Archives de…"
   },
   {
    "id": "81491",
@@ -790,7 +1054,7 @@
      "id": "27014",
      "name": "Rollerscript",
      "url": "https://fontsinuse.com/typefaces/27014/rollerscript",
-     "sample": "https://assets.fontsinuse.com/static/renders/31/27014/400/4/6b0fdaa5/rollerscript.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/31/27014/400/4/6b127722/rollerscript.png"
     },
     {
      "id": "247862",
@@ -1064,10 +1328,10 @@
    "staffPick": true,
    "typefaces": [
     {
-     "id": "250487",
-     "name": "Implicit Display",
-     "url": "https://fontsinuse.com/typefaces/250487/implicit-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19383/440/4/6ad1048e/implicit-display.png"
+     "id": "250486",
+     "name": "Implicit",
+     "url": "https://fontsinuse.com/typefaces/250486/implicit",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19382/440/4/6b0f85a4/implicit.png"
     },
     {
      "id": "239928",
