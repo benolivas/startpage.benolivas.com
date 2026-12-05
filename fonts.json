@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-04T16:55:25.654Z",
+ "updated": "2026-12-05T17:07:03.604Z",
  "day": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "picks": [
-   "250486",
-   "248190",
-   "159388",
-   "229524",
-   "234417",
-   "150962",
-   "187865",
-   "213995",
-   "4336"
+   "65",
+   "245228",
+   "43",
+   "40239",
+   "1781",
+   "168562",
+   "217463",
+   "237636",
+   "159017"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-04",
-   "picks": [
-    "245228",
-    "65",
-    "80",
-    "229972",
-    "229211",
-    "231255",
-    "217740",
-    "109876",
-    "1719"
-   ]
-  },
   {
    "date": "2026-11-05",
    "picks": [
@@ -434,9 +420,290 @@
     "213995",
     "4336"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "picks": [
+    "65",
+    "245228",
+    "43",
+    "40239",
+    "1781",
+    "168562",
+    "217463",
+    "237636",
+    "159017"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "78506",
+   "title": "Onyx",
+   "url": "https://fontsinuse.com/uses/78506/onyx",
+   "date": "2026-12-05T11:23:12.000Z",
+   "author": "Bloom Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250753",
+     "name": "Agate Recut",
+     "url": "https://fontsinuse.com/typefaces/250753/agate-recut",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19641/440/4/6afc5ff3/agate-recut.png"
+    },
+    {
+     "id": "109433",
+     "name": "Radio Grotesk",
+     "url": "https://fontsinuse.com/typefaces/109433/radio-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5946/440/4/63ca5f83/radio-grotesk.png"
+    },
+    {
+     "id": "210356",
+     "name": "Fragment Mono",
+     "url": "https://fontsinuse.com/typefaces/210356/fragment-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10530/440/4/633e95b1/fragment-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311079/upto-700xauto/6afc6026/Screenshot%202026-11-13%20at%2022-51-31%20About%20%E2%80%94%20Onyx.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313377/upto-700xauto/6b13f3a6/Screenshot%202026-12-05%20at%2012-20-00%20Onyx%20Immune%20data%20for%20precision%20medicine.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311081/upto-700xauto/6afc5e94/Screenshot%202026-11-13%20at%2022-52-25%20Onyx%20Immune%20data%20for%20precision%20medicine.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311078/upto-700xauto/6afc5ed5/Screenshot%202026-11-13%20at%2022-50-58%20Become%20an%20Onyx%20research%20member.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313378/upto-700xauto/6b13f3aa/Screenshot%202026-12-05%20at%2012-20-12%20Onyx%20Immune%20data%20for%20precision%20medicine.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313379/upto-700xauto/6b13f3b0/Screenshot%202026-12-05%20at%2012-20-40%20Autoimmune%20diseases%20study%20%E2%80%94%20Onyx.png"
+   ],
+   "excerpt": "Onyx is a biotechnology research collective based in Berkeley, California, focused on precision medicine, immunology, and aging."
+  },
+  {
+   "id": "81604",
+   "title": "25 Years of the Taubira Law anniversary identity",
+   "url": "https://fontsinuse.com/uses/81604/25-years-of-the-taubira-law-anniversary-ident",
+   "date": "2026-12-05T11:11:12.000Z",
+   "author": "O'Plérou",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250400",
+     "name": "Os Gagnoa Core",
+     "url": "https://fontsinuse.com/typefaces/250400/os-gagnoa-core",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19316/440/4/6ac62a51/os-gagnoa-core.png"
+    },
+    {
+     "id": "44132",
+     "name": "Brother 1816",
+     "url": "https://fontsinuse.com/typefaces/44132/brother-1816",
+     "sample": "https://assets.fontsinuse.com/static/renders/54/44132/400/4/6b13f151/brother-1816.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311110/upto-700xauto/6b13f158/LOGOTAUBIRA.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311112/upto-700xauto/6b13efb7/L%E2%80%99ann%C3%A9e%202026%20marque%20les%2025%20ans%20du%20vote%20%C3%A0%20lunanimit%C3%A9%20du%20Parlement%20de%20la%20loi%20dite%20%C2%AB%20Taubira%20%C2%BB%20du%20.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311113/upto-700xauto/6afc7618/L%E2%80%99ann%C3%A9e%202026%20marque%20les%2025%20ans%20du%20vote%20%C3%A0%20lunanimit%C3%A9%20du%20Parlement%20de%20la%20loi%20dite%20%C2%AB%20Taubira%20%C2%BB%20du%20-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311111/upto-700xauto/6afc7618/image.jpeg"
+   ],
+   "excerpt": "2026 marks the 25th anniversary of France’s Taubira Law , unanimously adopted by Parliament on 21 May 2001. The law formally recognised the transatlantic slave trade and slavery as crimes against humanity, marking a significant milestone in France’s…"
+  },
+  {
+   "id": "81344",
+   "title": "Zeitler Design",
+   "url": "https://fontsinuse.com/uses/81344/zeitler-design",
+   "date": "2026-12-05T11:02:00.000Z",
+   "author": "Sarah Schroeder",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248188",
+     "name": "Bárur",
+     "url": "https://fontsinuse.com/typefaces/248188/barur",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18085/440/4/69ea0b3e/barur.png"
+    },
+    {
+     "id": "234322",
+     "name": "Ceraph",
+     "url": "https://fontsinuse.com/typefaces/234322/ceraph",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13309/440/4/66389908/ceraph.png"
+    },
+    {
+     "id": "121625",
+     "name": "IvyPresto",
+     "url": "https://fontsinuse.com/typefaces/121625/ivypresto",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6416/440/4/5e5e7d35/ivypresto.png"
+    },
+    {
+     "id": "4556",
+     "name": "Trajan",
+     "url": "https://fontsinuse.com/typefaces/4556/trajan",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4556/400/4/6b13fd3e/trajan.png"
+    },
+    {
+     "id": "32058",
+     "name": "Karla",
+     "url": "https://fontsinuse.com/typefaces/32058/karla",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1092/440/4/570e2093/karla.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313382/upto-700xauto/6b13f9ed/logo.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313386/upto-700xauto/6b13facc/Screenshot%202026-12-05%20at%2012-50-15%20Zeitler%20Design%20Branding%20%26%20Website%20Design%20Studio.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309844/upto-700xauto/6b13facc/Bildschirmfoto%202026-06-23%20um%2014-23-16.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313385/upto-700xauto/6b13facc/Screenshot%202026-12-05%20at%2012-50-26%20Zeitler%20Design%20Branding%20%26%20Website%20Design%20Studio.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313384/upto-700xauto/6b13facb/Screenshot%202026-12-05%20at%2012-50-37%20Zeitler%20Design%20Branding%20%26%20Website%20Design%20Studio.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313383/upto-700xauto/6b13facc/Screenshot%202026-12-05%20at%2012-50-58%20Zeitler%20Design%20Branding%20%26%20Website%20Design%20Studio.png"
+   ],
+   "excerpt": "Zeitler Design is a branding and web design studio. For its own rebrand, the studio built a new identity and a webflow website meant to show its process and strategic thinking, not just its finished work. Founder Kate Zeitler calls it “a showpiece, a…"
+  },
+  {
+   "id": "81575",
+   "title": "FOON",
+   "url": "https://fontsinuse.com/uses/81575/foon",
+   "date": "2026-12-05T11:00:00.000Z",
+   "author": "boldstudio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "148343",
+     "name": "Bb Casual",
+     "url": "https://fontsinuse.com/typefaces/148343/bb-casual",
+     "sample": "https://assets.fontsinuse.com/static/renders/157/148343/400/4/6b13ecd9/bb-casual.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310918/upto-700xauto/6b13ec79/Screenshot%202022-01-10%20at%2015-58-26.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310923/upto-700xauto/6b13ec80/foon_03.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310924/upto-700xauto/6b13ec80/foon_01.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310922/upto-700xauto/6b13ed26/foon_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310927/upto-700xauto/6afb16ed/foon_06.png"
+   ],
+   "excerpt": "@f:BB Casual was used for the branding of the short-lived design agency FOON (2021–22). The typeface’s letters and icons were used for various applications, such as the website , logo, social media , avatar, and business stationery."
+  },
+  {
+   "id": "81600",
+   "title": "Anchavida",
+   "url": "https://fontsinuse.com/uses/81600/anchavida",
+   "date": "2026-12-05T10:59:00.000Z",
+   "author": "Lolo López",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "126975",
+     "name": "Manrope",
+     "url": "https://fontsinuse.com/typefaces/126975/manrope",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7041/440/4/5f38054e/manrope.png"
+    },
+    {
+     "id": "246209",
+     "name": "Bootzy Tm",
+     "url": "https://fontsinuse.com/typefaces/246209/bootzy-tm",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17151/440/4/693028da/bootzy-tm.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311076/upto-700xauto/6afc454e/Frame%207.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311075/upto-700xauto/6afc4829/Frame%208.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311073/upto-700xauto/6b13f452/Frame%20213.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311074/upto-700xauto/6afc468d/Frame%20211.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311072/upto-700xauto/6b13eed2/Frame%20223.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313376/upto-700xauto/6b13eed2/Screenshot%202026-12-05%20at%2011-59-08%20El%20taller%20-%20Anchavida.png"
+   ],
+   "excerpt": "Anchavida is a textile printing studio in Murcia with an urban vibe. It uses a variety of techniques, such as screen printing, embroidery, and DTF, and stands out for its attention to detail and its warm, personalized approach to each client."
+  },
+  {
+   "id": "81639",
+   "title": "Women’s Eredivisie matchday",
+   "url": "https://fontsinuse.com/uses/81639/women-s-eredivisie-matchday",
+   "date": "2026-12-05T10:50:00.000Z",
+   "author": "Joeri Gosens",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "216927",
+     "name": "Mona Sans",
+     "url": "https://fontsinuse.com/typefaces/216927/mona-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10958/440/4/63948366/mona-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311283/upto-700xauto/6afd808b/Vrouwen%20Eredivisie%20-%20PSV%20-%20AJA%20-%204x5.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311284/upto-700xauto/6afd809f/Vrouwen%20Eredivisie%20-%20Kampioensvisual%20PSV%204x5%20Social.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311285/upto-700xauto/6afd80ad/Vrouwen%20Eredivisie%20-%20AJA%20-%20FEY%20-%204x5%20Final.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311286/upto-700xauto/6afd80c1/Vrouwen%20Eredivisie%20-%20AJA-TWE%204x5.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311287/upto-700xauto/6afd80c8/Vrouwen%20Eredivisie%20-%20PSV%20-%20FEY%20-%204x5%20-%20Final.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311288/upto-700xauto/6afd80f8/Vrouwen%20Eredivisie%20-%20TWE-AJA%20-%204x5%20V3.png"
+   ],
+   "excerpt": "Custom matchday graphics for the Women’s Eredivisie, the top tier of women’s football in the Netherlands. Designed for key moments across the season including top fixtures between clubs like Ajax, PSV, Feyenoord, and FC Twente, European qualifiers, and…"
+  },
+  {
+   "id": "80457",
+   "title": "10X Athletic protein bars",
+   "url": "https://fontsinuse.com/uses/80457/10x-athletic-protein-bars",
+   "date": "2026-12-05T10:44:42.000Z",
+   "author": "Noramble",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "10685",
+     "name": "Arboria",
+     "url": "https://fontsinuse.com/typefaces/10685/arboria",
+     "sample": "https://assets.fontsinuse.com/static/renders/10/10685/400/4/6b13eb1b/arboria.png"
+    },
+    {
+     "id": "45323",
+     "name": "Poppins",
+     "url": "https://fontsinuse.com/typefaces/45323/poppins",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310886/upto-700xauto/6b12d093/10X%20Pile.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310883/upto-700xauto/6b12ce15/0433_ArrayTwist.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310882/upto-700xauto/6b12ce16/0322_BrightLedBG_Ease.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310887/upto-700xauto/6b12ce16/Brownie_Bar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313316/upto-700xauto/6b12ce4e/CHOCOLATEBROWNIE6.webp"
+   ],
+   "excerpt": "Most protein bars rely on cheaper protein blends, but 10X Athletic has produced a protein bar that has whey protein at its core as their unique selling point. We were hired to create a visual that feels cohesive with the brand’s new premium direction."
+  },
+  {
+   "id": "81539",
+   "title": "Tunnel of Hope website",
+   "url": "https://fontsinuse.com/uses/81539/tunnel-of-hope-website",
+   "date": "2026-12-05T10:41:14.000Z",
+   "author": "Oli Uygun",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "28465",
+     "name": "Special Elite",
+     "url": "https://fontsinuse.com/typefaces/28465/special-elite",
+     "sample": "https://assets.fontsinuse.com/static/renders/32/28465/400/4/6b13ea4b/special-elite.png"
+    },
+    {
+     "id": "44330",
+     "name": "Crimson",
+     "url": "https://fontsinuse.com/typefaces/44330/crimson",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3071/440/4/5fbcef1d/crimson.png"
+    },
+    {
+     "id": "157971",
+     "name": "Reenie Beanie",
+     "url": "https://fontsinuse.com/typefaces/157971/reenie-beanie",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8208/440/4/60979810/reenie-beanie.png"
+    },
+    {
+     "id": "250853",
+     "name": "La Belle Aurore",
+     "url": "https://fontsinuse.com/typefaces/250853/la-belle-aurore",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19728/440/4/6b13c3f9/la-belle-aurore.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313369/upto-700xauto/6b13e9e4/Screenshot%202026-12-05%20at%2011-38-25%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313374/upto-700xauto/6b13ea78/Screenshot%202026-12-05%20at%2011-36-01%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313372/upto-700xauto/6b13e9f3/Screenshot%202026-12-05%20at%2011-36-45%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313370/upto-700xauto/6b13e9f3/Screenshot%202026-12-05%20at%2011-38-06%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313371/upto-700xauto/6b13e9f1/Screenshot%202026-12-05%20at%2011-37-53%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png"
+   ],
+   "excerpt": "Tunnel of Hope is a book, a journal and a community that Florent Coudyser started after his ALS diagnosis. Atelier WOO , a brand studio in New York, illustrated the book and designed the brand and the website. Special Elite sets the headlines like a typed…"
+  },
   {
    "id": "74590",
    "title": "Colloque SHESL 2026",
@@ -646,6 +913,28 @@
    "excerpt": "This is my graduation book project at LUCA School of Arts , Ghent, featuring 30 self-collected food stories that were invented accidentally. The book has three main sections: The Fairy Tales, The Blurry Myths and The True Legends. The design has been…"
   },
   {
+   "id": "81171",
+   "title": "Márton Kállai – Matuzsálemek",
+   "url": "https://fontsinuse.com/uses/81171/marton-kallai-matuzsalemek",
+   "date": "2026-12-04T10:19:18.000Z",
+   "author": "Agnes Herr",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "5444",
+     "name": "Borges",
+     "url": "https://fontsinuse.com/typefaces/5444/borges",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12645/440/4/656df017/borges.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308919/upto-700xauto/6b1294be/IMG_2441_c.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313285/upto-700xauto/6b1294c0/43_borito-foto-matuzsalemek-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308918/upto-700xauto/6b1294c0/IMG_2414_c.jpeg"
+   ],
+   "excerpt": "The photo book Matuzsálemek (Methuselahs) is the result of a five-year journey among the great trees of Hungary. The series, which explores the beauty and fragility of these trees as well as the state of our environment at the end of the first quarter of…"
+  },
+  {
    "id": "81551",
    "title": "The Value Keeper",
    "url": "https://fontsinuse.com/uses/81551/the-value-keeper",
@@ -700,6 +989,30 @@
     "https://assets.fontsinuse.com/static/use-media-items/312/311064/upto-700xauto/6afc3e55/05.webp"
    ],
    "excerpt": "In 2026, Bureau Carvalho used Gaya from WrittenShape for the logo and the social media communication of Zyme Kombucha , alongside Messina Sans Mono from Luzi Type . The designer added an interesting bubble effect to the contours of the font to refer to the…"
+  },
+  {
+   "id": "81610",
+   "title": "“Time, Sweet Time” calendar",
+   "url": "https://fontsinuse.com/uses/81610/time-sweet-time-calendar",
+   "date": "2026-12-04T02:24:00.000Z",
+   "author": "Benoît Bodhuin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "235073",
+     "name": "Politip",
+     "url": "https://fontsinuse.com/typefaces/235073/politip",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13523/440/4/66740285/politip.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311141/upto-700xauto/6afc9336/IMG_20261117_100512_170.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313380/upto-700xauto/6b13f5d8/FastDL-io_instagram_720p_hd%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313381/upto-700xauto/6b13f5da/FastDL-io_instagram_720p_hd.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311140/upto-700xauto/6afc92ff/IMG_20261117_100509_177.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311147/upto-700xauto/6afc9305/IMG_20261117_100529_127.jpeg"
+   ],
+   "excerpt": "Time, Sweet Time is a 2027 calendar designed by 2Hdesign (Huang Luan), accompanied by birthday gifts and goodies. The typeface used is Politip by Benoît Bodhuin ."
   },
   {
    "id": "81087",
