@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-05T17:07:03.604Z",
+ "updated": "2026-12-06T17:01:36.481Z",
  "day": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "picks": [
-   "65",
-   "245228",
-   "43",
-   "40239",
-   "1781",
-   "168562",
-   "217463",
-   "237636",
-   "159017"
+   "4457",
+   "184618",
+   "247190",
+   "240356",
+   "75763",
+   "250505",
+   "232375",
+   "242869",
+   "7413"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-05",
-   "picks": [
-    "4457",
-    "113112",
-    "235451",
-    "5196",
-    "7277",
-    "31513",
-    "3966",
-    "234407",
-    "202260"
-   ]
-  },
   {
    "date": "2026-11-06",
    "picks": [
@@ -434,9 +420,294 @@
     "237636",
     "159017"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "picks": [
+    "4457",
+    "184618",
+    "247190",
+    "240356",
+    "75763",
+    "250505",
+    "232375",
+    "242869",
+    "7413"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81971",
+   "title": "“Einmal Moin! reicht!” greeting card",
+   "url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
+   "date": "2026-12-06T13:14:00.000Z",
+   "author": "Guido Kühn",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "2210",
+     "name": "Stereo",
+     "url": "https://fontsinuse.com/typefaces/2210/stereo",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7422/440/4/5f997a15/stereo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313035/upto-700xauto/6b0ef02c/DSCF3449.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313036/upto-700xauto/6b0ef0a4/DSCF3448-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313037/upto-700xauto/6b11aa5a/DSCF3445-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313038/upto-700xauto/6b0ef0a9/DSCF3446-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313039/upto-700xauto/6b0ef0ab/DSCF3447-2.jpeg"
+   ],
+   "excerpt": "A rather rare typeface among the new additions to my type collection : Stereo ."
+  },
+  {
+   "id": "81816",
+   "title": "Nature Magazine, 1927–1928",
+   "url": "https://fontsinuse.com/uses/81816/nature-magazine-1927-1928",
+   "date": "2026-12-06T13:07:08.000Z",
+   "author": "Sage Naumann",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "6043",
+     "name": "Kennerley",
+     "url": "https://fontsinuse.com/typefaces/6043/kennerley",
+     "sample": "https://assets.fontsinuse.com/static/renders/7/6043/400/4/6b155dfd/kennerley.png"
+    },
+    {
+     "id": "4331",
+     "name": "Old Style No. 7",
+     "url": "https://fontsinuse.com/typefaces/4331/old-style-no-7",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4331/400/4/6b155dfd/old-style-no-7.png"
+    },
+    {
+     "id": "9602",
+     "name": "Linotype Antique No. 1",
+     "url": "https://fontsinuse.com/typefaces/9602/linotype-antique-no-1",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14339/440/4/6738ffea/linotype-antique-no-1.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312044/upto-700xauto/6b155e33/natural-in-use-1-californias-mammals-full.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312045/upto-700xauto/6b155e35/natural-in-use-2-surf-birds-nest-full.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312046/upto-700xauto/6b155e37/natural-in-use-3-a-morning-in-june-full.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312047/upto-700xauto/6b155e39/natural-in-use-3-a-morning-in-june-detail.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312048/upto-700xauto/6b155e3b/natural-in-use-2-surf-birds-nest-detail.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312049/upto-700xauto/6b155e3e/natural-in-use-1-californias-mammals-detail.jpeg"
+   ],
+   "excerpt": "Through the late 1920s, Nature Magazine , the monthly of the American Nature Association in Washington, D.C., set its article titles in Frederic Goudy’s Kennerley Italic. Titles often mix capitals, smaller capitals and swash capitals, as in “In Quest of…"
+  },
+  {
+   "id": "78969",
+   "title": "Jerry Reed – Alabama Wild Man album art, 1976 Pickwick reissue",
+   "url": "https://fontsinuse.com/uses/78969/jerry-reed-alabama-wild-man-album-art-1976-pi",
+   "date": "2026-12-06T11:39:21.000Z",
+   "author": "Javi Gonzalez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248524",
+     "name": "Random",
+     "url": "https://fontsinuse.com/typefaces/248524/random",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18307/440/4/6a14607d/random.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/299/298213/upto-700xauto/6a5b9f08/lp_alabama-wild-man_jerry-reed_0000.jpeg"
+   ],
+   "excerpt": "Jerry Reed’s Alabama Wild Man is a reissue of his self-titled album that was originally released by RCA in 1972. It came out in 1976 on the budget label Pickwick Records . The cover typeface is Random . Photography by Ashley Scott."
+  },
+  {
+   "id": "74950",
+   "title": "Michael Hoenig – Departure from the Northern Wasteland album art, 1987 Kuckuck reissue",
+   "url": "https://fontsinuse.com/uses/74950/michael-hoenig-departure-from-the-northern-wa",
+   "date": "2026-12-06T11:36:02.000Z",
+   "author": "Antoine Pazat",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4873",
+     "name": "Athenaeum",
+     "url": "https://fontsinuse.com/typefaces/4873/athenaeum",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4873/400/4/6b1548a3/athenaeum.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307500/upto-700xauto/6ad5ef86/3000x3000bb-100.jpeg"
+   ],
+   "excerpt": "Departure from the Northern Wasteland is an electronic music studio album by German composer Michael Hoenig . It was recorded in Aura Studio, Berlin, and released in 1978 by Warner Bros Records. Kuckuck Records reissued the album in 1987."
+  },
+  {
+   "id": "67504",
+   "title": "This Way travel guide series",
+   "url": "https://fontsinuse.com/uses/67504/this-way-travel-guide-series",
+   "date": "2026-12-06T11:25:26.000Z",
+   "author": "fangly",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "235150",
+     "name": "Erazure",
+     "url": "https://fontsinuse.com/typefaces/235150/erazure",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13532/440/4/667777cd/erazure.png"
+    },
+    {
+     "id": "3748",
+     "name": "Arcadia",
+     "url": "https://fontsinuse.com/typefaces/3748/arcadia",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11570/440/4/64524a92/arcadia.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b154627/futura.png"
+    },
+    {
+     "id": "52",
+     "name": "Times",
+     "url": "https://fontsinuse.com/typefaces/52/times",
+     "sample": "https://assets.fontsinuse.com/static/renders/392/52/400/4/6b154627/times.png"
+    },
+    {
+     "id": "3481",
+     "name": "Frutiger",
+     "url": "https://fontsinuse.com/typefaces/3481/frutiger",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/3481/400/4/6b154627/frutiger.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312497/upto-700xauto/6b0b0e5e/Algarve.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/255/254007/upto-700xauto/6b0b0e5e/71IN17hgd1L.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312496/upto-700xauto/6b0b180d/Cuba.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312129/upto-700xauto/6b0b1049/The%20American%20West.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312498/upto-700xauto/6b0b1051/Amsterdam.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312499/upto-700xauto/6b0b1461/Florence.jpeg"
+   ],
+   "excerpt": "This Way is a series of travel guides published by Swiss company JPM Publications, beginning in 1995. Besides English, the series is also published in French (as Cap sur ) and in German (as Richtung )."
+  },
+  {
+   "id": "81977",
+   "title": "Tom Morrison – The Adventures of Mighty Mouse album art, Rocking Horse",
+   "url": "https://fontsinuse.com/uses/81977/tom-morrison-the-adventures-of-mighty-mouse-a",
+   "date": "2026-12-06T11:18:09.000Z",
+   "author": "Gabriel Fumarulo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "215664",
+     "name": "Filmotype Misty",
+     "url": "https://fontsinuse.com/typefaces/215664/filmotype-misty",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16209/440/4/688b0060/filmotype-misty.png"
+    },
+    {
+     "id": "127823",
+     "name": "Filmotype Vodka",
+     "url": "https://fontsinuse.com/typefaces/127823/filmotype-vodka",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6996/440/4/5f255f0d/filmotype-vodka.png"
+    },
+    {
+     "id": "83074",
+     "name": "Filmotype Galaxy Gable Garfield Gamma",
+     "url": "https://fontsinuse.com/typefaces/83074/filmotype-galaxy-gable-garfield-gamma",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4798/440/4/5b61b4d8/filmotype-galaxy-gable-garfield-gamma.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313265/upto-700xauto/6b117dca/Might%20Mouse.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313266/upto-700xauto/6b117e95/888260083_28964305563179237_4307030058758407781_n-.png"
+   ],
+   "excerpt": "This Mighty Mouse record featuring voice actor Tom Morrison (1908–1978) and the original TV sound track voices was first released by Pickwick Records in 1962. Two years later, Diplomat Records reissued the album on their Rocking Horse label, with the same…"
+  },
+  {
+   "id": "81615",
+   "title": "Goosebumps SlappyWorld book series by R.L. Stine",
+   "url": "https://fontsinuse.com/uses/81615/goosebumps-slappyworld-book-series-by-r-l-and",
+   "date": "2026-12-06T11:16:00.000Z",
+   "author": "Derek Garrett",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "35025",
+     "name": "Story Brush",
+     "url": "https://fontsinuse.com/typefaces/35025/story-brush",
+     "sample": "https://assets.fontsinuse.com/static/renders/38/35025/400/4/6b1586e8/story-brush.png"
+    },
+    {
+     "id": "38788",
+     "name": "Spookhouse",
+     "url": "https://fontsinuse.com/typefaces/38788/spookhouse",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1682/440/4/570e20f6/spookhouse.png"
+    },
+    {
+     "id": "250757",
+     "name": "Voodoohouse",
+     "url": "https://fontsinuse.com/typefaces/250757/voodoohouse",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19644/440/4/6b1584b1/voodoohouse.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311167/upto-700xauto/6b1582fa/01%20Slappy_Birthday_to_You!_%28Cover%29_001.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313441/upto-700xauto/6b158286/1200.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313442/upto-700xauto/6b158286/1200.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313443/upto-700xauto/6b1583b2/1200.jpeg"
+   ],
+   "excerpt": "Goosebumps SlappyWorld is a series of children’s horror books by author R.L. Stine , launched for the 25th anniversary of the Goosebumps franchise. Scholastic published nineteen volumes between February 2017 and July 2023."
+  },
+  {
+   "id": "81804",
+   "title": "Flip-Flap Facts book series by Sally Hobson",
+   "url": "https://fontsinuse.com/uses/81804/flip-flap-facts-book-series-by-sally-hobson",
+   "date": "2026-12-06T11:15:19.000Z",
+   "author": "Justin Desnoyers",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "236260",
+     "name": "Johann Bold",
+     "url": "https://fontsinuse.com/typefaces/236260/johann",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18664/440/4/6a479d04/johann.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312015/upto-700xauto/6b0632e3/9780744562392.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312016/upto-700xauto/6b0632e6/9780744562453.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313435/upto-700xauto/6b153f67/9780744562446.png"
+   ],
+   "excerpt": "Flip-Flap Facts is a series of books created and illustrated by Sally Hobson . Her series of books uses Johann Bold for the Flip-Flap Facts logo and the titles that teaches toddlers about what they can find in a certain location. The creditline is set in a…"
+  },
+  {
+   "id": "79926",
+   "title": "Fanboy & Chum Chum promos",
+   "url": "https://fontsinuse.com/uses/79926/fanboy-and-chum-chum-promos",
+   "date": "2026-12-06T10:33:00.000Z",
+   "author": "Daniel Dell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "238882",
+     "name": "Shermlock",
+     "url": "https://fontsinuse.com/typefaces/238882/shermlock",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16085/440/4/686f7afd/shermlock.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/303/302854/upto-700xauto/6aa0efae/IMG_4611.png",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302855/upto-700xauto/6aa0efb0/IMG_4612.png",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302856/upto-700xauto/6aa0efb1/IMG_4613.png",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302857/upto-700xauto/6aa0efb6/IMG_4614.png",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302861/upto-700xauto/6b15485c/IMG_4618.png",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302862/upto-700xauto/6aa0f688/IMG_4619.png"
+   ],
+   "excerpt": "Fanboy & Chum Chum premiered on Nickelodeon following the SpongeBob SquarePants movie Truth or Square , which was made to honor the show’s 10th anniversary in 2009."
+  },
   {
    "id": "78506",
    "title": "Onyx",
@@ -562,7 +833,7 @@
    "typefaces": [
     {
      "id": "148343",
-     "name": "Bb Casual",
+     "name": "BB Casual",
      "url": "https://fontsinuse.com/typefaces/148343/bb-casual",
      "sample": "https://assets.fontsinuse.com/static/renders/157/148343/400/4/6b13ecd9/bb-casual.png"
     }
@@ -570,11 +841,11 @@
    "images": [
     "https://assets.fontsinuse.com/static/use-media-items/311/310918/upto-700xauto/6b13ec79/Screenshot%202022-01-10%20at%2015-58-26.png",
     "https://assets.fontsinuse.com/static/use-media-items/311/310923/upto-700xauto/6b13ec80/foon_03.png",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310924/upto-700xauto/6b13ec80/foon_01.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310924/upto-700xauto/6b147c77/foon_01.png",
     "https://assets.fontsinuse.com/static/use-media-items/311/310922/upto-700xauto/6b13ed26/foon_04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/311/310927/upto-700xauto/6afb16ed/foon_06.png"
+    "https://assets.fontsinuse.com/static/use-media-items/311/310927/upto-700xauto/6b147c84/foon_06.png"
    ],
-   "excerpt": "@f:BB Casual was used for the branding of the short-lived design agency FOON (2021–22). The typeface’s letters and icons were used for various applications, such as the website , logo, social media , avatar, and business stationery."
+   "excerpt": "BB Casual was used for the branding of the short-lived design agency FOON (2021–22). The typeface’s letters and icons were used for various applications, such as the website , logo, social media , avatar, and business stationery."
   },
   {
    "id": "81600",
@@ -696,11 +967,11 @@
     }
    ],
    "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/314/313369/upto-700xauto/6b13e9e4/Screenshot%202026-12-05%20at%2011-38-25%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313369/upto-700xauto/6b147ce4/Screenshot%202026-12-05%20at%2011-38-25%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
     "https://assets.fontsinuse.com/static/use-media-items/314/313374/upto-700xauto/6b13ea78/Screenshot%202026-12-05%20at%2011-36-01%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
-    "https://assets.fontsinuse.com/static/use-media-items/314/313372/upto-700xauto/6b13e9f3/Screenshot%202026-12-05%20at%2011-36-45%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
-    "https://assets.fontsinuse.com/static/use-media-items/314/313370/upto-700xauto/6b13e9f3/Screenshot%202026-12-05%20at%2011-38-06%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png",
-    "https://assets.fontsinuse.com/static/use-media-items/314/313371/upto-700xauto/6b13e9f1/Screenshot%202026-12-05%20at%2011-37-53%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png"
+    "https://assets.fontsinuse.com/static/use-media-items/314/313372/upto-700xauto/6b147ce8/Screenshot%202026-12-05%20at%2011-36-45%20The%20Tunnel%20of%20Hope%20Living%20Healing%20and%20Creating%20Meaning%20When%20The%20Body%20Breaks.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313370/upto-700xauto/6b147ceb/Screenshot%202026-12-05%20at%2011-38-06%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313371/upto-700xauto/6b147cef/Screenshot%202026-12-05%20at%2011-37-53%20Late%20to%20My%20Class%20-%20Notes%20from%20the%20Tunnel%20by%20Florent%20Coudyser.png"
    ],
    "excerpt": "Tunnel of Hope is a book, a journal and a community that Florent Coudyser started after his ALS diagnosis. Atelier WOO , a brand studio in New York, illustrated the book and designed the brand and the website. Special Elite sets the headlines like a typed…"
   },
@@ -710,7 +981,7 @@
    "url": "https://fontsinuse.com/uses/74590/colloque-shesl-2026-1",
    "date": "2026-12-04T11:17:17.000Z",
    "author": "Yorel Cayla",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "184618",
@@ -4989,7 +5260,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b0d3fae/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b154627/futura.png"
     },
     {
      "id": "233945",
