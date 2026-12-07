@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-06T17:01:36.481Z",
+ "updated": "2026-12-07T21:47:17.078Z",
  "day": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "picks": [
-   "4457",
-   "184618",
-   "247190",
-   "240356",
-   "75763",
-   "250505",
-   "232375",
-   "242869",
-   "7413"
+   "126966",
+   "32262",
+   "250490",
+   "191940",
+   "186126",
+   "82632",
+   "250813",
+   "7494",
+   "245580"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-06",
-   "picks": [
-    "126966",
-    "247192",
-    "32521",
-    "34282",
-    "44143",
-    "229938",
-    "248512",
-    "18407",
-    "250458"
-   ]
-  },
   {
    "date": "2026-11-07",
    "picks": [
@@ -434,14 +420,290 @@
     "242869",
     "7413"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "picks": [
+    "126966",
+    "32262",
+    "250490",
+    "191940",
+    "186126",
+    "82632",
+    "250813",
+    "7494",
+    "245580"
+   ]
   }
  ],
  "uses": [
   {
+   "id": "81421",
+   "title": "Don Kichot at Teatr im. Adama Mickiewicza posters",
+   "url": "https://fontsinuse.com/uses/81421/don-kichot-at-teatr-im-adama-mickiewicza-post",
+   "date": "2026-12-07T09:36:19.000Z",
+   "author": "Mykyta Ovsiannikov",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245561",
+     "name": "Ktf Roman",
+     "url": "https://fontsinuse.com/typefaces/245561/ktf-roman",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16823/440/4/69baaeab/ktf-roman.png"
+    },
+    {
+     "id": "4631",
+     "name": "Warnock",
+     "url": "https://fontsinuse.com/typefaces/4631/warnock",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4631/400/4/6b167e14/warnock.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310199/upto-700xauto/6af852c3/702569121_1545789693583596_5603547558200921423_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310780/upto-700xauto/6af846ed/701157186_18593277559044686_5167941991459376607_n.jpeg"
+   ],
+   "excerpt": "Don Kichot is a play adopted by Bartosz Cwaliński from the novel by Miguel de Cervantes , translated by Wojciech Charchalis and directed by Jakub Zalasa . It premiered on 6 June 2026 at the Teatr im. Adama Mickiewicza in Częstochowa, Poland."
+  },
+  {
+   "id": "81593",
+   "title": "Carlo Maria Mariani. L’eternità della pittura",
+   "url": "https://fontsinuse.com/uses/81593/carlo-maria-mariani-l-eternita-della-pittura",
+   "date": "2026-12-07T09:34:41.000Z",
+   "author": "Omnitype",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "218190",
+     "name": "OT Rima",
+     "url": "https://fontsinuse.com/typefaces/218190/ot-rima",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11382/440/4/641c3551/ot-rima.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311011/upto-700xauto/6b167d66/SnapInsta-to_906291351_18361491679223790_1055070037676905412_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311008/upto-700xauto/6afc1862/SnapInsta-to_905575135_18361491790223790_4104637429982335348_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311009/upto-700xauto/6afc1674/SnapInsta-to_905575140_18361491733223790_5577416500424010363_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311010/upto-700xauto/6afc1674/SnapInsta-to_906248912_18361491757223790_8194070403245101081_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311012/upto-700xauto/6afc1670/SnapInsta-to_907668636_18361491781223790_6647287367751489426_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311013/upto-700xauto/6afc1672/SnapInsta-to_907798127_18361491688223790_6611350350225135679_n.jpeg"
+   ],
+   "excerpt": "Carlo Maria Mariani occupies a place of extraordinary significance in the artistic and cultural landscape of his time. The exhibition L’eternita della pittura at Palazzo Citterio, Pinacoteca di Brera, brings together works from major Italian and…"
+  },
+  {
+   "id": "81548",
+   "title": "Numero Cromatico website",
+   "url": "https://fontsinuse.com/uses/81548/numero-cromatico-website",
+   "date": "2026-12-07T09:07:00.000Z",
+   "author": "numerocromatico",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "231599",
+     "name": "Roma Neue",
+     "url": "https://fontsinuse.com/typefaces/231599/roma-neue",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12573/440/4/654f6eae/roma-neue.png"
+    },
+    {
+     "id": "5086",
+     "name": "Rockwell",
+     "url": "https://fontsinuse.com/typefaces/5086/rockwell",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/5086/400/4/6b167177/rockwell.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310815/upto-700xauto/6b16b932/ncweb_0004_Livello-3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313514/upto-700xauto/6b16b9c5/Screenshot%202026-12-07%20at%2014-50-38%20Homepage%20%E2%80%94%20Numero%20Cromatico.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310812/upto-700xauto/6b1671ce/ncweb_0000_Livello-7.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310818/upto-700xauto/6b1671ce/ncweb_0001_Livello-6.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310814/upto-700xauto/6b1671ce/ncweb_0005_Livello-2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310816/upto-700xauto/6b1671ce/ncweb_0003_Livello-4.png"
+   ],
+   "excerpt": "Numero Cromatico is an artist, a research centre and a publisher, composed of researchers from various disciplines, from arts to neuroscience. Since its foundation in 2011, its main aim has been to redefine and expand the boundaries of art research,…"
+  },
+  {
+   "id": "80748",
+   "title": "Granola rebrand",
+   "url": "https://fontsinuse.com/uses/80748/granola-rebrand",
+   "date": "2026-12-07T09:06:18.000Z",
+   "author": "Johannes Pejas (Kimera)",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "233306",
+     "name": "KMR Melange Grotesk",
+     "url": "https://fontsinuse.com/typefaces/233306/kmr-melange-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13077/440/4/65eaa85c/kmr-melange-grotesk.png"
+    },
+    {
+     "id": "230206",
+     "name": "Quadrant Text",
+     "url": "https://fontsinuse.com/typefaces/230206/quadrant-text",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12253/440/4/64fc3d60/quadrant-text.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306946/upto-700xauto/6b1676f2/161025_FIU_Granola_AI_Melange14.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306948/upto-700xauto/6b1676ed/161025_FIU_Granola_AI_Melange18.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306935/upto-700xauto/6b1676fc/161025_FIU_Granola_AI_Melange11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306934/upto-700xauto/6b167694/161025_FIU_Granola_AI_Melange10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306936/upto-700xauto/6b167694/161025_FIU_Granola_AI_Melange12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306928/upto-700xauto/6b167694/161025_FIU_Granola_AI_Melange4.jpeg"
+   ],
+   "excerpt": "Granola is an AI notepad, capturing the context of every meeting. Branding agency Ragged Edge was hired for a rebrand and campaign that drove extraordinary growth. They write :"
+  },
+  {
+   "id": "81532",
+   "title": "Arya Kolwankar portfolio website",
+   "url": "https://fontsinuse.com/uses/81532/arya-kolwankar-portfolio-website",
+   "date": "2026-12-07T09:05:00.000Z",
+   "author": "Arya Kolwankar",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45889",
+     "name": "Supply Mono",
+     "url": "https://fontsinuse.com/typefaces/45889/supply-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3490/440/4/58e7cd50/supply-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313428/upto-700xauto/6b15d00c/Screenshot%202026-12-06%20at%2006-23-54%20Arya%20Kolwankar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313432/upto-700xauto/6b15d020/Screenshot%202026-12-06%20at%2006-29-03%20Arya%20Kolwankar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313429/upto-700xauto/6b14f2cb/Screenshot%202026-12-06%20at%2006-24-20%20Arya%20Kolwankar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313430/upto-700xauto/6b14f2ce/Screenshot%202026-12-06%20at%2006-24-56%20Arya%20Kolwankar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313431/upto-700xauto/6b14f2d2/Screenshot%202026-12-06%20at%2006-25-20%20Arya%20Kolwankar.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310776/upto-700xauto/6b14f2d7/web%20thumbnail%202.jpeg"
+   ],
+   "excerpt": "My portfolio website treats a body of work as a receipt. Set entirely in Supply Mono , the homepage reads like an itemised bill: numbered projects, right-aligned titles and dashed rules between sections. Opening a project keeps the receipt as a narrow…"
+  },
+  {
+   "id": "81386",
+   "title": "INSIDEART magazine",
+   "url": "https://fontsinuse.com/uses/81386/insideart-magazine",
+   "date": "2026-12-07T09:02:00.000Z",
+   "author": "intornodesign",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "100792",
+     "name": "Paralucent Stencil",
+     "url": "https://fontsinuse.com/typefaces/100792/paralucent-stencil",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19739/440/4/6b1681df/paralucent-stencil.png"
+    },
+    {
+     "id": "1398",
+     "name": "Paralucent",
+     "url": "https://fontsinuse.com/typefaces/1398/paralucent",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1398/400/4/6b16819c/paralucent.png"
+    },
+    {
+     "id": "29",
+     "name": "Calluna",
+     "url": "https://fontsinuse.com/typefaces/29/calluna",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/29/400/4/6b16c2eb/calluna.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310083/upto-700xauto/6b16815d/INSIDEART-nuovacover-3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310966/upto-700xauto/6afb2eba/Artboard%201.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310081/upto-700xauto/6afb2e99/INSIDEART-nuovacover-5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310971/upto-700xauto/6afb2e99/Artboard%2010.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310968/upto-700xauto/6afb2e97/Layout%20InsideArt.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313512/upto-700xauto/6b16b807/FastDL-io_instagram_720p_hd%20%281%29.jpeg"
+   ],
+   "excerpt": "On the occasion of the magazine’s twentieth anniversary, we were commissioned to redesign the cover and editorial layout of INSIDEART , a quarterly magazine dedicated to contemporary art."
+  },
+  {
+   "id": "69298",
+   "title": "Grön Lycka",
+   "url": "https://fontsinuse.com/uses/69298/groen-lycka",
+   "date": "2026-12-07T08:54:05.000Z",
+   "author": "JAF",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "21613",
+     "name": "JAF Lapture",
+     "url": "https://fontsinuse.com/typefaces/21613/jaf-lapture",
+     "sample": "https://assets.fontsinuse.com/static/renders/35/21613/400/4/6b16742e/jaf-lapture.png"
+    },
+    {
+     "id": "35698",
+     "name": "Bicyclette",
+     "url": "https://fontsinuse.com/typefaces/35698/bicyclette",
+     "sample": "https://assets.fontsinuse.com/static/renders/39/35698/400/4/6b16742e/bicyclette.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/260/259847/upto-700xauto/6abeb988/DSC_0250.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/260/259846/upto-700xauto/6abeb988/DSC_0252.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/260/259848/upto-700xauto/69b60850/Gro%CC%88n-lycka_Document-mockup-2020.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/260/259849/upto-700xauto/69b60850/Gro%CC%88n-lycka_poster-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/260/259853/upto-700xauto/69b60850/Gro%CC%88n-lycka_Vinyl-mockup-2020.jpeg"
+   ],
+   "excerpt": "Brand identity for Grön Lycka , a Swedish herbal cosmetics brand. The visual identity pairs JAF Lapture with Bicyclette ​​​​​​​ to create a simple aesthetic inspired by botanics. The design was created by Benjamin Ly Huynh ."
+  },
+  {
+   "id": "81430",
+   "title": "Artisan GF Co. website",
+   "url": "https://fontsinuse.com/uses/81430/artisan-gf-co-website",
+   "date": "2026-12-07T08:51:21.000Z",
+   "author": "Mude Agency",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4198",
+     "name": "Kepler",
+     "url": "https://fontsinuse.com/typefaces/4198/kepler",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4198/400/4/6b16738a/kepler.png"
+    },
+    {
+     "id": "3483",
+     "name": "Neue Helvetica",
+     "url": "https://fontsinuse.com/typefaces/3483/neue-helvetica",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3483/400/4/6b16738a/neue-helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313476/upto-700xauto/6b167271/Screenshot%202026-12-07%20at%2009-45-59%20Artisan%20GF%20Co.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310231/upto-700xauto/6af265e5/Artisan-GF-Co%20%289%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310232/upto-700xauto/6af26650/Artisan-GF-Co%20%2812%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310233/upto-700xauto/6af2665c/Artisan-GF-Co%20%2813%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310234/upto-700xauto/6af2666f/Products-%E2%80%93-Artisan-GF-Co-.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310235/upto-700xauto/6af26674/Artisan-GF-Co-Recipes.png"
+   ],
+   "excerpt": "Artisan GF Co. is a Sydney gluten-free flour brand founded by Lama Sultan, who grew up in Lebanon. Its three blends (Bread & Pizza, Cake, and Pastries & Cookies) sit inside an identity by Mude that remixes a Lebanese corner bakery with a fashion atelier.…"
+  },
+  {
+   "id": "81550",
+   "title": "Varnapreneurs",
+   "url": "https://fontsinuse.com/uses/81550/varnapreneurs",
+   "date": "2026-12-07T08:31:51.000Z",
+   "author": "Stan Partalev",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217826",
+     "name": "Oddval",
+     "url": "https://fontsinuse.com/typefaces/217826/oddval",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19630/440/4/6af9f6bc/oddval.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310821/upto-700xauto/6af9f3c0/varnapreneurs-june-182-of-277.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313473/upto-700xauto/6b166f75/XX3nA3Wu2vEl1vbarWEK2QEpcUg.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313474/upto-700xauto/6b166f7a/rwObIa53BNk8Pr5ZEZM1YsR9bV8.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310822/upto-700xauto/6b166f7a/885082727_1755277483267684_2709542366773647219_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310820/upto-700xauto/6b166f7a/varnapreneurs-june-35-of-277-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310824/upto-700xauto/6b166f7a/varnapreneurs-instagram-image-1.jpeg"
+   ],
+   "excerpt": "Varnapreneurs is an entrepreneurial community based in Varna, Bulgaria. Built to work across live events, digital content, podcasts, merchandise, and large stage environments, the system centers on a custom V mark that also reads as a seagull, referencing…"
+  },
+  {
    "id": "81971",
    "title": "“Einmal Moin! reicht!” greeting card",
    "url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
-   "date": "2026-12-06T13:14:00.000Z",
+   "date": "2026-12-06T20:14:00.000Z",
    "author": "Guido Kühn",
    "staffPick": false,
    "typefaces": [
@@ -460,6 +722,82 @@
     "https://assets.fontsinuse.com/static/use-media-items/314/313039/upto-700xauto/6b0ef0ab/DSCF3447-2.jpeg"
    ],
    "excerpt": "A rather rare typeface among the new additions to my type collection : Stereo ."
+  },
+  {
+   "id": "81693",
+   "title": "The Champion candy crimper label",
+   "url": "https://fontsinuse.com/uses/81693/the-champion-candy-crimper-label",
+   "date": "2026-12-06T16:32:28.000Z",
+   "author": "Calvin Yoder",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "40796",
+     "name": "Karnac",
+     "url": "https://fontsinuse.com/typefaces/40796/karnac",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7250/440/4/5f7a3644/karnac.png"
+    },
+    {
+     "id": "13035",
+     "name": "Acantha",
+     "url": "https://fontsinuse.com/typefaces/13035/acantha",
+     "sample": "https://assets.fontsinuse.com/static/renders/17/13035/400/4/6b158e1d/acantha.png"
+    },
+    {
+     "id": "40730",
+     "name": "Jagged",
+     "url": "https://fontsinuse.com/typefaces/40730/jagged",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13657/440/4/668f17d1/jagged.png"
+    },
+    {
+     "id": "149249",
+     "name": "Gothic No. 122",
+     "url": "https://fontsinuse.com/typefaces/149249/gothic-no-122",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7724/440/4/60042d21/gothic-no-122.png"
+    },
+    {
+     "id": "4970",
+     "name": "Modern/Scotch",
+     "url": "https://fontsinuse.com/typefaces/4970/modern-and-scotch",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4970/400/4/6b158e1d/modern-and-scotch.png"
+    },
+    {
+     "id": "40871",
+     "name": "Celtic",
+     "url": "https://fontsinuse.com/typefaces/40871/celtic",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4687/440/4/5b1cc74d/celtic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311583/upto-700xauto/6b158e30/champion.png"
+   ],
+   "excerpt": "Shown here is the interior label inside a box containing “The Champion” candy crimper. This machine, patented March 9 1886, creates hard ribbon candy on a large scale, intended primarily for commercial candy makers."
+  },
+  {
+   "id": "82039",
+   "title": "Lloyd Italiano ad",
+   "url": "https://fontsinuse.com/uses/82039/lloyd-italiano-ad",
+   "date": "2026-12-06T16:26:00.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "107296",
+     "name": "Fafner",
+     "url": "https://fontsinuse.com/typefaces/107296/fafner",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9048/440/4/6174cae9/fafner.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313335/upto-700xauto/6b12f247/55688481759_48a0326807_4k.jpeg"
+   ],
+   "excerpt": "From the Flickr photostream of Morton1905 , who spotted this ad in the exhibition Un mare di carta , shown in 2024 at Magazzino delle Idee in Triest, Italy."
   },
   {
    "id": "81816",
@@ -591,7 +929,7 @@
    "id": "81977",
    "title": "Tom Morrison – The Adventures of Mighty Mouse album art, Rocking Horse",
    "url": "https://fontsinuse.com/uses/81977/tom-morrison-the-adventures-of-mighty-mouse-a",
-   "date": "2026-12-06T11:18:09.000Z",
+   "date": "2026-12-06T11:18:00.000Z",
    "author": "Gabriel Fumarulo",
    "staffPick": false,
    "typefaces": [
