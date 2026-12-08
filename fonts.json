@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-07T21:47:17.078Z",
+ "updated": "2026-12-08T20:19:14.446Z",
  "day": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "picks": [
-   "126966",
-   "32262",
-   "250490",
-   "191940",
-   "186126",
-   "82632",
-   "250813",
-   "7494",
-   "245580"
+   "165269",
+   "165270",
+   "250190",
+   "250189",
+   "212532",
+   "52",
+   "40938",
+   "113755",
+   "124736"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-07",
-   "picks": [
-    "165269",
-    "52",
-    "165270",
-    "212532",
-    "250658",
-    "8585",
-    "250631",
-    "237510",
-    "160550"
-   ]
-  },
   {
    "date": "2026-11-08",
    "picks": [
@@ -434,9 +420,314 @@
     "7494",
     "245580"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "picks": [
+    "165269",
+    "165270",
+    "250190",
+    "250189",
+    "212532",
+    "52",
+    "40938",
+    "113755",
+    "124736"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81640",
+   "title": "Walker Design Triennial: Beyond Materialism",
+   "url": "https://fontsinuse.com/uses/81640/walker-design-triennial-beyond-materialism",
+   "date": "2026-12-08T11:14:24.000Z",
+   "author": "EDITO",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246146",
+     "name": "Arch Extra Compressed",
+     "url": "https://fontsinuse.com/typefaces/246146/arch-edito",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17135/440/4/692ed1de/arch-edito.png"
+    },
+    {
+     "id": "137244",
+     "name": "Signifier",
+     "url": "https://fontsinuse.com/typefaces/137244/signifier",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7074/440/4/5f462274/signifier.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311289/upto-700xauto/6afd8418/Wall.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311292/upto-700xauto/6b17f53f/ex2026wdt_ins_002-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311293/upto-700xauto/6b17f53f/beyond13.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311294/upto-700xauto/6b17f53f/beyond3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311295/upto-700xauto/6b17f53f/beyond4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311296/upto-700xauto/6b17f53f/beyond8.jpeg"
+   ],
+   "excerpt": "Walker Design Triennial: Beyond Materialism is the inaugural edition of the Walker Art Center’s design triennial in Minneapolis. On view from October 2026 to February 2027, the exhibition brings together designers and collectives to explore design’s…"
+  },
+  {
+   "id": "79956",
+   "title": "Osteria Condal",
+   "url": "https://fontsinuse.com/uses/79956/osteria-condal",
+   "date": "2026-12-08T11:07:39.000Z",
+   "author": "ESIETE",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "250189",
+     "name": "Condal Mono",
+     "url": "https://fontsinuse.com/typefaces/250189/condal-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19125/440/4/6aa7ccaf/condal-mono.png"
+    },
+    {
+     "id": "250190",
+     "name": "Voreres",
+     "url": "https://fontsinuse.com/typefaces/250190/voreres",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19126/440/4/6aa7cd1c/voreres.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/303/302961/upto-700xauto/6ab101ae/Panots%20Stopmotion%20Horizontal.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304208/upto-700xauto/6ab106ba/Osteria_Condal_Toldo.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304741/upto-700xauto/6ab3be13/book-mockup-v6-front-view2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304732/upto-700xauto/6af59d6d/F01_03.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304733/upto-700xauto/6af59d6d/Te-Buscamos-3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/305/304724/upto-700xauto/6af59d6f/Osteria_Condal-251-Edit.jpeg"
+   ],
+   "excerpt": "Osteria Condal , Paolo Casagrande’s new restaurant, is born from the encounter between Italian tradition and Barcelona. A contemporary Mediterranean osteria led by Paolo Casagrande, bringing the essence of Italian cuisine to one of the city’s most iconic…"
+  },
+  {
+   "id": "79787",
+   "title": "Architects of Liberation: Modernism in Western Africa",
+   "url": "https://fontsinuse.com/uses/79787/architects-of-liberation-modernism-in-western",
+   "date": "2026-12-08T10:52:05.000Z",
+   "author": "Aubrey Hays, Frere-Jones Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "73988",
+     "name": "Conductor",
+     "url": "https://fontsinuse.com/typefaces/73988/conductor",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4179/440/4/5a5e5cb6/conductor.png"
+    },
+    {
+     "id": "137244",
+     "name": "Signifier",
+     "url": "https://fontsinuse.com/typefaces/137244/signifier",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7074/440/4/5f462274/signifier.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/303/302203/upto-700xauto/6b17e161/Architects_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302204/upto-700xauto/6a958c7d/Architects_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302208/upto-700xauto/6a958d31/Architects_05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302206/upto-700xauto/6a958d31/Architects_003.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302207/upto-700xauto/6a958c81/Architects_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302209/upto-700xauto/6a958d2e/Architects_06.jpeg"
+   ],
+   "excerpt": "Architects of Liberation: Modernism in Western Africa was published alongside the major Museum of Modern Art (MoMA) exhibition of the same name. It explores how modern architecture helped shape post-colonial sovereignty and identity in West Africa."
+  },
+  {
+   "id": "81634",
+   "title": "Anne Valeur portfolio website",
+   "url": "https://fontsinuse.com/uses/81634/anne-valeur-portfolio-website",
+   "date": "2026-12-08T10:49:39.000Z",
+   "author": "Store Norske Skriftkompani",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217984",
+     "name": "Store Norske Baguette",
+     "url": "https://fontsinuse.com/typefaces/217984/store-norske-baguette",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11313/440/4/640cc76a/store-norske-baguette.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311269/upto-700xauto/6afd5c04/7.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311264/upto-700xauto/6afd5c51/2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311263/upto-700xauto/6afd5c51/1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311268/upto-700xauto/6afd5c4f/6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311267/upto-700xauto/6afd5c4f/5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311270/upto-700xauto/6afd5c4f/8.jpeg"
+   ],
+   "excerpt": "Anne Valeur is a photographer based between Oslo and Piemonte, with a portfolio website designed by OlssønBarbieri and Alejandro V. Rojas. The site brings together commissioned photography and personal work across interiors, food, travel, portraiture and…"
+  },
+  {
+   "id": "81488",
+   "title": "Zhenskiy pol by Andrea Long Chu, V-A-C Press",
+   "url": "https://fontsinuse.com/uses/81488/zhenskiy-pol-by-andrea-long-chu-v-a-c-press",
+   "date": "2026-12-08T10:47:52.000Z",
+   "author": "Adelina Shaydullina",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "165267",
+     "name": "Archaism",
+     "url": "https://fontsinuse.com/typefaces/165267/archaism",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8570/440/4/611781ab/archaism.png"
+    },
+    {
+     "id": "5488",
+     "name": "Caslon 540",
+     "url": "https://fontsinuse.com/typefaces/5488/caslon-no-471-and-540",
+     "sample": "https://assets.fontsinuse.com/static/renders/6/5488/400/4/6b17e059/caslon-no-471-and-540.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310571/upto-700xauto/6af598ca/preview_preview_image_ru-XbJl_3vCfKzhRB9yVdT8Ou7DcrVlqvN4fA.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310572/upto-700xauto/6af598cb/image-L1KupbtMJES0KdcWL7JNZV1Cy5aB8YCpuA.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310573/upto-700xauto/6af598cd/image-VaJfHuQeWKyGngFVIqTquab2EmB27ScTBg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310574/upto-700xauto/6af598ce/image-RRdg6nRK3WqQ6qlw5nDouOwnV380PD-5Qg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310575/upto-700xauto/6af598ce/image-OymJmgHcwxvOM6yaLi-IhupUr7u-4wjnKg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310576/upto-700xauto/6af598cf/image-gVfiI6i3s4B05G9p6E_wlkLNZ5mbTjBXMA.jpeg"
+   ],
+   "excerpt": "Женский пол is the Russian edition of Females by Andrea Long Chu . It was printed as part of a publications program of V–A–C Press publishing house, the first in a series purported to be a feminist one. In short, it’s a book on radical gender theory…"
+  },
+  {
+   "id": "81495",
+   "title": "Grapa Studio",
+   "url": "https://fontsinuse.com/uses/81495/grapa-studio",
+   "date": "2026-12-08T10:33:17.000Z",
+   "author": "Outline Online",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245704",
+     "name": "OO Lyga",
+     "url": "https://fontsinuse.com/typefaces/245704/oo-lyga",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16839/440/4/68f54863/oo-lyga.png"
+    },
+    {
+     "id": "79460",
+     "name": "ABC Diatype",
+     "url": "https://fontsinuse.com/typefaces/79460/abc-diatype",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4584/440/4/5ee9bf2f/abc-diatype.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311324/upto-700xauto/6afd9bbf/SnapInsta-to_637294733_17886953799441206_5596520058899823068_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311302/upto-700xauto/6b17fc85/Screenshot%202026-11-18%20at%2010-49-04.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311301/upto-700xauto/6afd9bca/Screenshot%202026-11-18%20at%2010-48-47.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313652/upto-700xauto/6b17dc5c/Screenshot%202026-12-08%20at%2011-30-27%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311305/upto-700xauto/6afd9c13/SnapInsta-to_680931504_17897425959441206_4525283193096720494_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313653/upto-700xauto/6b17dc89/Screenshot%202026-12-08%20at%2011-31-21%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.png"
+   ],
+   "excerpt": "Grapa Studio is a boutique agency based in Madrid specialising in communications, PR, events, and talent. Designed by Mirats Estudio , their identity is built around a flexible and conceptual logo system."
+  },
+  {
+   "id": "81656",
+   "title": "Rosewood Hotels & Resorts (2012 identity)",
+   "url": "https://fontsinuse.com/uses/81656/rosewood-hotels-and-resorts-2012-identity",
+   "date": "2026-12-08T10:24:03.000Z",
+   "author": "Yibin Yang",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "7540",
+     "name": "Requiem",
+     "url": "https://fontsinuse.com/typefaces/7540/requiem",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/192/440/4/570e1ffd/requiem.png"
+    },
+    {
+     "id": "21671",
+     "name": "Monotype Janson",
+     "url": "https://fontsinuse.com/typefaces/21671/monotype-janson",
+     "sample": "https://assets.fontsinuse.com/static/renders/26/21671/400/4/6b17dac4/monotype-janson.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311405/upto-700xauto/6b17dad2/ROSEWOOD-COVER03-F7532x,huge-1635695357.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311403/upto-700xauto/6afe5108/ROSEWOOD-01-5M0Q2x,huge-1635695357.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311404/upto-700xauto/6afe5107/ROSEWOOD-03-02AD2x,huge-1635695357.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311407/upto-700xauto/6afe5153/ROSEWOOD-ENVELOPE-41TU2x,huge-1635695357.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311409/upto-700xauto/6afe5153/ROSEWOOD-14-MWSG2x,huge-1635695357.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311408/upto-700xauto/6afe5104/ROSEWOOD-GATE03-R4M12x,huge-1635695357.jpeg"
+   ],
+   "excerpt": "When New World Hospitality acquired Rosewood Hotels & Resorts in 2011, the London and Hong Kong luxury branding agency Yang Rutherford was brought in to communicate the group’s refreshed “A Sense of Place” positioning. The work included a five‑minute brand…"
+  },
+  {
+   "id": "81616",
+   "title": "Kitsch Kong",
+   "url": "https://fontsinuse.com/uses/81616/kitsch-kong",
+   "date": "2026-12-08T09:42:16.000Z",
+   "author": "Diphusa Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "82632",
+     "name": "Alte Haas Grotesk",
+     "url": "https://fontsinuse.com/typefaces/82632/alte-haas-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12024/440/4/64c7eb28/alte-haas-grotesk.png"
+    },
+    {
+     "id": "250806",
+     "name": "Kitsch Kong 01",
+     "url": "https://fontsinuse.com/typefaces/250806/kitsch-kong-01",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19683/440/4/6b05dc40/kitsch-kong-01.png"
+    },
+    {
+     "id": "250807",
+     "name": "kitsch kong 02",
+     "url": "https://fontsinuse.com/typefaces/250807/kitsch-kong-02",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19684/440/4/6b05dc4d/kitsch-kong-02.png"
+    },
+    {
+     "id": "250808",
+     "name": "Kitsch Kong 03",
+     "url": "https://fontsinuse.com/typefaces/250808/kitsch-kong-03",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19685/440/4/6b05dc61/kitsch-kong-03.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311169/upto-700xauto/6b17d244/FONTSINUSE-KVs-20262.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313650/upto-700xauto/6b17d21c/FastDL-io_instagram_720p_hd%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313651/upto-700xauto/6b17d21c/Screenshot%202026-12-08%20at%2010-44-10%20kitsch%20kong%20%E2%80%93%20cie%20groot.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311168/upto-700xauto/6b17d1d0/FONTSINUSE-KVs-2026.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311182/upto-700xauto/6b17d1d1/DPHS-Site-KK-02.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311181/upto-700xauto/6b17d1d1/DPHS-Site-KK-16.jpeg"
+   ],
+   "excerpt": "Kitsch Kong is a Franco-Brazilian circus company, based in Toulouse and working across artistic acrobatics, performances and dance led, by Renata do Val and André Rosenfeld Sznelwar ."
+  },
+  {
+   "id": "81573",
+   "title": "Janusz Bałdyga monograph",
+   "url": "https://fontsinuse.com/uses/81573/janusz-baldyga-monograph",
+   "date": "2026-12-08T08:42:00.000Z",
+   "author": "Radek Łukasiewicz",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250762",
+     "name": "Rl Reklama",
+     "url": "https://fontsinuse.com/typefaces/250762/rl-reklama",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19746/440/4/6b17ddec/rl-reklama.png"
+    },
+    {
+     "id": "47909",
+     "name": "Janus Threedotstype",
+     "url": "https://fontsinuse.com/typefaces/47909/janus-threedotstype",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4016/440/4/59ef930f/janus-threedotstype.png"
+    },
+    {
+     "id": "1763",
+     "name": "Itc Franklin Gothic",
+     "url": "https://fontsinuse.com/typefaces/1763/itc-franklin-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1763/400/4/6ae8a50f/itc-franklin-gothic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311327/upto-700xauto/6afda06e/2026_Baldyga_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311328/upto-700xauto/6afda07a/2026_Baldyga_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311330/upto-700xauto/6afda07f/2026_Baldyga_06b.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311331/upto-700xauto/6afda082/2026_Baldyga_07b.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311332/upto-700xauto/6afda084/2026_Baldyga_15b.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311333/upto-700xauto/6b17df3d/2026_Baldyga_22.jpeg"
+   ],
+   "excerpt": "Published on the occasion of the 50th anniversary of Janusz Bałdyga ’s artistic practice, this monograph offers an overview of his work, tracing the development of his artistic language and performance strategies over five decades."
+  },
   {
    "id": "81421",
    "title": "Don Kichot at Teatr im. Adama Mickiewicza posters",
