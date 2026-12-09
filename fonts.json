@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-08T20:19:14.446Z",
+ "updated": "2026-12-09T23:23:06.195Z",
  "day": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "picks": [
-   "165269",
-   "165270",
-   "250190",
-   "250189",
-   "212532",
-   "52",
-   "40938",
-   "113755",
-   "124736"
+   "250566",
+   "114098",
+   "245167",
+   "250834",
+   "32666",
+   "250768",
+   "40454",
+   "152871",
+   "132640"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-08",
-   "picks": [
-    "1840",
-    "206741",
-    "5117",
-    "98247",
-    "245167",
-    "232232",
-    "111770",
-    "3895",
-    "2255"
-   ]
-  },
   {
    "date": "2026-11-09",
    "picks": [
@@ -434,9 +420,360 @@
     "113755",
     "124736"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "picks": [
+    "250566",
+    "114098",
+    "245167",
+    "250834",
+    "32666",
+    "250768",
+    "40454",
+    "152871",
+    "132640"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81433",
+   "title": "Collection Cailloux",
+   "url": "https://fontsinuse.com/uses/81433/collection-cailloux",
+   "date": "2026-12-09T11:31:13.000Z",
+   "author": "205TF",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "250768",
+     "name": "Indiana",
+     "url": "https://fontsinuse.com/typefaces/250768/indiana",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19653/440/4/6aff61dc/indiana.png"
+    },
+    {
+     "id": "250834",
+     "name": "Clarenville",
+     "url": "https://fontsinuse.com/typefaces/250834/clarenville",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19716/440/4/6b0ee1bc/clarenville.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313026/upto-700xauto/6b0edb75/2025-10_Indiana-Clarenville_Cailloux-Coll_.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313027/upto-700xauto/6b0edb78/2025-10_Indiana-Clarenville_Cailloux-Coll_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313028/upto-700xauto/6b0edb79/2025-10_Indiana-Clarenville_Cailloux-Coll_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313029/upto-700xauto/6b0edb7b/2025-10_Indiana-Clarenville_Cailloux-Coll_4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313034/upto-700xauto/6b0ee0d5/2025-10_Indiana-Clarenville_Cailloux-Coll_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313031/upto-700xauto/6b0edb84/2025-10_Indiana-Clarenville_Cailloux-Coll_6.jpeg"
+   ],
+   "excerpt": "The Cailloux collection , established in 2025 and published by the French publishing house Éditions deux-cent-cinq, brings together short essays that explore architecture as one of the laboratories in which technique, aesthetics and, above all, an ethics…"
+  },
+  {
+   "id": "81666",
+   "title": "Summaery26",
+   "url": "https://fontsinuse.com/uses/81666/summaery26",
+   "date": "2026-12-09T11:15:30.000Z",
+   "author": "Ivo Gabrowitsch",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "244603",
+     "name": "Tausend",
+     "url": "https://fontsinuse.com/typefaces/244603/tausend",
+     "sample": "https://assets.fontsinuse.com/static/samples/16/15948/440/4/6851716a/tausend.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311480/upto-700xauto/6aff0367/Bauhaus-Universitaet-Weimar-Summaery2026_Tausend-Font_InUse_09_Poster.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311477/upto-700xauto/6aff0367/Bauhaus-Universitaet-Weimar-Summaery2026_Tausend-Font_InUse_03_Poster.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311482/upto-700xauto/6aff036e/Bauhaus-Universitaet-Weimar-Summaery2026_Tausend-Font_InUse_12_Leaflet.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311475/upto-700xauto/6b1938b5/Bauhaus-Universitaet-Weimar-Summaery2026_Tausend-Font_InUse_01_Wall.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311476/upto-700xauto/6aff036e/Bauhaus-Universitaet-Weimar-Summaery2026_Tausend-Font_InUse_02_Poster.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311484/upto-700xauto/6aff0395/SUMSUM2620886.jpeg"
+   ],
+   "excerpt": "Bauhaus University Weimar is one of those places where design is not only taught but constantly called into question. This is especially true for Visual Communication. Concept, image, language, and typography are not viewed as separate disciplines, instead…"
+  },
+  {
+   "id": "81091",
+   "title": "Les Echos Week-End",
+   "url": "https://fontsinuse.com/uses/81091/les-echos-week-end",
+   "date": "2026-12-09T10:56:08.000Z",
+   "author": "Kilotype",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "114098",
+     "name": "Queens",
+     "url": "https://fontsinuse.com/typefaces/114098/queens",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7546/440/4/63a4a1d7/queens.png"
+    },
+    {
+     "id": "32666",
+     "name": "A2 Aveny-T",
+     "url": "https://fontsinuse.com/typefaces/32666/a2-aveny-t",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1466/440/4/570e20d3/a2-aveny-t.png"
+    },
+    {
+     "id": "7317",
+     "name": "Calibre",
+     "url": "https://fontsinuse.com/typefaces/7317/calibre",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/497/440/4/5f8f3df8/calibre.png"
+    },
+    {
+     "id": "250566",
+     "name": "Sueca",
+     "url": "https://fontsinuse.com/typefaces/250566/sueca",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19751/440/4/6b1931f3/sueca.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308451/upto-700xauto/6b1933d0/Carrousel%20WE_mode.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308851/upto-700xauto/6b192a79/DSC01541.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308922/upto-700xauto/6b192a79/Bildschirmfoto%202026-10-28%20um%2020-05-25.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308849/upto-700xauto/6b192a79/DSC01533.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308446/upto-700xauto/6b192a87/Carrousel%20forsythe.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308848/upto-700xauto/6b192a87/DSC01528.jpeg"
+   ],
+   "excerpt": "Les Echos Week-End is the weekend supplement of the French financial newspaper Les Echos which features business, cultural, lifestyle, and personal news."
+  },
+  {
+   "id": "81515",
+   "title": "Brex Fiscalmania",
+   "url": "https://fontsinuse.com/uses/81515/brex-fiscalmania",
+   "date": "2026-12-09T09:40:10.000Z",
+   "author": "Blaze Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "138150",
+     "name": "Leto",
+     "url": "https://fontsinuse.com/typefaces/138150/leto",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7110/440/4/5f50c168/leto.png"
+    },
+    {
+     "id": "188049",
+     "name": "Slussen",
+     "url": "https://fontsinuse.com/typefaces/188049/slussen",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9728/440/4/62399de6/slussen.png"
+    },
+    {
+     "id": "219580",
+     "name": "Abc Bingo",
+     "url": "https://fontsinuse.com/typefaces/219580/abc-bingo",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11737/440/4/6479c5c0/abc-bingo.png"
+    },
+    {
+     "id": "250761",
+     "name": "Kode Mono",
+     "url": "https://fontsinuse.com/typefaces/250761/kode-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19648/440/4/6afdc45d/kode-mono.png"
+    },
+    {
+     "id": "5117",
+     "name": "Times New Roman",
+     "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b1921fb/times-new-roman.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311341/upto-700xauto/6b19225c/Fiscal-Mania-BetterHalfCult-Holdings-Co--01-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311345/upto-700xauto/6afdc497/Fiscal-Mania-BetterHalfCult-Holdings-Co--09-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311340/upto-700xauto/6afdc497/Creative%20studio%20@bttr-hlf%20-%20@cultholdings%20created%20Fiscal%20Mania,%20an%20original%20arcade%20game%20for%20fina%20%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311347/upto-700xauto/6afdc497/FiscalMania_4_3x2.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311344/upto-700xauto/6b191fbf/Fiscal-Mania-BetterHalfCult-Holdings-Co--05-jpg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311337/upto-700xauto/6b191fc1/8f2aca95-0644-4f68-8237-b9efbe23beca.png"
+   ],
+   "excerpt": "To promote its financial platform, Brex teamed up with studio Better Half / Cult Holdings to create Fiscal Mania , a bullet-hell arcade game designed as a retro-futuristic simulator. Piloting an AI-powered agent, the player takes on the role of the…"
+  },
+  {
+   "id": "81148",
+   "title": "The EB110 & the Last Bugatti Racing Cars",
+   "url": "https://fontsinuse.com/uses/81148/the-eb110-and-the-last-bugatti-racing-cars",
+   "date": "2026-12-09T09:20:48.000Z",
+   "author": "TALES OF TOMORROW",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "109881",
+     "name": "Formula",
+     "url": "https://fontsinuse.com/typefaces/109881/formula",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6861/440/4/6228caac/formula.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311052/upto-700xauto/6b194e33/TTM_EB110%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311053/upto-700xauto/6b191cf6/TTM_EB110%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311055/upto-700xauto/6b194e33/TTM_EB110%285%29.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311054/upto-700xauto/6b194e33/TTM_EB110%283%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311056/upto-700xauto/6b194e33/TTM_EB110%287%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311057/upto-700xauto/6b194e33/TTM_EB110%286%29.jpeg"
+   ],
+   "excerpt": "Published by 110% and edited by Julius Kruta, The EB110 & the Last Bugatti Racing Cars is a monograph documenting the 1990s supercar that revived the Bugatti marque and marked its return to endurance racing. Led by Tales of Tomorrow from initial concept…"
+  },
+  {
+   "id": "81670",
+   "title": "Moropoulos Winery, Mantinia Remuage 2020",
+   "url": "https://fontsinuse.com/uses/81670/moropoulos-winery-mantinia-remuage-2020",
+   "date": "2026-12-09T09:10:45.000Z",
+   "author": "Marios Karystios",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "194719",
+     "name": "Heliuk",
+     "url": "https://fontsinuse.com/typefaces/194719/heliuk",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19750/440/4/6b19193c/heliuk.png"
+    },
+    {
+     "id": "40454",
+     "name": "Basis Grotesque",
+     "url": "https://fontsinuse.com/typefaces/40454/basis-grotesque",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2060/440/4/570e2138/basis-grotesque.png"
+    },
+    {
+     "id": "75091",
+     "name": "Victor",
+     "url": "https://fontsinuse.com/typefaces/75091/victor",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4243/440/4/5a7ad274/victor.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311500/upto-700xauto/6b191b47/0470.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311501/upto-700xauto/6b191a88/horizontal1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311502/upto-700xauto/6b191a88/horizontal2.jpeg"
+   ],
+   "excerpt": "Mantinia Remuage 2020 is a sparkling white wine from winery Moropoulos , Mantina (Greece). The typography visually interprets the traditional method of sparkling wine production, where bottles are gradually rotated and tilted from a horizontal to a…"
+  },
+  {
+   "id": "81643",
+   "title": "Merise",
+   "url": "https://fontsinuse.com/uses/81643/merise",
+   "date": "2026-12-09T07:56:00.000Z",
+   "author": "Nikolas Wrobel",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "233702",
+     "name": "Solare",
+     "url": "https://fontsinuse.com/typefaces/233702/solare",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13158/440/4/660f0f36/solare.png"
+    },
+    {
+     "id": "97994",
+     "name": "Söhne",
+     "url": "https://fontsinuse.com/typefaces/97994/soehne",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5569/440/4/5ddbdea6/soehne.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311418/upto-700xauto/6afeaf87/Solare_NikolasType_FontsInUse_Merise_Logo_DisplayFont_SolareTypeface_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311433/upto-700xauto/6afec49e/Solare_NikolasType_FontsInUse_Merise_Website_DisplayFont_SolareTypeface_08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311424/upto-700xauto/6afec49e/Solare_NikolasType_FontsInUse_Merise_Website_DisplayFont_SolareTypeface_05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311425/upto-700xauto/6afec49e/Solare_NikolasType_FontsInUse_Merise_Website_DisplayFont_SolareTypeface_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311421/upto-700xauto/6afec49e/Solare_NikolasType_FontsInUse_Merise_Website_DisplayFont_SolareTypeface_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311422/upto-700xauto/6afebf21/Solare_NikolasType_FontsInUse_Merise_Website_DisplayFont_SolareTypeface_03.jpeg"
+   ],
+   "excerpt": "Merise is a Dubai-based interior design and furnishings company that curates international furniture, lighting and lifestyle brands for residential, commercial and outdoor spaces. Their identity, logo, and website were designed by Parentheses Design Studio ."
+  },
+  {
+   "id": "78722",
+   "title": "Jouters",
+   "url": "https://fontsinuse.com/uses/78722/jouters",
+   "date": "2026-12-09T07:12:00.000Z",
+   "author": "Inès Davodeau",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248734",
+     "name": "OVR Demorny",
+     "url": "https://fontsinuse.com/typefaces/248734/ovr-demorny",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18387/440/4/6a4e65fd/ovr-demorny.png"
+    },
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309266/upto-700xauto/6b1938b4/Jouters%E2%80%94Site.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309262/upto-700xauto/6ae87164/Des%20tunnels%20sombres%20londonien%20aux%20terrains%20de%20basket%20de%20quartier,%20@yinka_ilori%20applique%20la%20me%CC%82me%20.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309265/upto-700xauto/6b193dd1/Capture%20d%E2%80%99e%CC%81cran%202026-11-02%20a%CC%80%2011-43-50.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309270/upto-700xauto/6ae8716b/Capture%20d%E2%80%99e%CC%81cran%202026-11-02%20a%CC%80%2011-50-41.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309271/upto-700xauto/6ae87163/Capture%20d%E2%80%99e%CC%81cran%202026-11-02%20a%CC%80%2011-51-41.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309263/upto-700xauto/6b1937d8/Pour%20cette%20seconde%20interview,%20nous%20avons%20rencontre%CC%81%20@milanquadens%20,%20designer%20et%20directeur%20artisti.jpeg"
+   ],
+   "excerpt": "Jouters is a new blog, aiming to document visual culture through interviews, features, community-driven challenges, and a range of graphic artefacts. The project, with a website and an Instagram account as its main outlets, is an initiative by Balo . The…"
+  },
+  {
+   "id": "81613",
+   "title": "festival Déroutes 2026",
+   "url": "https://fontsinuse.com/uses/81613/festival-deroutes-2026",
+   "date": "2026-12-09T06:02:00.000Z",
+   "author": "Benoît Bodhuin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248096",
+     "name": "Garara",
+     "url": "https://fontsinuse.com/typefaces/248096/garara",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17992/440/4/69dd09c4/garara.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311159/upto-700xauto/6afc99b9/819938880_18067565390781284_3611342485235158067_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311162/upto-700xauto/6afc978d/887577989_18074028926781284_3919162165319301652_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311163/upto-700xauto/6afc9793/887730812_18074484071781284_8165842509774955984_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311160/upto-700xauto/6afc9793/831467031_18068386844781284_8254702460731783647_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311161/upto-700xauto/6afc9793/859504786_18071711570781284_3563670027405984337_n.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311164/upto-700xauto/6afc9784/888345508_18074770616781284_991284930637155031_n.webp"
+   ],
+   "excerpt": "Déroutes is a travelling music festival in Nantes, with a lineup ranging from pop and electronic music to lectures and DJs. Their visual identity was designed by Emmanuelle Charneau , with illustrations by Cruz Miguel . Texts are set in Garara by Benoît…"
+  },
+  {
+   "id": "76707",
+   "title": "CC Het Spoor 2025/26",
+   "url": "https://fontsinuse.com/uses/76707/cc-het-spoor-2025-26",
+   "date": "2026-12-09T05:57:00.000Z",
+   "author": "Oudin Romain",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "145702",
+     "name": "Gustavo",
+     "url": "https://fontsinuse.com/typefaces/145702/gustavo",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7514/440/4/5fba423e/gustavo.png"
+    },
+    {
+     "id": "45323",
+     "name": "Poppins",
+     "url": "https://fontsinuse.com/typefaces/45323/poppins",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
+    },
+    {
+     "id": "12480",
+     "name": "Cassanett",
+     "url": "https://fontsinuse.com/typefaces/12480/cassanett",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/638/440/4/570e2049/cassanett.png"
+    },
+    {
+     "id": "87545",
+     "name": "Gosha Sans",
+     "url": "https://fontsinuse.com/typefaces/87545/gosha-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5077/440/4/5bd83a91/gosha-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/303/302553/upto-700xauto/6a9b5f96/CCSpoor-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302559/upto-700xauto/6a9b5fb6/CCSpoor-0000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302561/upto-700xauto/6b1916e9/CCSpoor-00.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302556/upto-700xauto/6b1916e9/CCSpoor-5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313769/upto-700xauto/6b191713/Scherm%C2%ADafbeelding%202026-12-09%20om%2009-52-10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302555/upto-700xauto/6b191713/CCSpoor-6.jpeg"
+   ],
+   "excerpt": "For its 2025–2026 season, cultural centre CC Het Spoor unveils a new communication campaign, designed by Bloudruk , featuring expressive illustrations by Flore Deman . The typographic identity combines Gustavo by Lift Type used for headlines, with Poppins…"
+  },
   {
    "id": "81640",
    "title": "Walker Design Triennial: Beyond Materialism",
@@ -609,11 +946,11 @@
    ],
    "images": [
     "https://assets.fontsinuse.com/static/use-media-items/312/311324/upto-700xauto/6afd9bbf/SnapInsta-to_637294733_17886953799441206_5596520058899823068_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/312/311302/upto-700xauto/6b17fc85/Screenshot%202026-11-18%20at%2010-49-04.png",
-    "https://assets.fontsinuse.com/static/use-media-items/312/311301/upto-700xauto/6afd9bca/Screenshot%202026-11-18%20at%2010-48-47.png",
-    "https://assets.fontsinuse.com/static/use-media-items/314/313652/upto-700xauto/6b17dc5c/Screenshot%202026-12-08%20at%2011-30-27%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/312/311305/upto-700xauto/6afd9c13/SnapInsta-to_680931504_17897425959441206_4525283193096720494_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/314/313653/upto-700xauto/6b17dc89/Screenshot%202026-12-08%20at%2011-31-21%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.png"
+    "https://assets.fontsinuse.com/static/use-media-items/314/313652/upto-700xauto/6b185e23/Screenshot%202026-12-08%20at%2011-30-27%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311302/upto-700xauto/6b185e23/Screenshot%202026-11-18%20at%2010-49-04.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311301/upto-700xauto/6b185e24/Screenshot%202026-11-18%20at%2010-48-47.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311305/upto-700xauto/6b185e24/SnapInsta-to_680931504_17897425959441206_4525283193096720494_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313653/upto-700xauto/6b185e24/Screenshot%202026-12-08%20at%2011-31-21%20Grapa%20Studio%20Agencia%20de%20comunicacio%CC%81n%20PR%20y%20eventos%20en%20Madrid.png"
    ],
    "excerpt": "Grapa Studio is a boutique agency based in Madrid specialising in communications, PR, events, and talent. Designed by Mirats Estudio , their identity is built around a flexible and conceptual logo system."
   },
