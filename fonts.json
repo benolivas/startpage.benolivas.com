@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-09T23:23:06.195Z",
+ "updated": "2026-12-11T01:28:11.086Z",
  "day": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "picks": [
-   "250566",
-   "114098",
-   "245167",
-   "250834",
-   "32666",
-   "250768",
-   "40454",
-   "152871",
-   "132640"
+   "244843",
+   "233700",
+   "218190",
+   "218410",
+   "168734",
+   "179067",
+   "244841",
+   "130699",
+   "7713"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-09",
-   "picks": [
-    "244841",
-    "179067",
-    "168734",
-    "218410",
-    "244843",
-    "246622",
-    "7385",
-    "31548",
-    "184604"
-   ]
-  },
   {
    "date": "2026-11-10",
    "picks": [
@@ -434,9 +420,266 @@
     "152871",
     "132640"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "picks": [
+    "244843",
+    "233700",
+    "218190",
+    "218410",
+    "168734",
+    "179067",
+    "244841",
+    "130699",
+    "7713"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81705",
+   "title": "Women’s Health & Gut Clinic branding and website",
+   "url": "https://fontsinuse.com/uses/81705/women-s-health-and-gut-clinic-branding-and-we",
+   "date": "2026-12-10T10:08:53.000Z",
+   "author": "Katie Zana",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "13916",
+     "name": "Archive Garamond",
+     "url": "https://fontsinuse.com/typefaces/13916/archive-garamond",
+     "sample": "https://assets.fontsinuse.com/static/renders/367/13916/400/4/6b1a7a36/archive-garamond.png"
+    },
+    {
+     "id": "250777",
+     "name": "Afterdark",
+     "url": "https://fontsinuse.com/typefaces/250777/afterdark",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19662/440/4/6b010102/afterdark.png"
+    },
+    {
+     "id": "250778",
+     "name": "Woodlands",
+     "url": "https://fontsinuse.com/typefaces/250778/woodlands",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19663/440/4/6b1a7727/woodlands.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311601/upto-700xauto/6b00ff0f/1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311602/upto-700xauto/6b010306/3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311605/upto-700xauto/6b010306/PHOTO-2026-09-03-01-50-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311603/upto-700xauto/6b010303/5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311604/upto-700xauto/6b1a79ae/6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313894/upto-700xauto/6b1a7d17/Screenshot%202026-12-10%20at%2011-17-17%20Women%E2%80%99s%20Health%20%26%20Gut%20Health%20Clinic%20Dublin%202%20Colonic%20Hydrotherapy%20groot.jpeg"
+   ],
+   "excerpt": "Women’s Health & Gut Clinic is a midwife-led, integrative practice in Dublin 2, founded by Sarah Possié. It combines advanced lab testing, online consultations and clinical care with older healing traditions. The clinic says healthcare should never be…"
+  },
+  {
+   "id": "81731",
+   "title": "Tula Louise",
+   "url": "https://fontsinuse.com/uses/81731/tula-louise",
+   "date": "2026-12-10T09:42:49.000Z",
+   "author": "Daniel Gremme",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246551",
+     "name": "Memoir",
+     "url": "https://fontsinuse.com/typefaces/246551/memoir-daniel-gremme",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17245/440/4/693ab194/memoir-daniel-gremme.png"
+    },
+    {
+     "id": "47810",
+     "name": "Hk Grotesk",
+     "url": "https://fontsinuse.com/typefaces/47810/hk-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4002/440/4/6006d092/hk-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311666/upto-700xauto/6b02e1c5/14-still-life-2-3500x-q90.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311668/upto-700xauto/6b02e26e/24-sink-3500x-q90.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311667/upto-700xauto/6b02e26e/12-vellum-paper-packaging-1800x-q95.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311669/upto-700xauto/6b02e256/22-business-card-3500x-q90.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311670/upto-700xauto/6b02e258/17-soap-deboss-tool-1800x-q95.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311671/upto-700xauto/6b02e28b/13-vellum-envelope-1800x-q95.webp"
+   ],
+   "excerpt": "Memoir by Daniel Gremme is the logo typeface of Tula Louise , a small soap atelier working with natural pigments. Their new identity by Twice Shy makes use of traditional labels found in workshops and boutiques which were redrawn, to pair and connect them…"
+  },
+  {
+   "id": "81339",
+   "title": "Can I take a shower today?",
+   "url": "https://fontsinuse.com/uses/81339/can-i-take-a-shower-today",
+   "date": "2026-12-10T08:34:38.000Z",
+   "author": "André Mezzomo",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "233700",
+     "name": "Electric Blue",
+     "url": "https://fontsinuse.com/typefaces/233700/electric-blue",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13156/440/4/660ed04e/electric-blue.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313497/upto-700xauto/6b18006e/Website-home.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313668/upto-700xauto/6b1859ee/Duck-design%20%281%29.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313495/upto-700xauto/6b1a6377/lockup-16x9.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313735/upto-700xauto/6b1a6385/Chrome%20extension.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313739/upto-700xauto/6b1a6377/Home-page-animated.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313733/upto-700xauto/6b1a6377/unnamed%202.png"
+   ],
+   "excerpt": "Can I take a shower today? is a free Chrome extension that estimates the water used by the data centers behind the AI and streaming sites you visit, and tells you whether you still have enough left for a shower out of a 100-litre daily budget."
+  },
+  {
+   "id": "81797",
+   "title": "Dictionary.com",
+   "url": "https://fontsinuse.com/uses/81797/dictionary-com",
+   "date": "2026-12-10T08:30:12.000Z",
+   "author": "TypeTogether",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45295",
+     "name": "LFT Etica Sheriff",
+     "url": "https://fontsinuse.com/typefaces/45295/lft-etica-sheriff",
+     "sample": "https://assets.fontsinuse.com/static/renders/55/45295/400/4/6b1a6315/lft-etica-sheriff.png"
+    },
+    {
+     "id": "6606",
+     "name": "LFT Etica",
+     "url": "https://fontsinuse.com/typefaces/6606/lft-etica",
+     "sample": "https://assets.fontsinuse.com/static/renders/7/6606/400/4/6b1a6315/lft-etica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311973/upto-700xauto/6b05bfc0/2023_LFT-Etica_dictionary-com_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311974/upto-700xauto/6b05bfc2/2023_LFT-Etica_dictionary-com_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311975/upto-700xauto/6b1a6213/2023_LFT-Etica_dictionary-com_Gallery_4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311976/upto-700xauto/6b05bfc6/2023_LFT-Etica_dictionary-com_Gallery_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311977/upto-700xauto/6b05bfc7/2023_LFT-Etica_dictionary-com_Gallery_6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311978/upto-700xauto/6b05bfc9/2023_LFT-Etica_dictionary-com_main.jpeg"
+   ],
+   "excerpt": "Dictionaries are helpful when needing to find just the right word for a given situation. Which helps to explain why dictionary.com and its sibling thesaurus.com are household names, with 40 million unique visitors per month in the US and an additional 6…"
+  },
+  {
+   "id": "82078",
+   "title": "A Space Beyond",
+   "url": "https://fontsinuse.com/uses/82078/a-space-beyond",
+   "date": "2026-12-10T07:52:24.000Z",
+   "author": "OHMY Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "118369",
+     "name": "Zangezi Sans",
+     "url": "https://fontsinuse.com/typefaces/118369/zangezi-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6505/440/4/5e8f05a1/zangezi-sans.png"
+    },
+    {
+     "id": "237493",
+     "name": "Geist Sans",
+     "url": "https://fontsinuse.com/typefaces/237493/geist-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13965/440/4/66e99a43/geist-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313521/upto-700xauto/6b181368/ASB%20Osip.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313517/upto-700xauto/6b181368/ASB%20Field%20Notes.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313522/upto-700xauto/6b18136c/ASB%20Logo.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313518/upto-700xauto/6b18136c/ASB%20Social.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313525/upto-700xauto/6b1a5901/ASB%20Desktop%20Static.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313873/upto-700xauto/6b1a5901/Screenshot%202026-12-10%20at%2008-44-59%20A%20Space%20Beyond.png"
+   ],
+   "excerpt": "A Space Beyond is “an editorial collection of hospitality spaces that set the standard for considered design.”"
+  },
+  {
+   "id": "82076",
+   "title": "PLOP #03—Polish Design Revue",
+   "url": "https://fontsinuse.com/uses/82076/plop-03-polish-design-revue",
+   "date": "2026-12-10T07:39:19.000Z",
+   "author": "Slanted Publishers",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "47909",
+     "name": "Janus Threedotstype",
+     "url": "https://fontsinuse.com/typefaces/47909/janus-threedotstype",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4016/440/4/59ef930f/janus-threedotstype.png"
+    },
+    {
+     "id": "155936",
+     "name": "Tor Grotesk",
+     "url": "https://fontsinuse.com/typefaces/155936/tor-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8089/440/4/63595f04/tor-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313486/upto-700xauto/6b169355/Slanted_PLOP_Vol-03_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313487/upto-700xauto/6b169355/Slanted_PLOP_Vol-03_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313488/upto-700xauto/6b169356/Slanted_PLOP_Vol-03_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313489/upto-700xauto/6b169356/Slanted_PLOP_Vol-03_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313490/upto-700xauto/6b169357/Slanted_PLOP_Vol-03_05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313491/upto-700xauto/6b169358/Slanted_PLOP_Vol-03_06.jpeg"
+   ],
+   "excerpt": "PLOP is published by Slanted in collaboration with Threedotstype and the Polish Graphic Design Foundation."
+  },
+  {
+   "id": "81695",
+   "title": "Zayah",
+   "url": "https://fontsinuse.com/uses/81695/zayah",
+   "date": "2026-12-10T05:38:00.000Z",
+   "author": "Jonas Pelzer",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "96510",
+     "name": "Scope",
+     "url": "https://fontsinuse.com/typefaces/96510/scope",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5504/440/4/5d6ff1ec/scope.png"
+    },
+    {
+     "id": "238110",
+     "name": "Satoshi",
+     "url": "https://fontsinuse.com/typefaces/238110/satoshi",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14128/440/4/6709316a/satoshi.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311590/upto-700xauto/6b0064ff/logo-wide.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313879/upto-700xauto/6b1a662b/Screenshot%202026-12-10%20at%2009-40-25%20Zayah%20Interactive%203D%20digital%20twins%20for%20industry%20and%20participation.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313878/upto-700xauto/6b1a6627/Screenshot%202026-12-10%20at%2009-41-42%20Community%20Asset%20Map%20Zayah%20use%20case.jpeg"
+   ],
+   "excerpt": "Zayah is an Amsterdam-based company developing interactive Digital Twin solutions for buildings, industrial facilities and urban environments. Its technology helps organizations visualize, simulate and better understand spatial developments."
+  },
+  {
+   "id": "82057",
+   "title": "Vincent Poulet portfolio",
+   "url": "https://fontsinuse.com/uses/82057/vincent-poulet-portfolio",
+   "date": "2026-12-10T05:13:00.000Z",
+   "author": "Vincent Poulet",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "42283",
+     "name": "Brut Grotesque",
+     "url": "https://fontsinuse.com/typefaces/42283/brut-grotesque",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2836/440/4/5ef32c07/brut-grotesque.png"
+    },
+    {
+     "id": "233629",
+     "name": "Zt Bros Oskon 90s",
+     "url": "https://fontsinuse.com/typefaces/233629/zt-bros-oskon-90s",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19736/440/4/6b1a5c2c/zt-bros-oskon-90s.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313447/upto-700xauto/6b1a77e7/1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313448/upto-700xauto/6b158c8a/2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313449/upto-700xauto/6b1a5eb9/3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313450/upto-700xauto/6b158c96/4.png"
+   ],
+   "excerpt": "I am Vincent Poulet , a brand designer and art director based in Paris. My portfolio website showcases work done with startups and established brands on brand identity, art direction and digital products."
+  },
   {
    "id": "81433",
    "title": "Collection Cailloux",
@@ -1098,7 +1341,7 @@
    "url": "https://fontsinuse.com/uses/81593/carlo-maria-mariani-l-eternita-della-pittura",
    "date": "2026-12-07T09:34:41.000Z",
    "author": "Omnitype",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "218190",
