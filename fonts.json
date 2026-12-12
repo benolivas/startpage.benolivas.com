@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-11T01:28:11.086Z",
+ "updated": "2026-12-12T01:26:35.894Z",
  "day": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "picks": [
-   "244843",
-   "233700",
-   "218190",
-   "218410",
-   "168734",
-   "179067",
-   "244841",
-   "130699",
-   "7713"
+   "237769",
+   "229150",
+   "42483",
+   "174",
+   "160550",
+   "10754",
+   "32366",
+   "10793",
+   "163494"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-10",
-   "picks": [
-    "237769",
-    "13320",
-    "250679",
-    "217860",
-    "99685",
-    "237491",
-    "2509",
-    "233745",
-    "246155"
-   ]
-  },
   {
    "date": "2026-11-11",
    "picks": [
@@ -434,9 +420,279 @@
     "130699",
     "7713"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "picks": [
+    "237769",
+    "229150",
+    "42483",
+    "174",
+    "160550",
+    "10754",
+    "32366",
+    "10793",
+    "163494"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81016",
+   "title": "Heritage Days Brussels, 2022",
+   "url": "https://fontsinuse.com/uses/81016/heritage-days-brussels-2022",
+   "date": "2026-12-11T06:19:36.000Z",
+   "author": "Antonin Bertrand",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250556",
+     "name": "Vallon",
+     "url": "https://fontsinuse.com/typefaces/250556/vallon",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19465/440/4/6ae778f7/vallon.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308130/upto-700xauto/6b0da2e3/arthur_bonifay_journees_patrimoine_affiche_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308121/upto-700xauto/6b0da2e3/arthur_bonifay_journees_matrimoine_affiche_berthe.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308122/upto-700xauto/6b1b9616/arthur_bonifay_journees_matrimoine_affiche_eliane.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308129/upto-700xauto/6b0da2e3/arthur_bonifay_journees_matrimoine_jour.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308124/upto-700xauto/6b1b9637/arthur_bonifay_journees_matrimoine_affiche_marie_mineur.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308123/upto-700xauto/6b0da2e4/arthur_bonifay_journees_matrimoine_affiche_maria.jpeg"
+   ],
+   "excerpt": "The posters and programmes for the 2022 Heritage Days/Journées du Patrimoine/Open Monumentendagen in Brussels, Belgium, was created by Arthur Bonifay , pairing illustrations of landmarks with text set in Vallon by Antonin Bertrand . Five posters in the…"
+  },
+  {
+   "id": "81292",
+   "title": "Oases",
+   "url": "https://fontsinuse.com/uses/81292/oases",
+   "date": "2026-12-11T06:05:00.000Z",
+   "author": "Giulia Boggio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245736",
+     "name": "DGM Sprinter",
+     "url": "https://fontsinuse.com/typefaces/245736/dgm-sprinter",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16861/440/4/68f9c082/dgm-sprinter.png"
+    },
+    {
+     "id": "220131",
+     "name": "Harber",
+     "url": "https://fontsinuse.com/typefaces/220131/harber",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11868/440/4/6499cff4/harber.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309531/upto-700xauto/6b1b87bf/Direction%20artistique,%20identite%CC%81%20visuelle,%20site%20Internet%20et%20de%CC%81clinaisons%20pour%20oases-fr%20%2814%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309530/upto-700xauto/6b1b87d1/658870228_17867340198608426_2606189280412393163_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309529/upto-700xauto/6b1b87d2/650226448_17862868791608426_7715827259403529200_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309526/upto-700xauto/6b1b87d2/730695584_17881091118608426_9189276790036453483_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309532/upto-700xauto/6aeb09f6/Direction%20artistique,%20identite%CC%81%20visuelle,%20site%20Internet%20et%20de%CC%81clinaisons%20pour%20oases-fr%20%2815%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309533/upto-700xauto/6b1b8937/Direction%20artistique,%20identite%CC%81%20visuelle,%20site%20Internet%20et%20de%CC%81clinaisons%20pour%20oases-fr%20%288%29.jpeg"
+   ],
+   "excerpt": "After ten years leading the Centre chorégraphique national de Caen en Normandie, choreographer Alban Richard has founded Oases , a new organization dedicated to creation, encounters, and collective experiences. Design studio Murmure , which began working…"
+  },
+  {
+   "id": "81744",
+   "title": "Gabriele Basilico fotografe Aldo Rossi",
+   "url": "https://fontsinuse.com/uses/81744/gabriele-basilico-fotografe-aldo-rossi",
+   "date": "2026-12-11T05:58:18.000Z",
+   "author": "Luca Pitoni",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "79873",
+     "name": "ABC Monument Grotesk",
+     "url": "https://fontsinuse.com/typefaces/79873/abc-monument-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/74/79873/400/4/6b1b90fb/abc-monument-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311723/upto-700xauto/6b04293c/Basilico_AldoRossi_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311724/upto-700xauto/6b042929/Basilico_AldoRossi_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311725/upto-700xauto/6b04292a/Basilico_AldoRossi_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311726/upto-700xauto/6b04292b/Basilico_AldoRossi_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311727/upto-700xauto/6b04292b/Basilico_AldoRossi_07.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311728/upto-700xauto/6b04292c/Basilico_AldoRossi_08.jpeg"
+   ],
+   "excerpt": "A volume chronicling the twenty-year artistic dialogue between photographer Gabriele Basilico and architect Aldo Rossi . Through seventy-two photographs, Basilico investigates Rossi’s architecture with an engaged and inquisitive eye, tracing its formal…"
+  },
+  {
+   "id": "81769",
+   "title": "The Sleepwalkers and The Runner by Scarlett Thomas",
+   "url": "https://fontsinuse.com/uses/81769/the-sleepwalkers-and-the-runner-by-scarlett-t",
+   "date": "2026-12-11T05:45:00.000Z",
+   "author": "Mark van Leeuwen",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "191892",
+     "name": "Magalie",
+     "url": "https://fontsinuse.com/typefaces/191892/magalie",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9835/440/4/6266ce03/magalie.png"
+    },
+    {
+     "id": "3785",
+     "name": "Bell",
+     "url": "https://fontsinuse.com/typefaces/3785/bell",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3785/400/4/6b1b930d/bell.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311826/upto-700xauto/6b04731a/71JVq29oUAL-_AC_UF894,1000_QL80_.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311827/upto-700xauto/6b04743a/the-runner-9781398537033_xlg.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311850/upto-700xauto/6b04754a/91RV-W3C5+L-_SL1500_.avif",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311847/upto-700xauto/6b04743b/the-sleepwalkers-9781398528420_xlg.jpeg"
+   ],
+   "excerpt": "The Sleepwalkers (2025) and The Runner (2025) are thrillers by highly acclaimed British author Scarlett Thomas, published by Simon & Schuster."
+  },
+  {
+   "id": "81714",
+   "title": "Supergraphic Landscapes by Joseph Altshuler and Nekita Thomas",
+   "url": "https://fontsinuse.com/uses/81714/supergraphic-landscapes-by-joseph-altshuler-a",
+   "date": "2026-12-11T05:32:53.000Z",
+   "author": "Nick Adam",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "233940",
+     "name": "Polymath",
+     "url": "https://fontsinuse.com/typefaces/233940/polymath",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13211/440/4/661e52e6/polymath.png"
+    },
+    {
+     "id": "28860",
+     "name": "Stuart",
+     "url": "https://fontsinuse.com/typefaces/28860/stuart",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3501/440/4/58e7dc33/stuart.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311628/upto-700xauto/6b1b8b43/Span-CouldBeDesign-SupergraphicLandscapes-DSC06892-FrontCover.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311629/upto-700xauto/6b01a2e8/Span-CouldBeDesign-SupergraphicLandscapes-DSC06895-TitlePage.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311630/upto-700xauto/6b01a2e9/Span-CouldBeDesign-SupergraphicLandscapes-DSC06896-Contents.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311631/upto-700xauto/6b01a2ea/Span-CouldBeDesign-SupergraphicLandscapes-DSC06898-Introduction.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311632/upto-700xauto/6b01a2eb/Span-CouldBeDesign-SupergraphicLandscapes-DSC06899-PlayScapesDivider.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311634/upto-700xauto/6b01a2ee/Span-CouldBeDesign-SupergraphicLandscapes-DSC06903-ChapterOpener.jpeg"
+   ],
+   "excerpt": "Graphics can do more than decorate a city. In Supergraphic Landscapes , an architect and a graphic designer show how they can restructure it. The authors, Joseph Altshuler and Nekita Thomas , both teach at the University of Illinois Urbana-Champaign. They…"
+  },
+  {
+   "id": "81754",
+   "title": "Anther",
+   "url": "https://fontsinuse.com/uses/81754/anther",
+   "date": "2026-12-11T05:03:00.000Z",
+   "author": "Bureau Brut",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "47974",
+     "name": "Droulers",
+     "url": "https://fontsinuse.com/typefaces/47974/droulers",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4027/440/4/66e5665f/droulers.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311753/upto-700xauto/6b04516a/%CE%91nther_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311754/upto-700xauto/6b04519f/%CE%91nther_2.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311755/upto-700xauto/6b0451a1/%CE%91nther_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311756/upto-700xauto/6b0454f9/%CE%91nther_4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311757/upto-700xauto/6b0451a4/%CE%91nther_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311758/upto-700xauto/6b0451a5/%CE%91nther_6.jpeg"
+   ],
+   "excerpt": "Anther Restaurant is located on the ground floor of Perianth Hotel, housed in a 1930s building in central Athens, characteristic of the modernist architecture of the interwar period. The identity by MNP Athens emerges from the dialogue between two distinct…"
+  },
+  {
+   "id": "81736",
+   "title": "L’Opéra Ô Cinéma",
+   "url": "https://fontsinuse.com/uses/81736/l-opera-o-cinema",
+   "date": "2026-12-11T05:02:27.000Z",
+   "author": "STUDIO PAUL ANDALI",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "95073",
+     "name": "Oaks",
+     "url": "https://fontsinuse.com/typefaces/95073/oaks",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5451/440/4/5c76d7e0/oaks.png"
+    },
+    {
+     "id": "150228",
+     "name": "Area",
+     "url": "https://fontsinuse.com/typefaces/150228/area",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7778/440/4/60112ba0/area.png"
+    },
+    {
+     "id": "113132",
+     "name": "Caslon Ionic",
+     "url": "https://fontsinuse.com/typefaces/113132/caslon-ionic",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6277/440/4/5e20888f/caslon-ionic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311688/upto-700xauto/6b03206b/Sans%20titre-14.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311689/upto-700xauto/6b032073/Sans%20titre-142.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311690/upto-700xauto/6b032077/Sans%20titre-143.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311691/upto-700xauto/6b1b804a/CINE%CC%81MA%20OPE%CC%81RA%2025-26_AfficheA3.jpeg"
+   ],
+   "excerpt": "Cinéma Arletty , based in Autun, France, screens recordings and movies of operas. For their 2026–27 opera season – with four operas on the big screen – I designed a flyer and poster, printed in three colors and using three fonts. Oaks from Kel Troughton is…"
+  },
+  {
+   "id": "81734",
+   "title": "Disput III, “Lust”",
+   "url": "https://fontsinuse.com/uses/81734/disput-iii-lust",
+   "date": "2026-12-11T03:49:00.000Z",
+   "author": "Mara Weyel",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "231880",
+     "name": "Tuplet",
+     "url": "https://fontsinuse.com/typefaces/231880/tuplet",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12635/440/4/6566fcca/tuplet.png"
+    },
+    {
+     "id": "85395",
+     "name": "Steinbeck",
+     "url": "https://fontsinuse.com/typefaces/85395/steinbeck",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4977/440/4/5baf3cf0/steinbeck.png"
+    },
+    {
+     "id": "218651",
+     "name": "Basier Mono",
+     "url": "https://fontsinuse.com/typefaces/218651/basier-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11551/440/4/64510b9e/basier-mono.png"
+    },
+    {
+     "id": "168709",
+     "name": "Literata",
+     "url": "https://fontsinuse.com/typefaces/168709/literata",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8944/440/4/615c2b98/literata.png"
+    },
+    {
+     "id": "191311",
+     "name": "Sligoil",
+     "url": "https://fontsinuse.com/typefaces/191311/sligoil",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9821/440/4/6263fc98/sligoil.png"
+    },
+    {
+     "id": "90867",
+     "name": "04b_30",
+     "url": "https://fontsinuse.com/typefaces/90867/04b-30",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5258/440/4/5c31c18d/04b-30.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311679/upto-700xauto/6b030784/IMG_3475.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311680/upto-700xauto/6b03078a/IMG_3489.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311681/upto-700xauto/6b03078d/IMG_3500.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311682/upto-700xauto/6b1c0cdc/IMG_3501.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311683/upto-700xauto/6b030795/IMG_3503.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311684/upto-700xauto/6b030797/IMG_3514.jpeg"
+   ],
+   "excerpt": "Disput is a magazine that publishes literary texts, reportage, photography and photo essays. It gives a platform to emerging journalists and writers and brings journalism and art together. It speaks to people interested in art and culture and, because it…"
+  },
   {
    "id": "81705",
    "title": "Women’s Health & Gut Clinic branding and website",
