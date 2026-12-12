@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-12T01:26:35.894Z",
+ "updated": "2026-12-12T23:59:10.326Z",
  "day": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "picks": [
-   "237769",
-   "229150",
-   "42483",
-   "174",
-   "160550",
-   "10754",
-   "32366",
-   "10793",
-   "163494"
+   "141695",
+   "244057",
+   "250590",
+   "38786",
+   "47984",
+   "242599",
+   "38329",
+   "3430",
+   "119640"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-11",
-   "picks": [
-    "246041",
-    "3361",
-    "250599",
-    "201779",
-    "93601",
-    "246163",
-    "7195",
-    "31705",
-    "27761"
-   ]
-  },
   {
    "date": "2026-11-12",
    "picks": [
@@ -434,9 +420,284 @@
     "10793",
     "163494"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "picks": [
+    "141695",
+    "244057",
+    "250590",
+    "38786",
+    "47984",
+    "242599",
+    "38329",
+    "3430",
+    "119640"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81094",
+   "title": "Kenton Thatcher – Sessions exhibition and catalog",
+   "url": "https://fontsinuse.com/uses/81094/kenton-thatcher-sessions-exhibition-and-catal",
+   "date": "2026-12-12T08:33:31.000Z",
+   "author": "TALES OF TOMORROW",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "139933",
+     "name": "Atyp",
+     "url": "https://fontsinuse.com/typefaces/139933/atyp",
+     "sample": "https://assets.fontsinuse.com/static/renders/320/139933/400/4/6b1d06dc/atyp.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310897/upto-700xauto/6b1d070b/TTM_Kenton_Header_Landscape.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310898/upto-700xauto/6afb1399/TTM_Kenton_7.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310911/upto-700xauto/6afb140e/20%2003%20KT%20Book%20Details%20%288%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310917/upto-700xauto/6afb1628/TTM_Kentontgif.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310919/upto-700xauto/6afb164f/TTM_Kenton11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310921/upto-700xauto/6afb1671/TTM-Kenton-3.jpeg"
+   ],
+   "excerpt": "Produced within an eleven-week window, Sessions translates 33 years of work by photographer Kenton Thatcher into a retrospective exhibition , a citywide billboard campaign, and a 196-page large-format monograph. Directed and designed by Tales of Tomorrow…"
+  },
+  {
+   "id": "81748",
+   "title": "Climate Group",
+   "url": "https://fontsinuse.com/uses/81748/climate-group",
+   "date": "2026-12-12T08:25:52.000Z",
+   "author": "Olivier Gourvat",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "5152",
+     "name": "Sofia",
+     "url": "https://fontsinuse.com/typefaces/5152/sofia",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/5152/400/4/6b1d0511/sofia.png"
+    },
+    {
+     "id": "41049",
+     "name": "Stratos",
+     "url": "https://fontsinuse.com/typefaces/41049/stratos",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2255/440/4/570e215d/stratos.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314335/upto-700xauto/6b1c80e2/Scherm%C2%ADafbeelding%202026-12-11%20om%2023-58-36.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314347/upto-700xauto/6b1d024d/assets__work__climate-group-drive-climate-action-fast-__10-climate-group-brand-mural-human-after-all.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311735/upto-700xauto/6b1d0244/climate-group-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314334/upto-700xauto/6b1d0243/Scherm%C2%ADafbeelding%202026-12-12%20om%2000-00-44.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314336/upto-700xauto/6b1d0244/climate-group-brand-architecture-human-after-all.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311736/upto-700xauto/6b1d0244/climate-group-05.jpeg"
+   ],
+   "excerpt": "Sofia is part of Climate Group ’s visual identity, redesigned by Human After All . The typeface is used consistently across the organisation’s communications, from social media campaigns and digital content to conference signage, presentation screens and…"
+  },
+  {
+   "id": "81320",
+   "title": "Ondaro",
+   "url": "https://fontsinuse.com/uses/81320/ondaro",
+   "date": "2026-12-12T08:22:31.000Z",
+   "author": "Faire Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217463",
+     "name": "Sprig Sans",
+     "url": "https://fontsinuse.com/typefaces/217463/sprig-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11106/440/4/63dfdd53/sprig-sans.png"
+    },
+    {
+     "id": "218666",
+     "name": "Figtree",
+     "url": "https://fontsinuse.com/typefaces/218666/figtree",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11583/440/4/6453dd4c/figtree.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309721/upto-700xauto/6b1c6865/ondarologo.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309716/upto-700xauto/6b1c654e/691c845eece9a3368cba7893_9-1-mobile.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309715/upto-700xauto/6b1c6567/691c85e4c7a6d1d276b2dfdc_13-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309720/upto-700xauto/6b1c6569/ondaro1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309719/upto-700xauto/6b1c6569/691c859994feeb529902dde8_6-1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309717/upto-700xauto/6b1c655f/691c85991ad29e26f29e6a80_5-1.jpeg"
+   ],
+   "excerpt": "Ondaro , formerly known as Cask, is specialised in helping organizations maximize the potential of the ServiceNow platform."
+  },
+  {
+   "id": "80084",
+   "title": "Asna – “Djeka” music video",
+   "url": "https://fontsinuse.com/uses/80084/asna-djeka-music-video",
+   "date": "2026-12-12T08:22:17.000Z",
+   "author": "O'Plérou",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250268",
+     "name": "OS Kolia Biama",
+     "url": "https://fontsinuse.com/typefaces/250268/os-kolia-biama",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19171/440/4/6ac629a3/os-kolia-biama.png"
+    },
+    {
+     "id": "44329",
+     "name": "Archivo",
+     "url": "https://fontsinuse.com/typefaces/44329/archivo",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3070/440/4/5cb58d16/archivo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311697/upto-700xauto/6b1c7cd9/Djeka-Title.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311580/upto-700xauto/6b034a88/Capture%20d%E2%80%99%C3%A9cran%202026-11-20%20%C3%A0%2013-11-09.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311698/upto-700xauto/6b034a8a/Asna-Djeka-Intro.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311576/upto-700xauto/6b034a8b/Djeka-Credits-2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311577/upto-700xauto/6b034a5c/Djeka-Credits-1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311578/upto-700xauto/6b034a5a/Bring-back-rave.png"
+   ],
+   "excerpt": "Released on March 13, 2026, “Djeka” is a single by Ivorian DJ, visual artist and music producer Asna . The accompanying music video, released on July 21, 2026, features OS Kolia Biama in its opening title sequence and closing credits."
+  },
+  {
+   "id": "81711",
+   "title": "CarDOSgraphy",
+   "url": "https://fontsinuse.com/uses/81711/cardosgraphy",
+   "date": "2026-12-12T08:21:13.000Z",
+   "author": "Michael Alexander",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250779",
+     "name": "Dosage",
+     "url": "https://fontsinuse.com/typefaces/250779/dosage-mek-txt",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19766/440/4/6b1c5fc1/dosage-mek-txt.png"
+    },
+    {
+     "id": "250780",
+     "name": "Mekzantine",
+     "url": "https://fontsinuse.com/typefaces/250780/mekzantine",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19767/440/4/6b1c6196/mekzantine.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311625/upto-700xauto/6b1c62df/cardosgraphy-1-monas.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311624/upto-700xauto/6b0158f4/cardosgraphy-2-city-stats.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311626/upto-700xauto/6b015794/cardosgraphy-3-map.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314331/upto-700xauto/6b1c694c/Screenshot%202026-12-11%20at%2022-21-01%20CarDOSgraphy%20%C2%B7%20Quito.png"
+   ],
+   "excerpt": "CarDOSgraphy draws real cities around the world, as pixel maps in my custom pixel DOS-tiles, from OpenStreetMap . Its words are set in Dosage , the pixel font I drew: the district names on the map, the toolbar and the cards that open for a landmark. The…"
+  },
+  {
+   "id": "53169",
+   "title": "The Exchange",
+   "url": "https://fontsinuse.com/uses/53169/the-exchange",
+   "date": "2026-12-12T08:19:46.000Z",
+   "author": "Eyad Al-Samman",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "75411",
+     "name": "Colus",
+     "url": "https://fontsinuse.com/typefaces/75411/colus",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4288/440/4/5a8f0dd1/colus.png"
+    },
+    {
+     "id": "39963",
+     "name": "Ghibli",
+     "url": "https://fontsinuse.com/typefaces/39963/ghibli",
+     "sample": "https://assets.fontsinuse.com/static/renders/43/39963/400/4/6b1d03a3/ghibli.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314329/upto-700xauto/6b1c5f13/1e7e7.png",
+    "https://assets.fontsinuse.com/static/use-media-items/189/188888/upto-700xauto/6b1c5f15/1ee68.png",
+    "https://assets.fontsinuse.com/static/use-media-items/189/188887/upto-700xauto/6b1c5f15/1ee6b.png",
+    "https://assets.fontsinuse.com/static/use-media-items/189/188889/upto-700xauto/6b1c5f13/1ee69.png"
+   ],
+   "excerpt": "The Exchange is a visual choose-your-own-adventure game, written by Tom Quinn as a “Game Jam challenge” (game jams are events where participants try to make a brand new game really fast):"
+  },
+  {
+   "id": "80901",
+   "title": "Rhythm",
+   "url": "https://fontsinuse.com/uses/80901/rhythm",
+   "date": "2026-12-12T08:17:12.000Z",
+   "author": "Type Mania",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246155",
+     "name": "Offset TM",
+     "url": "https://fontsinuse.com/typefaces/246155/offset-tm",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17187/440/4/69302ef8/offset-tm.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307532/upto-700xauto/6b1d0310/rhythm__space_1791478515_4003534330022801541_64009832825.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311715/upto-700xauto/6b04178d/rhythm__space_1790708477_3997074789160663255_64009832825.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311711/upto-700xauto/6b04178d/rhythm__space_1787864450_3973217079717987188_64009832825.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311712/upto-700xauto/6b04178d/rhythm__space_1787864450_3973217077318863991_64009832825.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311713/upto-700xauto/6b04178d/rhythm__space_1787864450_3973217086789586214_64009832825.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311710/upto-700xauto/6b04178d/rhythm__space_1779915875_3906539856041928325_64009832825.jpeg"
+   ],
+   "excerpt": "Rhythm opened in November 2024 at 141 Bathurst Street in downtown Toronto. The women-run venue houses a record shop, café and music production studio. Local and visiting DJs play free sets during shop hours, so you can catch a set over coffee while…"
+  },
+  {
+   "id": "81781",
+   "title": "MakeYourAsia",
+   "url": "https://fontsinuse.com/uses/81781/makeyourasia",
+   "date": "2026-12-12T08:16:02.000Z",
+   "author": "Nhân Hoài",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45804",
+     "name": "Cormorant",
+     "url": "https://fontsinuse.com/typefaces/45804/cormorant",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3440/440/4/6310a5d3/cormorant.png"
+    },
+    {
+     "id": "230189",
+     "name": "Plus Jakarta Sans",
+     "url": "https://fontsinuse.com/typefaces/230189/plus-jakarta-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12232/440/4/64f857d6/plus-jakarta-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311903/upto-700xauto/6b1d0751/260914%20MakeYourAsia%20Showcase-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311904/upto-700xauto/6b050fbd/260914%20MakeYourAsia%20Showcase-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311905/upto-700xauto/6b050ff0/MYA_Typography_Showcase_3x4.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311906/upto-700xauto/6b1d0c9d/260914%20MakeYourAsia%20Showcase-11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311909/upto-700xauto/6b1c683f/260914%20MakeYourAsia%20Showcase-38.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314330/upto-700xauto/6b1c66ca/Screenshot%202026-12-11%20at%2022-09-33%20MakeYourAsia%20Travel%20%26%20Incentive%20Partner%20in%20Southeast%20Asia.png"
+   ],
+   "excerpt": "Typography plays an essential role in shaping the visual character of MakeYourAsia’s new brand identity, led by Nhân Hoài . Cormorant introduces an elegant editorial expression, bringing a sense of cultural depth, refinement and timelessness to the brand.…"
+  },
+  {
+   "id": "81777",
+   "title": "AEVUM",
+   "url": "https://fontsinuse.com/uses/81777/aevum",
+   "date": "2026-12-12T06:45:00.000Z",
+   "author": "Daniel Hinde",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "9599",
+     "name": "Mendl Serif",
+     "url": "https://fontsinuse.com/typefaces/9599/mendl-serif",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9191/440/4/61963cb4/mendl-serif.png"
+    },
+    {
+     "id": "3483",
+     "name": "Neue Helvetica",
+     "url": "https://fontsinuse.com/typefaces/3483/neue-helvetica",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3483/400/4/6b1d09ac/neue-helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311887/upto-700xauto/6b1d09d4/supplement_branding_agency.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311888/upto-700xauto/6b1d09ea/supplement_branding_agency_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311889/upto-700xauto/6b04c4a0/Design_Rush_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311890/upto-700xauto/6b04c65b/05_02.jpeg"
+   ],
+   "excerpt": "London packaging design agency Greatergood Brands created the brand strategy, visual identity and award-winning packaging design AEVUM , a UK longevity supplement brand in the FMCG ( Fast Moving Consumer Goods ) category. Taking its name from the Latin for…"
+  },
   {
    "id": "81016",
    "title": "Heritage Days Brussels, 2022",
@@ -19527,62 +19788,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/303/302939/upto-700xauto/6ab7e229/Devil%20World.jpeg"
    ],
    "excerpt": "Front cover of Death’s Angel by Kathleen Sky (3rd printing, April 1984), with cover art by Bob Larkin . [ More info on ISFDB ]"
-  },
-  {
-   "id": "79830",
-   "title": "Una resistencia indetectable",
-   "url": "https://fontsinuse.com/uses/79830/una-resistencia-indetectable",
-   "date": "2026-09-25T06:58:49.000Z",
-   "author": "HAL Typefaces",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "242238",
-     "name": "Hal Gap",
-     "url": "https://fontsinuse.com/typefaces/242238/hal-gap",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14795/440/4/67b61bce/hal-gap.png"
-    },
-    {
-     "id": "76",
-     "name": "Akzidenz-Grotesk",
-     "url": "https://fontsinuse.com/typefaces/76/akzidenz-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/894/440/4/570e2072/akzidenz-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302427/upto-700xauto/6a995c72/HAL%20Gap_Ana%20Habash%20x%20Lara%20coromina_9.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302419/upto-700xauto/6a9948ed/HAL%20Gap_Ana%20Habash%20x%20Lara%20coromina_1.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302423/upto-700xauto/6a9947cc/HAL%20Gap_Ana%20Habash%20x%20Lara%20coromina_5.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302439/upto-700xauto/6a9948f7/650379027_18569191087050652_5219877025443981172_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302424/upto-700xauto/6a9948f7/HAL%20Gap_Ana%20Habash%20x%20Lara%20coromina_6.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302430/upto-700xauto/6a9948ed/HAL%20Gap_Ana%20Habash%20x%20Lara%20coromina_12.png"
-   ],
-   "excerpt": "The exhibition Una resistencia indetectable , curated by Paula Noya de Blas, was on display at Madrid’s Sala de Arte Joven in February and March 2026, showing works by Noela Covelo, Dj_Sônia, Jota Mombaça, Julia Spínola, Ura/Unz, Marta van Tartwijk and Lou…"
-  },
-  {
-   "id": "79816",
-   "title": "Visions du Réel",
-   "url": "https://fontsinuse.com/uses/79816/visions-du-reel",
-   "date": "2026-09-24T06:58:34.000Z",
-   "author": "Extraset Type Foundry",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "198482",
-     "name": "ES Allianz",
-     "url": "https://fontsinuse.com/typefaces/198482/es-allianz",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10101/440/4/62b84db0/es-allianz.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302326/upto-700xauto/6a97f032/1080x1440px_affiche_3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302328/upto-700xauto/6a97f0a0/1080x1440px_affiche_7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302327/upto-700xauto/6a97f0a0/1080x1440px_affiche_5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302331/upto-700xauto/6a97f050/journal_vdr__.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302332/upto-700xauto/6a97f050/journal_vdr_5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302329/upto-700xauto/6a97f050/1080x1440px_affiche_10.jpeg"
-   ],
-   "excerpt": "The 2026 visual identity of Visions du Réel , an international documentary film festival held annually in Nyon, Switzerland, was designed by Neo Neo . ES Allianz is used throughout the identity, across posters, the programme, motion graphics and the…"
   }
  ]
 }
