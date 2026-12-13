@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-12T23:59:10.326Z",
+ "updated": "2026-12-13T23:43:32.312Z",
  "day": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "picks": [
-   "141695",
-   "244057",
-   "250590",
-   "38786",
-   "47984",
-   "242599",
-   "38329",
-   "3430",
-   "119640"
+   "233777",
+   "48",
+   "233371",
+   "245698",
+   "93601",
+   "27014",
+   "250688",
+   "219915",
+   "25609"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-12",
-   "picks": [
-    "48",
-    "233777",
-    "10056",
-    "235008",
-    "250452",
-    "189662",
-    "800",
-    "118336",
-    "32061"
-   ]
-  },
   {
    "date": "2026-11-13",
    "picks": [
@@ -434,9 +420,260 @@
     "3430",
     "119640"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "picks": [
+    "233777",
+    "48",
+    "233371",
+    "245698",
+    "93601",
+    "27014",
+    "250688",
+    "219915",
+    "25609"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "66294",
+   "title": "Christina Aguilera – Stripped album art",
+   "url": "https://fontsinuse.com/uses/66294/christina-aguilera-stripped-album-art",
+   "date": "2026-12-13T11:03:00.000Z",
+   "author": "fangly",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "18847",
+     "name": "Fandango",
+     "url": "https://fontsinuse.com/typefaces/18847/fandango",
+     "sample": "https://assets.fontsinuse.com/static/renders/23/18847/400/4/6b1e5f7f/fandango.png"
+    },
+    {
+     "id": "3353",
+     "name": "Zapfino",
+     "url": "https://fontsinuse.com/typefaces/3353/zapfino",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3353/400/4/6b1e5f7f/zapfino.png"
+    },
+    {
+     "id": "2247",
+     "name": "Interstate",
+     "url": "https://fontsinuse.com/typefaces/2247/interstate",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3301/440/4/5889bc0d/interstate.png"
+    },
+    {
+     "id": "7307",
+     "name": "Wingdings",
+     "url": "https://fontsinuse.com/typefaces/7307/wingdings",
+     "sample": "https://assets.fontsinuse.com/static/renders/16/7307/400/4/6b1e5f7f/wingdings.png"
+    },
+    {
+     "id": "10527",
+     "name": "Helvetica Condensed",
+     "url": "https://fontsinuse.com/typefaces/10527/helvetica-condensed",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/10527/400/4/6b1e5f7f/helvetica-condensed.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313759/upto-700xauto/6b1e5fa1/mbid-b693d621-dae2-3748-86b4-083e7448ef7d-26522410930-png.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313760/upto-700xauto/6b189693/mbid-b693d621-dae2-3748-86b4-083e7448ef7d-26522453764.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313767/upto-700xauto/6b18bcc0/mbid-b693d621-dae2-3748-86b4-083e7448ef7d-26522417821.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313768/upto-700xauto/6b18bcc0/mbid-b693d621-dae2-3748-86b4-083e7448ef7d-26522441704.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313745/upto-700xauto/6b18bce1/mbid-b693d621-dae2-3748-86b4-083e7448ef7d-26522457301-png.jpeg"
+   ],
+   "excerpt": "Stripped is the fourth studio album by American singer Christina Aguilera. It was released on October 22, 2002, by RCA Records. Looking to transition from the teen pop styles of her self-titled debut album (1999), Aguilera took creative control over…"
+  },
+  {
+   "id": "82052",
+   "title": "Jay McCarrol – Tony (Original Soundtrack) album art",
+   "url": "https://fontsinuse.com/uses/82052/jay-mccarrol-tony-original-soundtrack-album-a",
+   "date": "2026-12-13T10:55:00.000Z",
+   "author": "Aarya",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "44337",
+     "name": "Neue Kabel",
+     "url": "https://fontsinuse.com/typefaces/44337/neue-kabel",
+     "sample": "https://assets.fontsinuse.com/static/renders/54/44337/400/4/6b1e5d6f/neue-kabel.png"
+    },
+    {
+     "id": "1143",
+     "name": "ITC Avant Garde Gothic",
+     "url": "https://fontsinuse.com/typefaces/1143/itc-avant-garde-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1143/400/4/6b1e5d6f/itc-avant-garde-gothic.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313423/upto-700xauto/6b14b7cb/recigvYxzJTf6Ln7g.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313418/upto-700xauto/6b14b7ca/A24_Tony_Vinyl_Cover_back_Gray_3x2_24044f3c-2176-4269-b67f-82637057d870_2400x.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313419/upto-700xauto/6b14b69f/A24_Tony_Vinyl_Record_Side_A_3x2_30c78d1d-0f2d-4184-8f52-e91ca88ac2de_2400x.avif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313420/upto-700xauto/6b14b69f/A24_Tony_Vinyl_InnerSleeve_Gray_3x2_b073a0e6-8171-41ba-95fb-625d81639633_2400x.avif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313421/upto-700xauto/6b14b69f/A24_Tony_Vinyl_Record_Side_B_3x2_7a531ee1-f467-4b71-a3ad-6a607a67190c_2400x.avif",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313422/upto-700xauto/6b14b7cb/A24_Vinyl_Tony_Postcard_Front_Back_3x2_d533cc70-38a3-402d-918f-d213133c7de0_2400x.avif"
+   ],
+   "excerpt": "Tony is a 2026 American biographical coming-of-age comedy drama film about Anthony Bourdain ’s early years working in Provincetown, Massachusetts , stories from which were featured in his 2000 memoir Kitchen Confidential . It is directed by Matt Johnson .…"
+  },
+  {
+   "id": "70357",
+   "title": "WIL single covers, 2024–2025",
+   "url": "https://fontsinuse.com/uses/70357/wil-single-covers-2024-2025",
+   "date": "2026-12-13T10:31:15.000Z",
+   "author": "Julian Grönberg",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "139341",
+     "name": "Benzin",
+     "url": "https://fontsinuse.com/typefaces/139341/benzin",
+     "sample": "https://assets.fontsinuse.com/static/renders/149/139341/400/4/6b1e73f4/benzin.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/265/264378/upto-700xauto/6b1e73e0/WIL_FALLIN_COVER-w.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/265/264379/upto-700xauto/6b1e656f/WIL_FY_FINAL%20copyw.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/265/264380/upto-700xauto/6b1e65a1/WIL_JAA_FINAL%20w.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/265/264381/upto-700xauto/6b1e6799/WILLA%CC%88HELLA_%20FINAL%20w.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/277/276443/upto-700xauto/6b1e7386/586697044_18548783158039698_5214613986316665792_n.jpeg"
+   ],
+   "excerpt": "WIL is a rising artist from Finland whose music seamlessly blends rap and melodic songwriting into a distinctive, emotionally resonant sound. Known for his candid lyricism and memorable hooks, WIL is now entering a new visual era – one that feels more…"
+  },
+  {
+   "id": "78970",
+   "title": "Harry Styles – Kiss All The Time. Disco, Occasionally. album art",
+   "url": "https://fontsinuse.com/uses/78970/harry-styles-kiss-all-the-time-disco-occasion",
+   "date": "2026-12-13T09:25:00.000Z",
+   "author": "Javi Gonzalez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/299/298214/upto-700xauto/6a5b9f08/00000003-3529602-1772688293-8833orig.jpeg"
+   ],
+   "excerpt": "Kiss All the Time. Disco, Occasionally. is the fourth studio album by the English singer and songwriter Harry Styles . It was released on 6 March 2026, by Erskine and Columbia Records . Produced by frequent collaborators Kid Harpoon and Tyler Johnson , the…"
+  },
+  {
+   "id": "82086",
+   "title": "Gershwin’s Rhapsody in Blue and Tchaikowsky’s Nutcracker Suite album art, Koko Records",
+   "url": "https://fontsinuse.com/uses/82086/gershwin-s-rhapsody-in-blue-and-tchaikowsky-s",
+   "date": "2026-12-13T09:24:00.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4070",
+     "name": "Futura Display",
+     "url": "https://fontsinuse.com/typefaces/4070/futura-display",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4070/400/4/6b1ebd37/futura-display.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313516/upto-700xauto/6b1e78ad/55693933779_cfb0df83cb_4k.jpeg"
+   ],
+   "excerpt": "A classic design by Burt Portnoy , featuring his go-to typeface, all-caps Futura Display , in combination with brightly colored illustration."
+  },
+  {
+   "id": "82163",
+   "title": "Kodin uusi tuhattaito by Lotte Reenpää",
+   "url": "https://fontsinuse.com/uses/82163/kodin-uusi-tuhattaito-by-lotte-reenpaeae",
+   "date": "2026-12-13T09:23:00.000Z",
+   "author": "Miikka Rusi",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "39042",
+     "name": "Putty Bold",
+     "url": "https://fontsinuse.com/typefaces/39042/putty-bold",
+     "sample": "https://assets.fontsinuse.com/static/renders/42/39042/400/4/6b1e64a5/putty-bold.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b1e64a5/futura.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313864/upto-700xauto/6b19ac78/lotte-reenpaa-kodin-uusi-tuhattaito-black.png"
+   ],
+   "excerpt": "In Finnish homes of the 1960s and 1970s, time was saved by new household appliances, but also by the wisdom of domestic handbooks sitting on the bookshelf. This late-1970s guidebook by Lotte Reenpää caught my eye at a local recycling center."
+  },
+  {
+   "id": "82240",
+   "title": "Mr. Weatherbee in “High Ideas”",
+   "url": "https://fontsinuse.com/uses/82240/mr-weatherbee-in-high-ideas",
+   "date": "2026-12-13T09:22:00.000Z",
+   "author": "Evan Schad",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4070",
+     "name": "Futura Display",
+     "url": "https://fontsinuse.com/typefaces/4070/futura-display",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4070/400/4/6b1ebd37/futura-display.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314388/upto-700xauto/6b1e75b0/Screenshot%202026-12-12%20at%205-18-36%E2%80%AFPM.png"
+   ],
+   "excerpt": "This half-page gag from Archie’s Joke Book Magazine #77 (April 1964) uses Futura Display for the “Mr. Weatherbee” logo header in addition to artist Bill Vigoda 's hand lettering for everything else seen therein."
+  },
+  {
+   "id": "79928",
+   "title": "Millionaire Dogs title card and opening credits",
+   "url": "https://fontsinuse.com/uses/79928/millionaire-dogs-title-card-and-opening-credi",
+   "date": "2026-12-13T09:20:54.000Z",
+   "author": "Daniel Dell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "12056",
+     "name": "Oz Handicraft",
+     "url": "https://fontsinuse.com/typefaces/12056/oz-handicraft",
+     "sample": "https://assets.fontsinuse.com/static/renders/12/12056/400/4/6b1e6377/oz-handicraft.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/303/302858/upto-700xauto/6b1e6396/IMG_4615.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302859/upto-700xauto/6aa0f5b4/IMG_4616.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/303/302860/upto-700xauto/6aa0f5b4/IMG_4617.jpeg"
+   ],
+   "excerpt": "Oz Handicraft is used for the titles of Millionaire Dogs ."
+  },
+  {
+   "id": "82132",
+   "title": "“Please Watch Your Step” sign at Balthazar Restaurant",
+   "url": "https://fontsinuse.com/uses/82132/please-watch-your-step-sign-at-balthazar-rest",
+   "date": "2026-12-13T09:08:39.000Z",
+   "author": "gladys magnus",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "7666",
+     "name": "Chicago",
+     "url": "https://fontsinuse.com/typefaces/7666/chicago",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8414/440/4/60dddf84/chicago.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313734/upto-700xauto/6b185635/IMG_2057.jpeg"
+   ],
+   "excerpt": "This sign was spotted on the way down to the basement at Balthazar in SoHo, NYC. Balthazar is an iconic French restaurant that has been around since the late 90s."
+  },
   {
    "id": "81094",
    "title": "Kenton Thatcher – Sessions exhibition and catalog",
@@ -667,7 +904,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/312/311909/upto-700xauto/6b1c683f/260914%20MakeYourAsia%20Showcase-38.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/315/314330/upto-700xauto/6b1c66ca/Screenshot%202026-12-11%20at%2022-09-33%20MakeYourAsia%20Travel%20%26%20Incentive%20Partner%20in%20Southeast%20Asia.png"
    ],
-   "excerpt": "Typography plays an essential role in shaping the visual character of MakeYourAsia’s new brand identity, led by Nhân Hoài . Cormorant introduces an elegant editorial expression, bringing a sense of cultural depth, refinement and timelessness to the brand.…"
+   "excerpt": "Typography plays an essential role in shaping the visual character of MakeYourAsia’s new brand identity, led by me, Nhân Hoài . Cormorant introduces an elegant editorial expression, bringing a sense of cultural depth, refinement and timelessness to the…"
   },
   {
    "id": "81777",
@@ -6986,7 +7223,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b154627/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b1e64a5/futura.png"
     },
     {
      "id": "233945",
@@ -19331,463 +19568,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/302/301232/upto-700xauto/6a8703f2/6.jpeg"
    ],
    "excerpt": "OHAYŌ is the ninth edition of publications in the Weißenhof Fine Arts Program by the ABK Stuttgart . The 136 pages show the works of the 2023/2024 class. The annual catalog documents the group exhibition OHAYŌ held at Villa Merkel last fall."
-  },
-  {
-   "id": "80328",
-   "title": "Insightful – Rabbit album art",
-   "url": "https://fontsinuse.com/uses/80328/insightful-rabbit-album-art",
-   "date": "2026-10-04T10:13:00.000Z",
-   "author": "Olivia Wood",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "237278",
-     "name": "Kyle",
-     "url": "https://fontsinuse.com/typefaces/237278/kyle",
-     "sample": "https://assets.fontsinuse.com/static/renders/384/237278/400/4/6acc811c/kyle.png"
-    },
-    {
-     "id": "39028",
-     "name": "Forma DJR",
-     "url": "https://fontsinuse.com/typefaces/39028/forma-djr",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1712/440/4/5d84c1a4/forma-djr.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304968/upto-700xauto/6ab668cd/112b8256-76ec-4987-b440-1fded3b72d03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304969/upto-700xauto/6ab668e9/6bb76095-4dd6-4415-be57-0934e526340a_rw_1920.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304970/upto-700xauto/6ab668f8/2f59e081-6f4c-4d3a-8093-9eafa0ecf467_rw_1920.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304971/upto-700xauto/6ab66905/ef266880-1932-45c9-aab5-2641a6157d39.jpeg"
-   ],
-   "excerpt": "Rabbit is an album by independent producer, musical and digital artist Insightful (Matthew Suggett). The album artwork and art direction are by Cuesta Studio , with photography by Peter Sanjur and paintings and a comic (not shown here) by Insightful…"
-  },
-  {
-   "id": "79798",
-   "title": "Eldon Painter – Fantasia album art",
-   "url": "https://fontsinuse.com/uses/79798/eldon-painter-fantasia-album-art",
-   "date": "2026-10-04T10:06:43.000Z",
-   "author": "WrittenShape Type Foundry",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "229542",
-     "name": "WS Craft",
-     "url": "https://fontsinuse.com/typefaces/229542/ws-craft",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12062/440/4/64cdee41/ws-craft.png"
-    },
-    {
-     "id": "242221",
-     "name": "Jacquarda Bastarda 9",
-     "url": "https://fontsinuse.com/typefaces/242221/jacquarda-bastarda-9",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19286/440/4/6ac2220c/jacquarda-bastarda-9.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302242/upto-700xauto/6ac22069/FANTASIA_00.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302243/upto-700xauto/6ac22072/FANTASIA_01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305694/upto-700xauto/6ac220d4/305689.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305692/upto-700xauto/6ac220d4/305687.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305693/upto-700xauto/6ac220d4/305688.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305690/upto-700xauto/6ac220d4/305684.png"
-   ],
-   "excerpt": "Fantasia is the new album by Eldon Painter , released by Blue Dream Records in September 2026. The d esign and art direction is by Kenneth Kegley of Current Studio , with cover, gatefold, and sleeve photography by Logan White and insert photography by…"
-  },
-  {
-   "id": "80010",
-   "title": "Agnès Varda posters",
-   "url": "https://fontsinuse.com/uses/80010/agnes-varda-posters",
-   "date": "2026-10-02T08:31:51.000Z",
-   "author": "Stefania Malmsten",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "98241",
-     "name": "Andersen",
-     "url": "https://fontsinuse.com/typefaces/98241/andersen",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5579/440/4/5cb61ed1/andersen.png"
-    },
-    {
-     "id": "45733",
-     "name": "Helvetius",
-     "url": "https://fontsinuse.com/typefaces/45733/helvetius",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3423/440/4/58d40bcc/helvetius.png"
-    },
-    {
-     "id": "159384",
-     "name": "Cardone",
-     "url": "https://fontsinuse.com/typefaces/159384/cardone",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8273/440/4/60aca73b/cardone.png"
-    },
-    {
-     "id": "89627",
-     "name": "Yorick",
-     "url": "https://fontsinuse.com/typefaces/89627/yorick",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5204/440/4/5c0ab2fe/yorick.png"
-    },
-    {
-     "id": "145690",
-     "name": "Thelo",
-     "url": "https://fontsinuse.com/typefaces/145690/thelo",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7508/440/4/5fb645b2/thelo.png"
-    },
-    {
-     "id": "109442",
-     "name": "Molitor",
-     "url": "https://fontsinuse.com/typefaces/109442/molitor",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5951/440/4/5d823643/molitor.png"
-    },
-    {
-     "id": "240422",
-     "name": "Seabirds",
-     "url": "https://fontsinuse.com/typefaces/240422/seabirds",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14348/440/4/68e4c71d/seabirds.png"
-    },
-    {
-     "id": "45734",
-     "name": "Plaax",
-     "url": "https://fontsinuse.com/typefaces/45734/plaax",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3478/440/4/5cace227/plaax.png"
-    },
-    {
-     "id": "156779",
-     "name": "Immortel Colera",
-     "url": "https://fontsinuse.com/typefaces/156779/immortel-colera",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8098/440/4/60773ff4/immortel-colera.png"
-    },
-    {
-     "id": "159388",
-     "name": "Muoto",
-     "url": "https://fontsinuse.com/typefaces/159388/muoto",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8276/440/4/60acfb48/muoto.png"
-    },
-    {
-     "id": "245702",
-     "name": "Pinokio",
-     "url": "https://fontsinuse.com/typefaces/245702/pinokio",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16822/440/4/695e47a5/pinokio.png"
-    },
-    {
-     "id": "14789",
-     "name": "Beretta Sans",
-     "url": "https://fontsinuse.com/typefaces/14789/beretta-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3458/440/4/58e4b398/beretta-sans.png"
-    },
-    {
-     "id": "156780",
-     "name": "Immortel Vena",
-     "url": "https://fontsinuse.com/typefaces/156780/immortel-vena",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8099/440/4/6077408a/immortel-vena.png"
-    },
-    {
-     "id": "245071",
-     "name": "Lost",
-     "url": "https://fontsinuse.com/typefaces/245071/lost",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16365/440/4/689c26cd/lost.png"
-    },
-    {
-     "id": "34807",
-     "name": "Louize",
-     "url": "https://fontsinuse.com/typefaces/34807/louize",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3500/440/4/58e7dbcc/louize.png"
-    },
-    {
-     "id": "246704",
-     "name": "Gando 205tf",
-     "url": "https://fontsinuse.com/typefaces/246704/gando-205tf",
-     "sample": "https://assets.fontsinuse.com/static/samples/18/17406/440/4/695e61bb/gando-205tf.png"
-    },
-    {
-     "id": "184127",
-     "name": "Cardone Micro",
-     "url": "https://fontsinuse.com/typefaces/184127/cardone-micro",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9612/440/4/62100f14/cardone-micro.png"
-    },
-    {
-     "id": "141678",
-     "name": "Dedale",
-     "url": "https://fontsinuse.com/typefaces/141678/dedale",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7273/440/4/5f7c90c0/dedale.png"
-    },
-    {
-     "id": "81438",
-     "name": "Garaje",
-     "url": "https://fontsinuse.com/typefaces/81438/garaje",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4715/440/4/5e16128f/garaje.png"
-    },
-    {
-     "id": "240352",
-     "name": "Milling",
-     "url": "https://fontsinuse.com/typefaces/240352/milling",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14317/440/4/673df149/milling.png"
-    },
-    {
-     "id": "20908",
-     "name": "Henry",
-     "url": "https://fontsinuse.com/typefaces/20908/henry",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3487/440/4/58e779a0/henry.png"
-    },
-    {
-     "id": "184128",
-     "name": "Exposure",
-     "url": "https://fontsinuse.com/typefaces/184128/exposure",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9615/440/4/62100fb1/exposure.png"
-    },
-    {
-     "id": "85897",
-     "name": "Salmanazar",
-     "url": "https://fontsinuse.com/typefaces/85897/salmanazar",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5002/440/4/5bbb1a54/salmanazar.png"
-    },
-    {
-     "id": "28860",
-     "name": "Stuart",
-     "url": "https://fontsinuse.com/typefaces/28860/stuart",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3501/440/4/58e7dc33/stuart.png"
-    },
-    {
-     "id": "159385",
-     "name": "Album Sans",
-     "url": "https://fontsinuse.com/typefaces/159385/album-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8275/440/4/60aca7d1/album-sans.png"
-    },
-    {
-     "id": "13630",
-     "name": "Anacharsis",
-     "url": "https://fontsinuse.com/typefaces/13630/anacharsis",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3485/440/4/58e7790d/anacharsis.png"
-    },
-    {
-     "id": "14581",
-     "name": "Basetica",
-     "url": "https://fontsinuse.com/typefaces/14581/basetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3486/440/4/58e77967/basetica.png"
-    },
-    {
-     "id": "94693",
-     "name": "Kelvin Avec",
-     "url": "https://fontsinuse.com/typefaces/94693/kelvin-avec",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5438/440/4/5c6c2ac2/kelvin-avec.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303297/upto-700xauto/6aa3e0e2/MH_Portfolio_Varda_2400x1600px_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303298/upto-700xauto/6aa3e175/MH_Portfolio_Varda_2400x1600px_2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303299/upto-700xauto/6aa3ebf8/MH_Portfolio_Varda_2400x1600px_3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303300/upto-700xauto/6abe8fd4/MH_Portfolio_Varda_2400x1600px_4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305257/upto-700xauto/6abd10bb/303304.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305258/upto-700xauto/6abd10bb/303305.jpeg"
-   ],
-   "excerpt": "Andersen Regular; Helvetius Regular; Cardone Light"
-  },
-  {
-   "id": "50806",
-   "title": "Strikethrough: Typographic Messages of Protest",
-   "url": "https://fontsinuse.com/uses/50806/strikethrough-typographic-messages-of-protest",
-   "date": "2026-09-30T08:08:22.000Z",
-   "author": "XYZ Type",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "210409",
-     "name": "Polymode",
-     "url": "https://fontsinuse.com/typefaces/210409/polymode",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10556/440/4/66599af9/polymode.png"
-    },
-    {
-     "id": "250167",
-     "name": "VTC We",
-     "url": "https://fontsinuse.com/typefaces/250167/vtc-we",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19107/440/4/6a9f3f91/vtc-we.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/179/178950/upto-700xauto/69b595b5/StrikethroughCover_shadow_2160w-recrop.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/232/231951/upto-700xauto/6aa0209a/IBG_0487_2-Title-Page-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/232/231950/upto-700xauto/6aa0209a/IBG_0488-TOC-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/232/231949/upto-700xauto/6aa0209a/IBG_0490-curators-statement.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/232/231947/upto-700xauto/6aa0209b/IBG_0505-power-to-the-people-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/232/231945/upto-700xauto/6aa0209b/IBG_0511-era-yes-scaled.jpeg"
-   ],
-   "excerpt": "Strikethrough: Typographic Messages of Protest was an exhibition at the Letterform Archive co-curated by Silas Munro and Stephen Coles that showcased over 100 protest graphics and objects spanning from the 1800s to present day. Randa Hadi of Polymode led…"
-  },
-  {
-   "id": "79953",
-   "title": "Hardcore Artbook Fair 2026",
-   "url": "https://fontsinuse.com/uses/79953/hardcore-artbook-fair-2026",
-   "date": "2026-09-30T08:06:46.000Z",
-   "author": "Loris Espitalier",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "249995",
-     "name": "Grave Presse",
-     "url": "https://fontsinuse.com/typefaces/249995/grave-presse",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19005/440/4/6a7eb4df/grave-presse.png"
-    },
-    {
-     "id": "236482",
-     "name": "Sarina",
-     "url": "https://fontsinuse.com/typefaces/236482/sarina",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13823/440/4/66bdb8a3/sarina.png"
-    },
-    {
-     "id": "229051",
-     "name": "Nouvelle Grotesquerie",
-     "url": "https://fontsinuse.com/typefaces/229051/nouvelle-grotesquerie",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11873/440/4/649b0187/nouvelle-grotesquerie.png"
-    },
-    {
-     "id": "231307",
-     "name": "Affigere",
-     "url": "https://fontsinuse.com/typefaces/231307/affigere",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12462/440/4/652fbe40/affigere.png"
-    },
-    {
-     "id": "3482",
-     "name": "Helvetica Inserat",
-     "url": "https://fontsinuse.com/typefaces/3482/helvetica-inserat",
-     "sample": "https://assets.fontsinuse.com/static/renders/14/3482/400/4/6ac09e2e/helvetica-inserat.png"
-    },
-    {
-     "id": "100795",
-     "name": "League Spartan",
-     "url": "https://fontsinuse.com/typefaces/100795/league-spartan",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5668/440/4/5ce63e28/league-spartan.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302931/upto-700xauto/6ab4cc29/hardcore_flyer2026_1080x1350.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305252/upto-700xauto/6abcc7ce/784816622_17930942823381216_3994975092371119518_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302935/upto-700xauto/6abcc7cf/5-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302934/upto-700xauto/6abcc7cf/La%20semana%20pasada%20se%20llevo%CC%81%20acabo%20Hardcore%20CDMX%20Art%20Book%20Fair,%20una%20feria%20de%20libros%20de%20arte%20produci.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302933/upto-700xauto/6aa1dd67/DISEN%CC%83O%20DE%20ESPACIOS%20EN%20HABF26Este%20an%CC%83o%20Hardcore%20Art%20Book%20Fair%202026%20tuvo%20un%20equipo%20espectacular%20de%20.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302941/upto-700xauto/6aa1dd67/10-6-1536x960.png"
-   ],
-   "excerpt": "We are Hardcore CDMX Art Book Fair, an art book fair powered by Can Can Press in partnership with LagoAlgo. Our goal is to bring together independent publishers, creatives, designers, and editors from around the world, creating a space to share editions,…"
-  },
-  {
-   "id": "79906",
-   "title": "Théâtre Le Périscope 2026/2027",
-   "url": "https://fontsinuse.com/uses/79906/theatre-le-periscope-2026-2027",
-   "date": "2026-09-30T08:05:34.000Z",
-   "author": "Anna Khorash",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "231585",
-     "name": "Invert",
-     "url": "https://fontsinuse.com/typefaces/231585/invert",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12561/440/4/654bfa76/invert.png"
-    },
-    {
-     "id": "57",
-     "name": "Graphik",
-     "url": "https://fontsinuse.com/typefaces/57/graphik",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/145/440/4/5a5cf20c/graphik.png"
-    },
-    {
-     "id": "217443",
-     "name": "Baste",
-     "url": "https://fontsinuse.com/typefaces/217443/baste",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11096/440/4/63cfa10f/baste.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304812/upto-700xauto/6ab4ceb7/738877839_1722695092828787_5320417999284871618_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302823/upto-700xauto/6ab4ce9b/Plan%20de%20travail%201.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304813/upto-700xauto/6ab4cea2/785838009_1769964744768488_7279012164509118798_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302824/upto-700xauto/6ab4cea2/Plan%20de%20travail%203.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302825/upto-700xauto/6ab4cea2/Plan%20de%20travail%204.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302827/upto-700xauto/6ab4cea2/Plan%20de%20travail%205.png"
-   ],
-   "excerpt": "Based in Nîmes, Théâtre Le Périscope describes itself as “a living arts factory, a multidisciplinary scene in urban roaming”. Under the new direction of Antonin Beaury, the theater seeks to renew itself and affirm its values of commitment that are embodied…"
-  },
-  {
-   "id": "79896",
-   "title": "Environner",
-   "url": "https://fontsinuse.com/uses/79896/environner",
-   "date": "2026-09-29T07:53:38.000Z",
-   "author": "Lucas Le Bihan",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "111484",
-     "name": "Cucina",
-     "url": "https://fontsinuse.com/typefaces/111484/cucina",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6061/440/4/65a65254/cucina.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302678/upto-700xauto/6a9ed385/cdv_environner.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302679/upto-700xauto/6a9ed385/site-equipe_environner.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302680/upto-700xauto/6a9ed386/site-home_environner.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302681/upto-700xauto/6a9ed387/site-missions_environner.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302682/upto-700xauto/6a9ed388/site-projet_environner.jpeg"
-   ],
-   "excerpt": "Environner is an architectural consultancy company founded by two architects and an economist. Its goal is to assist with and achieve projects with high environmental value. The identity, designed by a+b studio , uses Cucina Neretta. The logotype is built…"
-  },
-  {
-   "id": "80110",
-   "title": "The Man Who Awoke by Laurence Manning",
-   "url": "https://fontsinuse.com/uses/80110/the-man-who-awoke-by-laurence-manning",
-   "date": "2026-09-26T15:31:57.000Z",
-   "author": "Josh Korwin",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "250264",
-     "name": "Margate",
-     "url": "https://fontsinuse.com/typefaces/250264/margate",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19181/440/4/6aaf8f79/margate.png"
-    },
-    {
-     "id": "303",
-     "name": "News Gothic",
-     "url": "https://fontsinuse.com/typefaces/303/news-gothic",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6ad351bb/news-gothic.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303727/upto-700xauto/6ab191a6/The%20Man%20Who%20Awoke%20by%20Lawrence%20Manning%20Dean%20Ellis%20v0-diu57bg7hji41%20-%20Tamil%20Font%20-%2001.webp"
-   ],
-   "excerpt": "The Man Who Awoke , 1979 Del Rey / Ballantine paperback edition. Cover art by Dean Ellis . Other printings featured different lettering. The shaded title is most likely hand-lettered based on Margate Black —slightly condensed, with modifications. “Laurence…"
-  },
-  {
-   "id": "79952",
-   "title": "Star Trek series, Bantam Books (1980s reprints)",
-   "url": "https://fontsinuse.com/uses/79952/star-trek-series-bantam-books-1980s-reprints",
-   "date": "2026-09-26T15:27:31.000Z",
-   "author": "fangly",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "107291",
-     "name": "Davison Interlock Logo",
-     "url": "https://fontsinuse.com/typefaces/107291/davison-interlock-logo",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19185/440/4/6ab0fff7/davison-interlock-logo.png"
-    },
-    {
-     "id": "1143",
-     "name": "ITC Avant Garde Gothic",
-     "url": "https://fontsinuse.com/typefaces/1143/itc-avant-garde-gothic",
-     "sample": "https://assets.fontsinuse.com/static/renders/2/1143/400/4/6ab8faf0/itc-avant-garde-gothic.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302936/upto-700xauto/6ab7df81/Death%27s%20Angel%20front.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304059/upto-700xauto/6ab7e006/s-l1600.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302937/upto-700xauto/6ab7e126/Perry%27s%20Planet.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302917/upto-700xauto/6ab7e1de/Spock%20Messiah%20front.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302920/upto-700xauto/6ab7e1f5/The%20Starless%20World%20front.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302939/upto-700xauto/6ab7e229/Devil%20World.jpeg"
-   ],
-   "excerpt": "Front cover of Death’s Angel by Kathleen Sky (3rd printing, April 1984), with cover art by Bob Larkin . [ More info on ISFDB ]"
   }
  ]
 }
