@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-13T23:43:32.312Z",
+ "updated": "2026-12-15T04:58:44.219Z",
  "day": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "picks": [
-   "233777",
-   "48",
-   "233371",
-   "245698",
-   "93601",
-   "27014",
-   "250688",
-   "219915",
-   "25609"
+   "108061",
+   "74009",
+   "5226",
+   "111770",
+   "244204",
+   "42254",
+   "194848",
+   "159391",
+   "218760"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-13",
-   "picks": [
-    "250443",
-    "157447",
-    "157928",
-    "4907",
-    "173216",
-    "127861",
-    "229638",
-    "134023",
-    "121098"
-   ]
-  },
   {
    "date": "2026-11-14",
    "picks": [
@@ -434,9 +420,410 @@
     "219915",
     "25609"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "picks": [
+    "108061",
+    "74009",
+    "5226",
+    "111770",
+    "244204",
+    "42254",
+    "194848",
+    "159391",
+    "218760"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81025",
+   "title": "Gebrüder Fenk invoice, 1949",
+   "url": "https://fontsinuse.com/uses/81025/gebrueder-fenk-invoice-1949",
+   "date": "2026-12-14T18:38:16.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "38289",
+     "name": "Hermann-Gotisch",
+     "url": "https://fontsinuse.com/typefaces/38289/hermann-gotisch",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3068/440/4/57f96ae3/hermann-gotisch.png"
+    },
+    {
+     "id": "7591",
+     "name": "Neue Moderne Grotesk",
+     "url": "https://fontsinuse.com/typefaces/7591/neue-moderne-grotesk-aurora-grotesk-i-iv",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3593/440/4/5fe1ae2b/neue-moderne-grotesk-aurora-grotesk-i-iv.png"
+    },
+    {
+     "id": "32145",
+     "name": "Edel-Grotesk",
+     "url": "https://fontsinuse.com/typefaces/32145/edel-grotesk-aurora-grotesk-vi-vii",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5301/440/4/5fe322a8/edel-grotesk-aurora-grotesk-vi-vii.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b203799/futura.png"
+    },
+    {
+     "id": "314",
+     "name": "Romana",
+     "url": "https://fontsinuse.com/typefaces/314/romana",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6807/440/4/5eeb662a/romana.png"
+    },
+    {
+     "id": "234",
+     "name": "Candida",
+     "url": "https://fontsinuse.com/typefaces/234/candida",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/234/400/4/6b203799/candida.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308146/upto-700xauto/6b2036f0/Gebru%CC%88der%20Fenk%20invoice.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314478/upto-700xauto/6b203120/51011113752_bb3037db0f_o.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314435/upto-700xauto/6b2030f7/Gebru%CC%88der%20Fenk.png"
+   ],
+   "excerpt": "Hermann-Gotisch is a decorated blackletter typeface from the early 1930s. Designer Herbert Thannhaeuser put some meat on the skeleton by adding two parallel lines that are shifted to the bottom left, cranking up the translational contrast . It was first…"
+  },
+  {
+   "id": "82011",
+   "title": "“Klimakatastrophe” coaster",
+   "url": "https://fontsinuse.com/uses/82011/klimakatastrophe-coaster",
+   "date": "2026-12-14T18:36:09.000Z",
+   "author": "Guido Kühn",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "40228",
+     "name": "Brahms-Gotisch",
+     "url": "https://fontsinuse.com/typefaces/40228/brahms-gotisch",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1980/440/4/570e212b/brahms-gotisch.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313187/upto-700xauto/6b2037ce/DSCF3462.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313188/upto-700xauto/6b1044fd/DSCF3455.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313189/upto-700xauto/6b1044ff/DSCF3458.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313190/upto-700xauto/6b104502/DSCF3459.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313191/upto-700xauto/6b104504/DSCF3451.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313192/upto-700xauto/6b104507/DSCF3450.jpeg"
+   ],
+   "excerpt": "Brahms-Gotisch , designed by Heinz Beck in 1937 for the type foundry of Genzsch & Heyse , dates from the last great heyday of blackletter typefaces. In the two decades leading up to World War II, German foundries once more produced a remarkable variety of…"
+  },
+  {
+   "id": "51133",
+   "title": "Archiv für Buchgewerbe und Gebrauchsgraphik, Vol. 78, No. 7",
+   "url": "https://fontsinuse.com/uses/51133/archiv-fuer-buchgewerbe-und-gebrauchsgraphi-2",
+   "date": "2026-12-14T18:28:00.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32479",
+     "name": "Weiß-Gotisch",
+     "url": "https://fontsinuse.com/typefaces/32479/weiss-gotisch",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1346/440/4/69551499/weiss-gotisch.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/181/180416/upto-700xauto/6b2051b4/52602103074_693cdb540c_h.jpeg"
+   ],
+   "excerpt": "Weiß-Gotisch ( Bauer , 1936) is the typeface chosen for the cover of Archiv für Buchgewerbe und Gebrauchsgraphik , 7/1941."
+  },
+  {
+   "id": "81891",
+   "title": "Bonjour Monsieur Gauguin",
+   "url": "https://fontsinuse.com/uses/81891/bonjour-monsieur-gauguin",
+   "date": "2026-12-14T10:04:59.000Z",
+   "author": "Anna Farkas",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "42254",
+     "name": "Traulha",
+     "url": "https://fontsinuse.com/typefaces/42254/traulha",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2834/440/4/5768faef/traulha.png"
+    },
+    {
+     "id": "1160",
+     "name": "Univers",
+     "url": "https://fontsinuse.com/typefaces/1160/univers",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1160/400/4/6b1fbf4c/univers.png"
+    },
+    {
+     "id": "46768",
+     "name": "Vulture",
+     "url": "https://fontsinuse.com/typefaces/46768/vulture",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3762/440/4/5e95c80e/vulture.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312425/upto-700xauto/6b1fbe4d/gauguin_fontsinuse_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312426/upto-700xauto/6b1fbe55/gauguin_fontsinuse_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312427/upto-700xauto/6b1fbe5c/gauguin_fontsinuse_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312428/upto-700xauto/6b1fbe60/gauguin_fontsinuse_4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312429/upto-700xauto/6b1fbe62/gauguin_fontsinuse_5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312436/upto-700xauto/6b1fbe66/gauguin_fontsinuse_14.jpeg"
+   ],
+   "excerpt": "This Paul Gauguin exhibition is Hungary’s first large-scale exhibition on the master and represents an outstanding international undertaking; we are indebted, first and foremost, to the nearly forty public and private collections around the world that have…"
+  },
+  {
+   "id": "81763",
+   "title": "Bice Lazzari. I linguaggi del suo tempo",
+   "url": "https://fontsinuse.com/uses/81763/bice-lazzari-i-linguaggi-del-suo-tempo",
+   "date": "2026-12-14T09:57:36.000Z",
+   "author": "Luca Pitoni",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "12",
+     "name": "Neue Haas Grotesk",
+     "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b1fbd91/neue-haas-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311816/upto-700xauto/6b046796/Lazzari_Citterio_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311817/upto-700xauto/6b046797/Lazzari_Citterio_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311818/upto-700xauto/6b046798/Lazzari_Citterio_09.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311819/upto-700xauto/6b046799/Lazzari_Citterio_12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311820/upto-700xauto/6b04679b/Lazzari_Tabloid_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311821/upto-700xauto/6b04679c/Lazzari_Tabloid_05.jpeg"
+   ],
+   "excerpt": "Visual identity and environmental graphics by Tomo Tomo for the exhibition Bice Lazzari. I linguaggi del suo tempo (“The Languages of Her Time”), curated by Renato Miracco in collaboration with the Archivio Bice Lazzari and hosted at Palazzo Citterio,…"
+  },
+  {
+   "id": "81694",
+   "title": "Yearbook of Type #8, “History”",
+   "url": "https://fontsinuse.com/uses/81694/yearbook-of-type-8-history",
+   "date": "2026-12-14T09:45:14.000Z",
+   "author": "Slanted Publishers",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248279",
+     "name": "Cofo Raffine",
+     "url": "https://fontsinuse.com/typefaces/248279/cofo-raffine",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18139/440/4/69f1a9ab/cofo-raffine.png"
+    },
+    {
+     "id": "7884",
+     "name": "Suisse Int’l",
+     "url": "https://fontsinuse.com/typefaces/7884/suisse-int-l",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1811/440/4/570e210f/suisse-int-l.png"
+    },
+    {
+     "id": "246598",
+     "name": "Horizontype Mono",
+     "url": "https://fontsinuse.com/typefaces/246598/horizontype-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17297/440/4/69454f76/horizontype-mono.png"
+    },
+    {
+     "id": "245701",
+     "name": "Pinokio Sans",
+     "url": "https://fontsinuse.com/typefaces/245701/pinokio-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16821/440/4/695e47d2/pinokio-sans.png"
+    },
+    {
+     "id": "237391",
+     "name": "Sizek",
+     "url": "https://fontsinuse.com/typefaces/237391/sizek",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13933/440/4/66e2fb7a/sizek.png"
+    },
+    {
+     "id": "245402",
+     "name": "Setar",
+     "url": "https://fontsinuse.com/typefaces/245402/setar",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16643/440/4/68d63a55/setar.png"
+    },
+    {
+     "id": "250773",
+     "name": "Candy Display",
+     "url": "https://fontsinuse.com/typefaces/250773/candy-display",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19765/440/4/6b1c59bb/candy-display.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311584/upto-700xauto/6b1c56c7/Yearbook-of-Type-8-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313869/upto-700xauto/6b19baae/YOT-8-Cover_1200px.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311585/upto-700xauto/6b19baae/Yearbook-of-Type-8-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311586/upto-700xauto/6b1fc2c7/Yearbook-of-Type-8-12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311587/upto-700xauto/6b1fbd88/Yearbook-of-Type-8-20.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311588/upto-700xauto/6b1fc170/Yearbook-of-Type-8-23.jpeg"
+   ],
+   "excerpt": "The eighth edition of the acclaimed Yearbook of Type series presents a curated overview of contemporary type design with 155 recent typefaces, published between 2024 and 2026. Slanted’s brand typeface, Suisse Int’l , and six more typefaces showcased in the…"
+  },
+  {
+   "id": "81190",
+   "title": "The New Republic website (2026)",
+   "url": "https://fontsinuse.com/uses/81190/the-new-republic-website-2026",
+   "date": "2026-12-14T09:44:00.000Z",
+   "author": "Nikolas Wrobel",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "108061",
+     "name": "Cosi Azure",
+     "url": "https://fontsinuse.com/typefaces/108061/cosi-azure",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5894/440/4/5d70b73b/cosi-azure.png"
+    },
+    {
+     "id": "74009",
+     "name": "Ikanseeyouall",
+     "url": "https://fontsinuse.com/typefaces/74009/ikanseeyouall",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4189/440/4/5a64beb8/ikanseeyouall.png"
+    },
+    {
+     "id": "5226",
+     "name": "Fakt",
+     "url": "https://fontsinuse.com/typefaces/5226/fakt",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3975/440/4/59d052d4/fakt.png"
+    },
+    {
+     "id": "48",
+     "name": "Tiempos",
+     "url": "https://fontsinuse.com/typefaces/48/tiempos",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/27/440/4/570e1fd7/tiempos.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310144/upto-700xauto/6afdc559/CosiAzureNikolasType_CriticalMass_TheNewRepublic_NikolasType_01.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311346/upto-700xauto/6b1fb895/CosiAzureNikolasType_CriticalMass_TheNewRepublic_NikolasType_007.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311336/upto-700xauto/6afdb8df/CosiAzureNikolasType_CriticalMass_TheNewRepublic_NikolasType_001.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314427/upto-700xauto/6b1fb83d/Screenshot%202026-12-14%20at%2010-32-38%20Culture.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314424/upto-700xauto/6b1fb84c/Screenshot%202026-12-14%20at%2010-31-03%20The%20New%20Republic.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314426/upto-700xauto/6b1fb856/Screenshot%202026-12-14%20at%2010-32-00%20Podcasts%20The%20Daily%20Blast.png"
+   ],
+   "excerpt": "Cosi Azure ( Nikolas Type ) is used for the logotypes of The New Republic ’s editorial sections, Critical Mass and Culture. The overall identity, created in 2020 by by Jack Collins for Eddie Opara ’s Pentagram office, features Ikanseeyouall ( Swiss…"
+  },
+  {
+   "id": "81585",
+   "title": "Tesla Cybertruck unveil",
+   "url": "https://fontsinuse.com/uses/81585/tesla-cybertruck-unveil",
+   "date": "2026-12-14T09:27:40.000Z",
+   "author": "boldstudio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "91949",
+     "name": "BB Strata",
+     "url": "https://fontsinuse.com/typefaces/91949/bb-strata",
+     "sample": "https://assets.fontsinuse.com/static/renders/103/91949/400/4/6b1fb68d/bb-strata.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310974/upto-700xauto/6b1fb685/tesla_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310975/upto-700xauto/6afb3022/tesla_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310976/upto-700xauto/6afb3023/tesla_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310977/upto-700xauto/6afb3024/tesla_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310978/upto-700xauto/6afb3025/tesla_05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310979/upto-700xauto/6afb3026/tesla_06.jpeg"
+   ],
+   "excerpt": "BB Strata was used for the Tesla Cybertruck unveiling in November 2019. The typeface was used in applications such as presentation elements, product information, livestream elements, and the live badge."
+  },
+  {
+   "id": "81631",
+   "title": "Museum Tinguely website",
+   "url": "https://fontsinuse.com/uses/81631/museum-tinguely-website",
+   "date": "2026-12-14T09:22:05.000Z",
+   "author": "Yibin Yang",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250759",
+     "name": "MusT",
+     "url": "https://fontsinuse.com/typefaces/250759/must",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19646/440/4/6afd2584/must.png"
+    },
+    {
+     "id": "2124",
+     "name": "Museo Slab",
+     "url": "https://fontsinuse.com/typefaces/2124/museo-slab",
+     "sample": "https://assets.fontsinuse.com/static/renders/3/2124/400/4/6b1fb53e/museo-slab.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311384/upto-700xauto/6afe0c36/tinguely-logo-spin.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314421/upto-700xauto/6b1fa166/Screenshot%202026-12-14%20at%2008-50-18%20World%E2%80%99s%20largest%20collection%20on%20kinetic%20works%20of%20Jean%20Tinguely%20Museum%20Tinguely%20Basel.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314412/upto-700xauto/6b1f32e5/Screenshot%202026-12-14%20at%2000-59-32%20Informations%20heures%20d%27ouverture%20tarifs%20Museum%20Tinguely%20Basel.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314413/upto-700xauto/6b1f32e5/Screenshot%202026-12-14%20at%2001-00-11%20Sammlung%20Museum%20Tinguely%20Basel.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314417/upto-700xauto/6b1f9fe3/Screenshot%202026-12-14%20at%2001-07-12%20Gro%CC%88sste%20Sammlung%20kinetischer%20Werke%20von%20Jean%20Tinguely%20Museum%20Tinguely%20Basel.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314423/upto-700xauto/6b1fb4d9/Screenshot%202026-12-14%20at%2010-20-03%20Tinguely@Home%20Museum%20Tinguely%20Basel.png"
+   ],
+   "excerpt": "Museum Tinguely in Basel, designed by architect Mario Botta, is home to the kinetic sculptures of Jean Tinguely . Their current website was designed around 2018 by Justus Oehler ’s Pentagram office."
+  },
+  {
+   "id": "81663",
+   "title": "RÅN Studio",
+   "url": "https://fontsinuse.com/uses/81663/raan-studio",
+   "date": "2026-12-14T09:11:04.000Z",
+   "author": "Artem Strizhkov",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "5226",
+     "name": "Fakt",
+     "url": "https://fontsinuse.com/typefaces/5226/fakt",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3975/440/4/59d052d4/fakt.png"
+    },
+    {
+     "id": "100",
+     "name": "Miller",
+     "url": "https://fontsinuse.com/typefaces/100/miller",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4014/440/4/59ef78b1/miller.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311439/upto-700xauto/6afed3e4/RAN-1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311440/upto-700xauto/6afed3e4/RAN-2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311441/upto-700xauto/6afed3e4/RAN-Bcards.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311442/upto-700xauto/6afed3e4/static.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311443/upto-700xauto/6afed3e4/RAN-7-2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311444/upto-700xauto/6afed3e4/static-1.png"
+   ],
+   "excerpt": "RÅN Studio was a creative and digital consultancy established in London by Agatha Nitecka and Robert Appleton-Sas. The studio specialised in online thinking and digital inclusion. The identity is built around the idea of two equal halves forming a single…"
+  },
+  {
+   "id": "82041",
+   "title": "Ariana Grande – petal album art and campaign",
+   "url": "https://fontsinuse.com/uses/82041/ariana-grande-petal-album-art-and-campaign",
+   "date": "2026-12-14T08:44:02.000Z",
+   "author": "Carlos Fabian Camargo Guerrero",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "25376",
+     "name": "Panamericana",
+     "url": "https://fontsinuse.com/typefaces/25376/panamericana",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19768/440/4/6b1da8f8/panamericana.png"
+    },
+    {
+     "id": "152139",
+     "name": "Stix Two",
+     "url": "https://fontsinuse.com/typefaces/152139/stix-two",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7878/440/4/602dd622/stix-two.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313360/upto-700xauto/6b1dacf2/maxresdefault.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313528/upto-700xauto/6b1db0ec/andinistas_panamericana03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313531/upto-700xauto/6b1db8ca/andinistas_panamericana04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313536/upto-700xauto/6b1db0e9/andinistas_panamericana10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314364/upto-700xauto/6b1db0e9/FastDL-io_instagram_720p_hd%20%283%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314365/upto-700xauto/6b1db8d9/FastDL-io_instagram_720p_hd%20%282%29.jpeg"
+   ],
+   "excerpt": "The Uno style of Panamericana , designed by me, Carlos Fabián Camargo Guerrero and published by Andinistas , is featured prominently in the visual identity of Ariana Grande ’s eighth studio album named petal , released worldwide in July 2026 by Republic…"
+  },
   {
    "id": "66294",
    "title": "Christina Aguilera – Stripped album art",
@@ -604,7 +991,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b1e64a5/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b203799/futura.png"
     }
    ],
    "images": [
@@ -3811,7 +4198,7 @@
      "id": "12",
      "name": "Neue Haas Grotesk",
      "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b10d5dc/neue-haas-grotesk.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b1fbd91/neue-haas-grotesk.png"
     },
     {
      "id": "187865",
@@ -7223,7 +7610,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b1e64a5/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b203799/futura.png"
     },
     {
      "id": "233945",
@@ -19144,430 +19531,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/305/304076/upto-700xauto/6aacff2a/Spread_5.jpeg"
    ],
    "excerpt": "A booklet and a set of cards in a back-pocket that serves as guidance and inspiration material for workshops hosted by Isop – an artist duo from Denmark. Titled Natur, Kunst og Nærvær (“Nature, Art and Presence”), the project was designed by Nikita…"
-  },
-  {
-   "id": "80145",
-   "title": "Les Combes Cultural Centre identity and signage",
-   "url": "https://fontsinuse.com/uses/80145/les-combes-cultural-centre-identity-and-signa",
-   "date": "2026-10-14T06:59:36.000Z",
-   "author": "Supervision design",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "168478",
-     "name": "Gt Ultra Standard",
-     "url": "https://fontsinuse.com/typefaces/168478/gt-ultra-standard",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9261/440/4/61b074e6/gt-ultra-standard.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303992/upto-700xauto/6ab776f9/entree-mediatheque-signaletique2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303993/upto-700xauto/6ab776e5/enseigne-entree-pole-culturel2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303994/upto-700xauto/6ab776e4/flechage-directionnel-mediatheque-signaletique%27.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303995/upto-700xauto/6ab776da/mediatheque-salle-de-travail-signaletique.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303996/upto-700xauto/6acde7bc/patio-mediatheque-fresque-signage2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303997/upto-700xauto/6ab776de/bouton-pole-culturel-signaletique2.jpeg"
-   ],
-   "excerpt": "Entering the library with hand-painted signage and fresco"
-  },
-  {
-   "id": "80496",
-   "title": "Potinmünzen der Kelten website",
-   "url": "https://fontsinuse.com/uses/80496/potinmuenzen-der-kelten-website",
-   "date": "2026-10-14T06:59:04.000Z",
-   "author": "Markus Wassmer",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "250384",
-     "name": "WT Reglet",
-     "url": "https://fontsinuse.com/typefaces/250384/wt-reglet",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19294/440/4/6ac38ccc/wt-reglet.png"
-    },
-    {
-     "id": "250392",
-     "name": "Zugili",
-     "url": "https://fontsinuse.com/typefaces/250392/zugili",
-     "sample": "https://assets.fontsinuse.com/static/renders/395/250392/400/4/6acf2839/zugili.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305798/upto-700xauto/6ace2fdb/wtreglet_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305799/upto-700xauto/6ac3b365/wtreglet_2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305800/upto-700xauto/6ac3b36a/wtreglet_3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305801/upto-700xauto/6ac3b36c/wtreglet_4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305802/upto-700xauto/6ac3b36d/wtreglet_5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305803/upto-700xauto/6ac3b371/wtreglet_6.jpeg"
-   ],
-   "excerpt": "Website for Potinmünzen der Kelten , a reference work on Celtic potin coins by Andreas Gäumann."
-  },
-  {
-   "id": "80213",
-   "title": "Att lämna biografen by Roland Barthes",
-   "url": "https://fontsinuse.com/uses/80213/att-laemna-biografen-by-roland-barthes",
-   "date": "2026-10-14T05:20:00.000Z",
-   "author": "simon nilsson",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "113112",
-     "name": "Gerstner Programm Fsl",
-     "url": "https://fontsinuse.com/typefaces/113112/gerstner-programm-fsl",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6111/440/4/5dd515c7/gerstner-programm-fsl.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304279/upto-700xauto/6ab13591/rb1.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304280/upto-700xauto/6ab13592/rb2.webp"
-   ],
-   "excerpt": "Roland Barthes ’ “ En sortant du cinéma ” (English: “Leaving the Movie Theatre”; Swedish: “ Att lämna biografen”) is a short essay about what happens after the film: the strange blend of dream, fatigue and reality when one steps out onto the street, while…"
-  },
-  {
-   "id": "80221",
-   "title": "Emily Carr University",
-   "url": "https://fontsinuse.com/uses/80221/emily-carr-university",
-   "date": "2026-10-14T05:17:00.000Z",
-   "author": "F37®",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "46695",
-     "name": "F37 Jagger",
-     "url": "https://fontsinuse.com/typefaces/46695/f37-jagger",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3700/440/4/5954f246/f37-jagger.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304309/upto-700xauto/6ab14f76/Monday-Creative-Emily-Carr-University-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304310/upto-700xauto/6ab14f81/Monday-Creative-Emily-Carr-University-6.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304311/upto-700xauto/6ab14f87/Monday-Creative-Emily-Carr-University-7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304312/upto-700xauto/6ab14f8e/Monday-Creative-Emily-Carr-University-12.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304313/upto-700xauto/6ab14f92/Monday-Creative-Emily-Carr-University-13.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304314/upto-700xauto/6ab14f95/Monday-Creative-Emily-Carr-University-16.jpeg"
-   ],
-   "excerpt": "Monday Creative uses F37 Jagger for the refreshed brand identity of Emily Carr University of Art + Design . The typeface brings an expressive voice to a flexible visual system, helping connect the university’s established legacy with the energy of its…"
-  },
-  {
-   "id": "77528",
-   "title": "Lefavor & Company business card",
-   "url": "https://fontsinuse.com/uses/77528/lefavor-and-company-business-card",
-   "date": "2026-10-11T16:37:05.000Z",
-   "author": "Richard Sheaff",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "249631",
-     "name": "Perspective Thorowgood",
-     "url": "https://fontsinuse.com/typefaces/249631/perspective-thorowgood",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18670/440/4/6a496ce1/perspective-thorowgood.png"
-    },
-    {
-     "id": "249633",
-     "name": "Ornamented Gray 163",
-     "url": "https://fontsinuse.com/typefaces/249633/ornamented-gray-163",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18671/440/4/6a49738a/ornamented-gray-163.png"
-    },
-    {
-     "id": "250451",
-     "name": "Black No 2",
-     "url": "https://fontsinuse.com/typefaces/250451/black-no-2",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19355/440/4/6acbbaa8/black-no-2.png"
-    },
-    {
-     "id": "116909",
-     "name": "Clarendon Ionic",
-     "url": "https://fontsinuse.com/typefaces/116909/clarendon-ionic",
-     "sample": "https://assets.fontsinuse.com/static/renders/127/116909/400/4/6ad3c8ea/clarendon-ionic.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/292/291364/upto-700xauto/6a062a67/LefavorBookBinders300.jpeg"
-   ],
-   "excerpt": "A business card / trade card for one N. W. Lefavor, bookbinder and box maker in Portland, Maine in the 1840s. He was subsequently in the same business in Columbus, Ohio in the 1850s and 1860s."
-  },
-  {
-   "id": "80626",
-   "title": "Royal Hotel San Marco luggage label",
-   "url": "https://fontsinuse.com/uses/80626/royal-hotel-san-marco-luggage-label",
-   "date": "2026-10-11T14:25:15.000Z",
-   "author": "Florian Hardwig",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "39856",
-     "name": "Ne-Po",
-     "url": "https://fontsinuse.com/typefaces/39856/ne-po",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1914/440/4/570e2120/ne-po.png"
-    },
-    {
-     "id": "7244",
-     "name": "Breite halbfette Grotesk",
-     "url": "https://fontsinuse.com/typefaces/7244/breite-halbfette-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/renders/382/7244/400/4/6acb9c4c/breite-halbfette-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306360/upto-700xauto/6ac91f20/Royal%20Hotel%20S-%20Marco.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306431/upto-700xauto/6acb9d4d/Ne-Po.png"
-   ],
-   "excerpt": "Ne-Po is a modular set of patterned blocks for building letters and ornamentation, consisting of a negative (“Ne”) and a positive (“Po”) series. It was made in the early 1930s at Schriftguss AG vorm. Brüder Butter , a type foundry in Dresden, Germany.…"
-  },
-  {
-   "id": "80141",
-   "title": "Atlas no. 001, “A World Within A World”",
-   "url": "https://fontsinuse.com/uses/80141/atlas-no-001-a-world-within-a-world",
-   "date": "2026-10-11T13:35:00.000Z",
-   "author": "Type Mania",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "246160",
-     "name": "Oddball TM",
-     "url": "https://fontsinuse.com/typefaces/246160/oddball-tm",
-     "sample": "https://assets.fontsinuse.com/static/samples/18/17186/440/4/69302eef/oddball-tm.png"
-    },
-    {
-     "id": "113113",
-     "name": "Normal-Grotesk FSL",
-     "url": "https://fontsinuse.com/typefaces/113113/normal-grotesk-fsl",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6112/440/4/5dd50533/normal-grotesk-fsl.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303970/upto-700xauto/6aabdc6f/atlasnyc_1760364100_3742527790621158358_74509120934.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303971/upto-700xauto/6aabdcbf/alright-studio_1757705974_3720229807813972625_7021001604.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303973/upto-700xauto/6aabdcc1/atlasnyc_1760364100_3742527790646357542_74509120934.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303972/upto-700xauto/6aabdcc1/atlasnyc_1760364100_3742527790654746120_74509120934.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303974/upto-700xauto/6aabdcab/atlasnyc_1760364100_3742527790537279531_74509120934.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303975/upto-700xauto/6aabdcb3/alright-studio_1761604245_3752930881301513353_7021001604.jpeg"
-   ],
-   "excerpt": "Atlas is a 36-page tabloid publication edited by Atlas Editions , featuring photography and writing by Tonje Thilesen, Joe Perri, Brian Chorski, Jingyu Lin, and Daniel Dorsa. Each contributor responded to the prompt “Show us a world within a world.”…"
-  },
-  {
-   "id": "80393",
-   "title": "Footnotes, issue F",
-   "url": "https://fontsinuse.com/uses/80393/footnotes-issue-f",
-   "date": "2026-10-08T07:21:38.000Z",
-   "author": "Mathieu Christe",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "44626",
-     "name": "LP Jung",
-     "url": "https://fontsinuse.com/typefaces/44626/lp-jung",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3192/440/4/584c1d93/lp-jung.png"
-    },
-    {
-     "id": "250327",
-     "name": "Industrielle",
-     "url": "https://fontsinuse.com/typefaces/250327/industrielle",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19248/440/4/6abe0718/industrielle.png"
-    },
-    {
-     "id": "250328",
-     "name": "Metronorm",
-     "url": "https://fontsinuse.com/typefaces/250328/metronorm",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19249/440/4/6abe071e/metronorm.png"
-    },
-    {
-     "id": "250330",
-     "name": "Mono",
-     "url": "https://fontsinuse.com/typefaces/250330/metronorm-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19250/440/4/6abe0725/metronorm-mono.png"
-    },
-    {
-     "id": "217644",
-     "name": "Texpo FSL",
-     "url": "https://fontsinuse.com/typefaces/217644/texpo-fsl",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11337/440/4/6411bee3/texpo-fsl.png"
-    },
-    {
-     "id": "219507",
-     "name": "Chroma ST",
-     "url": "https://fontsinuse.com/typefaces/219507/chroma-st",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11722/440/4/64751240/chroma-st.png"
-    },
-    {
-     "id": "205972",
-     "name": "Nizioleti",
-     "url": "https://fontsinuse.com/typefaces/205972/nizioleti",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10343/440/4/63062104/nizioleti.png"
-    },
-    {
-     "id": "7317",
-     "name": "Calibre",
-     "url": "https://fontsinuse.com/typefaces/7317/calibre",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/497/440/4/5f8f3df8/calibre.png"
-    },
-    {
-     "id": "233568",
-     "name": "Axo",
-     "url": "https://fontsinuse.com/typefaces/233568/axo",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13109/440/4/65f96301/axo.png"
-    },
-    {
-     "id": "100785",
-     "name": "Punk-Nova",
-     "url": "https://fontsinuse.com/typefaces/100785/punk",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5657/440/4/5ce2a1b2/punk.png"
-    },
-    {
-     "id": "250331",
-     "name": "Multitudes",
-     "url": "https://fontsinuse.com/typefaces/250331/multitudes",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19251/440/4/6abe072e/multitudes.png"
-    },
-    {
-     "id": "250332",
-     "name": "UBW",
-     "url": "https://fontsinuse.com/typefaces/250332/ubw",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19252/440/4/6abe0735/ubw.png"
-    },
-    {
-     "id": "250333",
-     "name": "Neuzeit Insertio",
-     "url": "https://fontsinuse.com/typefaces/250333/neuzeit-insertio",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19253/440/4/6abe073d/neuzeit-insertio.png"
-    },
-    {
-     "id": "250334",
-     "name": "Delia FSL",
-     "url": "https://fontsinuse.com/typefaces/250334/delia-fsl",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19254/440/4/6ac37404/delia-fsl.png"
-    },
-    {
-     "id": "250335",
-     "name": "Selene FSL",
-     "url": "https://fontsinuse.com/typefaces/250335/selene-fsl",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19255/440/4/6ac373c2/selene-fsl.png"
-    },
-    {
-     "id": "250336",
-     "name": "Petite Planète",
-     "url": "https://fontsinuse.com/typefaces/250336/petite-planete",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19256/440/4/6abe0752/petite-planete.png"
-    },
-    {
-     "id": "250341",
-     "name": "Astra",
-     "url": "https://fontsinuse.com/typefaces/250341/astra-laurenz-brunner",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19257/440/4/6abe0759/astra-laurenz-brunner.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305358/upto-700xauto/6abe51de/LP-FootnotesF-cover-w1500px.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305354/upto-700xauto/6ac66a71/LP-FootnotesF-article23-spread-w1500px.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305355/upto-700xauto/6ac36f83/LP-FootnotesF-article24-spread-w1500px.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305356/upto-700xauto/6ac37101/LP-FootnotesF-article25-spread-w1500px.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305357/upto-700xauto/6ac37296/LP-FootnotesF-article26-spread-w1500px.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305764/upto-700xauto/6ac372ab/Footnotes%20F,%20detail%20Punk-Nova.jpeg"
-   ],
-   "excerpt": "Footnotes is a type design periodical published biennially by La Police . The sixth issue begins with an article by Sophie Wietlisbach on typewriter typefaces in Switzerland under the lens of forensic science, where the infamous Haas Atlas turns out to be…"
-  },
-  {
-   "id": "80117",
-   "title": "LÔCÔ Art Market Summer 2026",
-   "url": "https://fontsinuse.com/uses/80117/loco-art-market-summer-2026",
-   "date": "2026-10-08T06:39:58.000Z",
-   "author": "Michel André",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "31435",
-     "name": "Roboto",
-     "url": "https://fontsinuse.com/typefaces/31435/roboto",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/678/440/4/60bc9660/roboto.png"
-    },
-    {
-     "id": "74361",
-     "name": "Roboto Mono",
-     "url": "https://fontsinuse.com/typefaces/74361/roboto-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4194/440/4/5ee1e94f/roboto-mono.png"
-    },
-    {
-     "id": "169393",
-     "name": "VT323",
-     "url": "https://fontsinuse.com/typefaces/169393/vt323",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8994/440/4/616d3b29/vt323.png"
-    },
-    {
-     "id": "217362",
-     "name": "Caveat",
-     "url": "https://fontsinuse.com/typefaces/217362/caveat",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11064/440/4/63c3efa5/caveat.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303761/upto-700xauto/6aaa49a1/%5BMN%5D_LOCO_Thumbnail.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303760/upto-700xauto/6ac61ab5/%5BMN%5D_LOCO_05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303752/upto-700xauto/6aaa49a1/%5BMN%5D_LOCO_11.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303753/upto-700xauto/6aaa49a1/%5BMN%5D_LOCO_13.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303754/upto-700xauto/6ac73ad3/%5BMN%5D_LOCO_15.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303755/upto-700xauto/6ac61ab9/%5BMN%5D_LOCO_18.jpeg"
-   ],
-   "excerpt": "For the Summer 2026 edition of LÔCÔ Art Market in Ho Chi Minh City, Vietnam, M — N Associates developed a visual identity that treats typography as something to pack, stack, label, and rearrange. Bringing together Roboto Flex , Roboto Mono , VT323 , and…"
-  },
-  {
-   "id": "80053",
-   "title": "HBKsaar graduation show 2026, It’s About Time",
-   "url": "https://fontsinuse.com/uses/80053/hbksaar-graduation-show-2026-it-s-about-time",
-   "date": "2026-10-07T06:55:57.000Z",
-   "author": "Manuel Wesely",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "234344",
-     "name": "Magister ST",
-     "url": "https://fontsinuse.com/typefaces/234344/magister-st",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13353/440/4/663d187c/magister-st.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303503/upto-700xauto/6aa8045a/its-about-time---HBKsaar-graduation-show-2026_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303510/upto-700xauto/6aa80665/its-about-time---HBKsaar-graduation-show-2026_7.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303504/upto-700xauto/6aa80665/its-about-time---HBKsaar-graduation-show-2026_2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303505/upto-700xauto/6aa80665/its-about-time---HBKsaar-graduation-show-2026_3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303507/upto-700xauto/6aa80665/its-about-time---HBKsaar-graduation-show-2026_5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303508/upto-700xauto/6aa804a4/its-about-time---HBKsaar-graduation-show-2026_6.jpeg"
-   ],
-   "excerpt": "It’s that time of the year again: summer means graduation time!"
-  },
-  {
-   "id": "79604",
-   "title": "OHAYŌ exhibition catalog",
-   "url": "https://fontsinuse.com/uses/79604/ohayo-exhibition-catalog",
-   "date": "2026-10-05T07:53:00.000Z",
-   "author": "Omnitype",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "243420",
-     "name": "Ot Scholar",
-     "url": "https://fontsinuse.com/typefaces/243420/ot-scholar",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14989/440/4/67ee9b98/ot-scholar.png"
-    },
-    {
-     "id": "244570",
-     "name": "Oo Theran",
-     "url": "https://fontsinuse.com/typefaces/244570/oo-theran",
-     "sample": "https://assets.fontsinuse.com/static/samples/16/15998/440/4/685bdeff/oo-theran.png"
-    },
-    {
-     "id": "242594",
-     "name": "Hal Magic",
-     "url": "https://fontsinuse.com/typefaces/242594/hal-magic",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14877/440/4/67c9f657/hal-magic.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/302/301227/upto-700xauto/6a8703ed/1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301228/upto-700xauto/6a8703ee/2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301229/upto-700xauto/6a8703ef/3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301230/upto-700xauto/6a8703f0/4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301231/upto-700xauto/6a8703f1/5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301232/upto-700xauto/6a8703f2/6.jpeg"
-   ],
-   "excerpt": "OHAYŌ is the ninth edition of publications in the Weißenhof Fine Arts Program by the ABK Stuttgart . The 136 pages show the works of the 2023/2024 class. The annual catalog documents the group exhibition OHAYŌ held at Villa Merkel last fall."
   }
  ]
 }
