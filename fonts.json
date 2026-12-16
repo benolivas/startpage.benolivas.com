@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-15T04:58:44.219Z",
+ "updated": "2026-12-16T03:40:55.219Z",
  "day": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "picks": [
-   "108061",
-   "74009",
-   "5226",
-   "111770",
-   "244204",
-   "42254",
-   "194848",
-   "159391",
-   "218760"
+   "250780",
+   "250779",
+   "133128",
+   "248848",
+   "80781",
+   "247836",
+   "21113",
+   "246621",
+   "250571"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-14",
-   "picks": [
-    "250444",
-    "93554",
-    "6393",
-    "245747",
-    "83243",
-    "248188",
-    "229129",
-    "250476",
-    "231593"
-   ]
-  },
   {
    "date": "2026-11-15",
    "picks": [
@@ -434,9 +420,284 @@
     "159391",
     "218760"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "picks": [
+    "250780",
+    "250779",
+    "133128",
+    "248848",
+    "80781",
+    "247836",
+    "21113",
+    "246621",
+    "250571"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "45178",
+   "title": "Jean Paul Gaultier",
+   "url": "https://fontsinuse.com/uses/45178/jean-paul-gaultier",
+   "date": "2026-12-15T10:37:22.000Z",
+   "author": "Bloom Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "183775",
+     "name": "Gaultier Display",
+     "url": "https://fontsinuse.com/typefaces/183775/gaultier-display",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12250/440/4/6b20cce0/gaultier-display.png"
+    },
+    {
+     "id": "230203",
+     "name": "Gaultier Display Combo",
+     "url": "https://fontsinuse.com/typefaces/230203/gaultier-display-combo",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12248/440/4/6b20ccf5/gaultier-display-combo.png"
+    },
+    {
+     "id": "183776",
+     "name": "Gaultier Text",
+     "url": "https://fontsinuse.com/typefaces/183776/gaultier-text",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12247/440/4/6b20cd01/gaultier-text.png"
+    },
+    {
+     "id": "183774",
+     "name": "Gaultier Mono",
+     "url": "https://fontsinuse.com/typefaces/183774/gaultier-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12249/440/4/6b20cd15/gaultier-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/203/202030/upto-700xauto/6b20d486/WhatsApp_Image_2021-06-01_at_13-59-30.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/203/202033/upto-700xauto/6b212850/gaultier-1.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/203/202029/upto-700xauto/6b20d12d/WhatsApp_Image_2022-11-12_at_20-23-16.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/203/202034/upto-700xauto/6b20d051/vlcsnap-00021.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/203/202028/upto-700xauto/6b20d051/WhatsApp_Image_2022-11-12_at_20-23-23.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/203/202035/upto-700xauto/69b5afa2/vlcsnap-00022.jpeg"
+   ],
+   "excerpt": "In 2021, Bloom Type drew a collection of four custom type families for the Jean Paul Gaultier brand identity. Built on Jean Paul Gaultier’s heritage, the Gaultier family was designed as an extention of the brand’s historical typographic palette. Making…"
+  },
+  {
+   "id": "81795",
+   "title": "Kilima",
+   "url": "https://fontsinuse.com/uses/81795/kilima",
+   "date": "2026-12-15T10:09:23.000Z",
+   "author": "Chroma Estudioa",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "212536",
+     "name": "Montiac",
+     "url": "https://fontsinuse.com/typefaces/212536/montiac",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10789/440/4/63642871/montiac.png"
+    },
+    {
+     "id": "31833",
+     "name": "Maison Neue",
+     "url": "https://fontsinuse.com/typefaces/31833/maison-neue",
+     "sample": "https://assets.fontsinuse.com/static/renders/367/31833/400/4/6b2111d4/maison-neue.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311950/upto-700xauto/6b05ac1a/kilima_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311954/upto-700xauto/6b05ae15/kilima_16.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311952/upto-700xauto/6b05ae15/kilima_11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311955/upto-700xauto/6b05ac30/kilima_7.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311953/upto-700xauto/6b05ac30/kilima_15.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311951/upto-700xauto/6b05ac2e/kilima_3.jpeg"
+   ],
+   "excerpt": "Kilima (“tickle” in Basque) is a pet-nat wine that brings ancestral winemaking into a contemporary context. The aim was to move away from conventional wine aesthetics and create a distinctive visual language that connects with a new generation of wine…"
+  },
+  {
+   "id": "81233",
+   "title": "Café del Este",
+   "url": "https://fontsinuse.com/uses/81233/cafe-del-este",
+   "date": "2026-12-15T10:07:33.000Z",
+   "author": "Bureau Brut",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "42284",
+     "name": "Ostia Antica",
+     "url": "https://fontsinuse.com/typefaces/42284/ostia-antica",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2837/440/4/5768fe48/ostia-antica.png"
+    },
+    {
+     "id": "169885",
+     "name": "Kommuna",
+     "url": "https://fontsinuse.com/typefaces/169885/kommuna",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9033/440/4/616d7586/kommuna.png"
+    },
+    {
+     "id": "170074",
+     "name": "KTF Rublena",
+     "url": "https://fontsinuse.com/typefaces/170074/ktf-rublena",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9056/440/4/617a592b/ktf-rublena.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309252/upto-700xauto/6ae8622c/CDE_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314511/upto-700xauto/6b211177/FastDL-io_instagram_720p_hd%20%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309255/upto-700xauto/6b21103d/CDE_14.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309256/upto-700xauto/6b21103d/CDE_16.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309253/upto-700xauto/6b21103d/CDE_06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309254/upto-700xauto/6b21103e/CDE_08-3.jpeg"
+   ],
+   "excerpt": "Café del Este , born in Bogotá, is a gathering point between the local and the foreign, between contemporary cuisine and tradition, between East and West. Its gastronomic vision merges Mediterranean cuisine with local ingredients and traditions, building a…"
+  },
+  {
+   "id": "80623",
+   "title": "Tunnels",
+   "url": "https://fontsinuse.com/uses/80623/tunnels",
+   "date": "2026-12-15T09:49:51.000Z",
+   "author": "Alaric Garnier",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32043",
+     "name": "Druk Wide",
+     "url": "https://fontsinuse.com/typefaces/32043/druk-wide",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1077/440/4/570e208f/druk-wide.png"
+    },
+    {
+     "id": "250442",
+     "name": "Aalter",
+     "url": "https://fontsinuse.com/typefaces/250442/aalter",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19347/440/4/6ac91a67/aalter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306341/upto-700xauto/6b210d83/Tunnels-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306342/upto-700xauto/6ac91793/Tunnels-02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306343/upto-700xauto/6ac91b56/Tunnels-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306344/upto-700xauto/6ac917f0/Tunnels-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306345/upto-700xauto/6ac9182c/Tunnels-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306346/upto-700xauto/6ac91837/Tunnels-06.jpeg"
+   ],
+   "excerpt": "Tunnels No 3, Soudan 2019: la révolution par le bas"
+  },
+  {
+   "id": "81638",
+   "title": "Unibet Rose Rockets identity",
+   "url": "https://fontsinuse.com/uses/81638/unibet-rose-rockets-identity",
+   "date": "2026-12-15T09:46:55.000Z",
+   "author": "Joeri Gosens",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "95594",
+     "name": "Agrandir",
+     "url": "https://fontsinuse.com/typefaces/95594/agrandir",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5471/440/4/5c84823b/agrandir.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311282/upto-700xauto/6afd7f7c/Billboard-Rockets-scaled.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311281/upto-700xauto/6afd7f7b/RYkFcBMegrY-HD.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311277/upto-700xauto/6b2109f1/Mission-Giro-Gazetta-png.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311280/upto-700xauto/6afd7f7c/5Emg1ekXUl8-HD.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314506/upto-700xauto/6b210b33/FastDL-io_instagram_720p_hd.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311278/upto-700xauto/6afd7f7a/Mission-Giro-png.webp"
+   ],
+   "excerpt": "Visual identity for Unibet Rose Rockets , a UCI ProTeam cycling squad rooted in the YouTube cycling collective Tour de Tietema . As the team stepped up into professional cycling, the identity was designed to stand out in the traditional peloton while…"
+  },
+  {
+   "id": "81789",
+   "title": "Italy at the 2026 Winter Olympics",
+   "url": "https://fontsinuse.com/uses/81789/italy-at-the-2026-winter-olympics",
+   "date": "2026-12-15T09:45:00.000Z",
+   "author": "Dario Manzo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "151556",
+     "name": "Stadio Now",
+     "url": "https://fontsinuse.com/typefaces/151556/stadio-now",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7820/440/4/602120fc/stadio-now.png"
+    },
+    {
+     "id": "86938",
+     "name": "Fixture",
+     "url": "https://fontsinuse.com/typefaces/86938/fixture",
+     "sample": "https://assets.fontsinuse.com/static/renders/98/86938/400/4/6b2116de/fixture.png"
+    },
+    {
+     "id": "250962",
+     "name": "White Angelica",
+     "url": "https://fontsinuse.com/typefaces/250962/white-angelica",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19780/440/4/6b211692/white-angelica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311929/upto-700xauto/6b2118b5/Campagna%20CORALE%202.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311926/upto-700xauto/6b0574be/FastDl-dev_637744991_1499024855558686_1883453507542956217_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311927/upto-700xauto/6b0574be/FastDl-dev_637763537_1498449438949561_2360339418685253483_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311928/upto-700xauto/6b0574bf/FastDl-dev_637891400_1499026312225207_7142248744521659002_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311930/upto-700xauto/6b211898/Countdown_2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311932/upto-700xauto/6b0574bf/Countdown_3.png"
+   ],
+   "excerpt": "The visual communication for Italia Team Olympics 2026 was developed for the Italian National Team’s efforts during the Milano Cortina 2026 Olympic Games, with Zetafonts' Stadio Now playing a central role throughout its social media communication. The…"
+  },
+  {
+   "id": "81770",
+   "title": "One Yellow Eye by Leigh Radford",
+   "url": "https://fontsinuse.com/uses/81770/one-yellow-eye-by-leigh-radford",
+   "date": "2026-12-15T09:32:28.000Z",
+   "author": "Mark van Leeuwen",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "191892",
+     "name": "Magalie",
+     "url": "https://fontsinuse.com/typefaces/191892/magalie",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9835/440/4/6266ce03/magalie.png"
+    },
+    {
+     "id": "125300",
+     "name": "Arida",
+     "url": "https://fontsinuse.com/typefaces/125300/arida",
+     "sample": "https://assets.fontsinuse.com/static/renders/135/125300/400/4/6b21092d/arida.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311851/upto-700xauto/6b2109a5/612498187_17884144098427335_3269314570213174546_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314504/upto-700xauto/6b2109ad/785x1200.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314505/upto-700xauto/6b2108b1/FastDL-io_instagram_image.jpeg"
+   ],
+   "excerpt": "One Yellow Eye by Leigh Radford is “a heartrending and darkly humorous novel about the desperate measures we take to keep the ones we love alive”. The novel was published by Tor Nightfire , an imprint of Pan Macmillan. The UK cover by Kieryn Tyler features…"
+  },
+  {
+   "id": "81648",
+   "title": "Seichō Matsumoto novel series",
+   "url": "https://fontsinuse.com/uses/81648/seicho-matsumoto-novel-series",
+   "date": "2026-12-15T09:21:42.000Z",
+   "author": "Radek Łukasiewicz",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "240644",
+     "name": "RL Aqva",
+     "url": "https://fontsinuse.com/typefaces/240644/rl-aqva",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14415/440/4/6751ba96/rl-aqva.png"
+    },
+    {
+     "id": "98250",
+     "name": "Mabry",
+     "url": "https://fontsinuse.com/typefaces/98250/mabry",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5586/440/4/5cb991b5/mabry.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311360/upto-700xauto/6afde530/1_d8636e44-61c5-40e3-be4c-d57e961c356b.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311359/upto-700xauto/6afde534/1_523a5c30-4527-4c2a-b792-c0d4c69b567f_830x.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311358/upto-700xauto/6afde534/1_6dc82ac5-8033-452e-98ae-c1ac03d29f40_830x.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314503/upto-700xauto/6b2106d2/suspicion.jpeg"
+   ],
+   "excerpt": "This series brings together works by Japanese author Seichō Matsumoto (1909–1992), one of the most influential figures in modern Japanese crime fiction. Known for his intricate mysteries and psychological depth, Matsumoto combines carefully constructed…"
+  },
   {
    "id": "81025",
    "title": "Gebrüder Fenk invoice, 1949",
@@ -1185,7 +1446,7 @@
    "url": "https://fontsinuse.com/uses/81711/cardosgraphy",
    "date": "2026-12-12T08:21:13.000Z",
    "author": "Michael Alexander",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "250779",
@@ -19260,277 +19521,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/305/304320/upto-700xauto/6ab3db60/mock%20up%20verso.jpeg"
    ],
    "excerpt": "Caqui is used for the cover of O último conhaque (“The Last Cognac”), a novel by Carlos Herculano Lopes, published by Editora Record. The story is centered on grief, childhood memories, and rootlessness in rural Minas Gerais."
-  },
-  {
-   "id": "80229",
-   "title": "Layer",
-   "url": "https://fontsinuse.com/uses/80229/layer",
-   "date": "2026-10-15T05:03:00.000Z",
-   "author": "Simon B",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "169416",
-     "name": "Lxii",
-     "url": "https://fontsinuse.com/typefaces/169416/lxii",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9015/440/4/6169c52b/lxii.png"
-    },
-    {
-     "id": "4776",
-     "name": "Nimbus Sans",
-     "url": "https://fontsinuse.com/typefaces/4776/nimbus-sans",
-     "sample": "https://assets.fontsinuse.com/static/renders/5/4776/400/4/6ad096ee/nimbus-sans.png"
-    },
-    {
-     "id": "1772",
-     "name": "Itc Garamond",
-     "url": "https://fontsinuse.com/typefaces/1772/itc-garamond",
-     "sample": "https://assets.fontsinuse.com/static/renders/13/1772/400/4/6ad096ee/itc-garamond.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304360/upto-700xauto/6ad09719/6nDYzeeZZ9nUwhGA8eCa5kG7sE%20copy.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306842/upto-700xauto/6ad0951e/HGvuD2D6Qjk1i3aviOp7D0oF0.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304362/upto-700xauto/6ad0969d/DoDgLvhk5J5GsGwi430adbvPxeM%20copy.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306846/upto-700xauto/6ad0969d/Screenshot%202026-10-15%20at%2010-52-01%20Prosjekter%20og%20resultater%20Layer.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306844/upto-700xauto/6ad096a7/Screenshot%202026-10-15%20at%2010-52-22%20Styrket%20kjennskap%20og%2038%25%20vekst%20i%20s%C3%B8kere%20for%20Fagskolen%20Viken%20for%20Fagskolen%20Viken%20-%20Layer.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306843/upto-700xauto/6ad096a7/NLSq0nWN5bxODTRnIRGuAQ2c7g.jpeg"
-   ],
-   "excerpt": "Branding agency Layer aims to be a hybrid growth partner for companies that want to scale with intent. By combining strategy, creative and technology in a flexible model, they build the systems and skills teams need to meet real business goals."
-  },
-  {
-   "id": "80713",
-   "title": "Monuments historiques covers, 1980–1985",
-   "url": "https://fontsinuse.com/uses/80713/monuments-historiques-covers-1980-1985",
-   "date": "2026-10-14T18:34:35.000Z",
-   "author": "Florian Hardwig",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "5203",
-     "name": "Sully-Jonquières",
-     "url": "https://fontsinuse.com/typefaces/5203/sully-jonquieres",
-     "sample": "https://assets.fontsinuse.com/static/renders/6/5203/400/4/6acfcb3c/sully-jonquieres.png"
-    },
-    {
-     "id": "35",
-     "name": "Franklin Gothic",
-     "url": "https://fontsinuse.com/typefaces/35/franklin-gothic",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7745/440/4/600bc9f1/franklin-gothic.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    },
-    {
-     "id": "4376",
-     "name": "Plantin",
-     "url": "https://fontsinuse.com/typefaces/4376/plantin",
-     "sample": "https://assets.fontsinuse.com/static/renders/14/4376/400/4/6acde3dd/plantin.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306762/upto-700xauto/6acfc95e/11r_8-pi-13_1980_n107_000001.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306792/upto-700xauto/6acfa78b/Sully%20MN.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306765/upto-700xauto/6acfcc11/11r_8-pi-13_1980_n110_000001.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306766/upto-700xauto/6acfa768/11r_8-pi-13_1981_n116_000001.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306767/upto-700xauto/6acfa8cd/11r_8-pi-13_1981_n118_000001.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306768/upto-700xauto/6acfa8dc/11r_8-pi-13_1984_n134_000001.jpeg"
-   ],
-   "excerpt": "No. 107 (1980) featuring the Ch&acirc;teau de Chambord (photo by E. Revault). Design by Jean-Charles Rousseau."
-  },
-  {
-   "id": "80086",
-   "title": "Rewire Festival 2026",
-   "url": "https://fontsinuse.com/uses/80086/rewire-festival-2026",
-   "date": "2026-10-14T08:07:11.000Z",
-   "author": "Extraset",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "143574",
-     "name": "ES Peak Rounded",
-     "url": "https://fontsinuse.com/typefaces/143574/es-peak-rounded",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7845/440/4/6026b0f5/es-peak-rounded.png"
-    },
-    {
-     "id": "75762",
-     "name": "ABC Ginto Normal",
-     "url": "https://fontsinuse.com/typefaces/75762/abc-ginto-normal",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4340/440/4/5a9aaa52/abc-ginto-normal.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/304/303681/upto-700xauto/6aa9432b/711190113_18466683337129004_5449865990402969989_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303685/upto-700xauto/6aa94331/712924278_18466683379129004_8388323904210981849_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303680/upto-700xauto/6aa94349/710756930_18466683370129004_6801351045844276073_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303679/upto-700xauto/6aa94349/710748907_18466683322129004_3439826457185077992_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303683/upto-700xauto/6aa9434e/711829292_18466683304129004_8354313965111445340_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303686/upto-700xauto/6aa94354/713284081_18466683340129004_7337055595540393537_n.jpeg"
-   ],
-   "excerpt": "The visual identity for the 15th edition of Rewire Festival in 2026 was created by Jim Kühnel, with art direction and graphic design developed around the concept “To Cut Across”. The identity was applied across the festival’s communication and visual,…"
-  },
-  {
-   "id": "80207",
-   "title": "BASELITZ JETZT at Museum der Moderne Salzburg",
-   "url": "https://fontsinuse.com/uses/80207/baselitz-jetzt-at-museum-der-moderne-salzburg",
-   "date": "2026-10-14T07:54:24.000Z",
-   "author": "David Einwaller",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "131363",
-     "name": "Delphia",
-     "url": "https://fontsinuse.com/typefaces/131363/delphia",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6824/440/4/5ef0746c/delphia.png"
-    },
-    {
-     "id": "195490",
-     "name": "Bull-5 (Proportional",
-     "url": "https://fontsinuse.com/typefaces/195490/bull-5-regular",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9981/440/4/6293a1b0/bull-5-regular.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304247/upto-700xauto/6ab12e7e/Baselitzt-Jetzt_9.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304249/upto-700xauto/6ab12525/Baselitzt-Jetzt_11.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304242/upto-700xauto/6ab12528/Baselitzt-Jetzt_4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304245/upto-700xauto/6ab12528/Baselitzt-Jetzt_7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304240/upto-700xauto/6acf3577/Baselitzt-Jetzt_2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304241/upto-700xauto/6ab12525/Baselitzt-Jetzt_3.jpeg"
-   ],
-   "excerpt": "BASELITZ JETZT at the Museum der Moderne Salzburg brings together large-scale paintings from the final decade of Georg Baselitz’ s career, addressing ageing, vulnerability and mortality. Conceived together with the artist, the exhibition opened only a few…"
-  },
-  {
-   "id": "79696",
-   "title": "Building Stories: Time and Change at Weitzman Hall",
-   "url": "https://fontsinuse.com/uses/79696/building-stories-time-and-change-at-weitzman-",
-   "date": "2026-10-14T07:52:46.000Z",
-   "author": "Edouard Berard",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "229464",
-     "name": "Sita Serif",
-     "url": "https://fontsinuse.com/typefaces/229464/sita-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12010/440/4/68ee30f6/sita-serif.png"
-    },
-    {
-     "id": "245646",
-     "name": "Sita Sans",
-     "url": "https://fontsinuse.com/typefaces/245646/sita-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16782/440/4/68ee3122/sita-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/302/301560/upto-700xauto/6a8ec778/DSC_7582-2SDoriginal.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301555/upto-700xauto/6a8ebf5d/DSC_7598-2SDoriginal.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301561/upto-700xauto/6a8ec782/DSC_7669-3SDoriginal.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301562/upto-700xauto/6a8ec782/DSC_7838-2SDoriginal.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301559/upto-700xauto/6a8ec782/DSC_9905.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301563/upto-700xauto/6a8ec673/DSC_8005-2-3-2SDoriginal%20copy.jpeg"
-   ],
-   "excerpt": "Sita Serif and Sita Sans serve as the primary typefaces for Building Stories: Time and Change at Weitzman Hal l , an exhibition at the University of Pennsylvania."
-  },
-  {
-   "id": "80201",
-   "title": "Sunshine, Lemons and Sea Salt by Donna Hay",
-   "url": "https://fontsinuse.com/uses/80201/sunshine-lemons-and-sea-salt-by-donna-hay",
-   "date": "2026-10-14T07:50:32.000Z",
-   "author": "Jan Maack",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "121625",
-     "name": "IvyPresto",
-     "url": "https://fontsinuse.com/typefaces/121625/ivypresto",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6416/440/4/5e5e7d35/ivypresto.png"
-    },
-    {
-     "id": "31456",
-     "name": "Founders Grotesk Text",
-     "url": "https://fontsinuse.com/typefaces/31456/founders-grotesk-text",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1855/440/4/570e2116/founders-grotesk-text.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304232/upto-700xauto/6ab10a2e/Donna-Hay-01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304233/upto-700xauto/6ab10a30/Donna-Hay-02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304234/upto-700xauto/6ab10a32/Donna-Hay-03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304235/upto-700xauto/6ab10a33/Donna-Hay-04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304236/upto-700xauto/6ab10a34/Donna-Hay-05.jpeg"
-   ],
-   "excerpt": "Donna Hay is an Australian food stylist, author, magazine and newspaper editor, businesswoman and television presenter. In her new book, Sunshine, Lemons and Sea Salt , Hay shares coastal Australian recipes. The book, art directed and designed by Chi Lam,…"
-  },
-  {
-   "id": "80189",
-   "title": "Watermelon Pictures",
-   "url": "https://fontsinuse.com/uses/80189/watermelon-pictures",
-   "date": "2026-10-14T07:25:06.000Z",
-   "author": "David Sieren",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "129443",
-     "name": "Farmacia",
-     "url": "https://fontsinuse.com/typefaces/129443/farmacia",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6717/440/4/64f1a7ec/farmacia.png"
-    },
-    {
-     "id": "187737",
-     "name": "Zaatar",
-     "url": "https://fontsinuse.com/typefaces/187737/zaatar",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19374/440/4/6acf2ccb/zaatar.png"
-    },
-    {
-     "id": "217740",
-     "name": "29LT Ada Flat",
-     "url": "https://fontsinuse.com/typefaces/217740/29lt-ada-flat",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11286/440/4/64061283/29lt-ada-flat.png"
-    },
-    {
-     "id": "242671",
-     "name": "GT Cinetype Mono",
-     "url": "https://fontsinuse.com/typefaces/242671/gt-cinetype-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14912/440/4/67d2a0d0/gt-cinetype-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304913/upto-700xauto/6ab572c0/wp-marks-fontsinuse.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304189/upto-700xauto/6ab572bf/02-wp-Pics-hero.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304191/upto-700xauto/6acf2e7e/03-wp-system-sm.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304188/upto-700xauto/6ab572c0/06-wp-stamps.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304190/upto-700xauto/6ab572c0/04%20WP%20Hoodie.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304182/upto-700xauto/6ab572c0/11-wp-apparel.jpeg"
-   ],
-   "excerpt": "Watermelon Pictures is a film production and distribution company founded by two Chicago-based Palestinian brothers, focused on elevating underrepresented voices in cinema."
-  },
-  {
-   "id": "80159",
-   "title": "Natur, Kunst og Nærvær",
-   "url": "https://fontsinuse.com/uses/80159/natur-kunst-og-narvar",
-   "date": "2026-10-14T07:00:55.000Z",
-   "author": "TEKIO",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "233647",
-     "name": "Softcore",
-     "url": "https://fontsinuse.com/typefaces/233647/softcore",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13135/440/4/6602aabf/softcore.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304071/upto-700xauto/6aacff21/cover_spread.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304072/upto-700xauto/6aad0076/Spread_8.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304073/upto-700xauto/6aacff26/spread_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304074/upto-700xauto/6aacff27/Spread_7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304075/upto-700xauto/6aacff28/Spread_6.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304076/upto-700xauto/6aacff2a/Spread_5.jpeg"
-   ],
-   "excerpt": "A booklet and a set of cards in a back-pocket that serves as guidance and inspiration material for workshops hosted by Isop – an artist duo from Denmark. Titled Natur, Kunst og Nærvær (“Nature, Art and Presence”), the project was designed by Nikita…"
   }
  ]
 }
