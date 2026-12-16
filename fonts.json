@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-16T03:40:55.219Z",
+ "updated": "2026-12-16T18:53:02.951Z",
  "day": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "picks": [
-   "250780",
-   "250779",
-   "133128",
-   "248848",
-   "80781",
-   "247836",
-   "21113",
-   "246621",
-   "250571"
+   "248754",
+   "248096",
+   "246704",
+   "250628",
+   "76054",
+   "45594",
+   "191301",
+   "161117",
+   "218407"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-15",
-   "picks": [
-    "116909",
-    "3482",
-    "113113",
-    "100785",
-    "246704",
-    "242221",
-    "250451",
-    "250335",
-    "250167"
-   ]
-  },
   {
    "date": "2026-11-16",
    "picks": [
@@ -434,9 +420,298 @@
     "246621",
     "250571"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "picks": [
+    "248754",
+    "248096",
+    "246704",
+    "250628",
+    "76054",
+    "45594",
+    "191301",
+    "161117",
+    "218407"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81287",
+   "title": "The Best Danish Book Design 2026",
+   "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+   "date": "2026-12-16T14:44:06.000Z",
+   "author": "Jonathan Bruun",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "249037",
+     "name": "Maskots",
+     "url": "https://fontsinuse.com/typefaces/249037/maskots",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18538/440/4/6a3283cd/maskots.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309509/upto-700xauto/6b22a3d8/AA-B-B-26_Alexis%20Mark_Overgaden_021_Photo%20by%20David%20Stjernholm.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309510/upto-700xauto/6af20edd/AA-B-B-26_Alexis%20Mark_Overgaden_020_Photo%20by%20David%20Stjernholm.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309511/upto-700xauto/6b0ac6ff/AA-B-B-26_Alexis%20Mark_Overgaden_004_Photo%20by%20David%20Stjernholm.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312483/upto-700xauto/6b0ac708/AABB26%20Scan%20Master_004_Layer%208.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309508/upto-700xauto/6b0ac708/AABB26%20Scan%20Master_0017_Layer%2036.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312484/upto-700xauto/6b229d49/Detail6.jpeg"
+   ],
+   "excerpt": "The visual identity for the Best Danish Book Design 2026 was designed by Alexis Mark using Maskots by Jonathan Bruun , here shown in the exhibition catalog published by At Last Books ."
+  },
+  {
+   "id": "81909",
+   "title": "The Colour Bible by Laura Perryman",
+   "url": "https://fontsinuse.com/uses/81909/the-colour-bible-by-laura-perryman",
+   "date": "2026-12-16T14:35:32.000Z",
+   "author": "Rodrigo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "42363",
+     "name": "Canela",
+     "url": "https://fontsinuse.com/typefaces/42363/canela",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2874/440/4/57793bfa/canela.png"
+    },
+    {
+     "id": "4291",
+     "name": "Minion",
+     "url": "https://fontsinuse.com/typefaces/4291/minion",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4291/400/4/6b22a1b5/minion.png"
+    },
+    {
+     "id": "46526",
+     "name": "Spectral",
+     "url": "https://fontsinuse.com/typefaces/46526/spectral",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3646/440/4/59426478/spectral.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312559/upto-700xauto/6b22a10c/The%20color%20Bible.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312573/upto-700xauto/6b0b3d63/img%201%206mb.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312560/upto-700xauto/6b0b3d63/img%202.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312574/upto-700xauto/6b0b3d67/img%203%206mb.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312561/upto-700xauto/6b22a0eb/Red%20Page.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312558/upto-700xauto/6b0b3d67/my%20copy,%20cover.jpeg"
+   ],
+   "excerpt": "Not long ago, I bought The Graphic Design Bible and The Colour Bible . I was looking forward to putting together a post here with some typographic observations on both books. However, I noticed that The Graphic Design Bible already has a post here, an…"
+  },
+  {
+   "id": "81817",
+   "title": "PARK at KIMS stamp",
+   "url": "https://fontsinuse.com/uses/81817/park-at-kims-stamp",
+   "date": "2026-12-16T09:28:40.000Z",
+   "author": "Hrvoje Živčić",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "250628",
+     "name": "Schenk",
+     "url": "https://fontsinuse.com/typefaces/250628/schenk",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19538/440/4/6aea499c/schenk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312050/upto-700xauto/6b06aee1/PARKatKIMS_CT_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312051/upto-700xauto/6b06aa54/PARKatKIMS_CT_2.jpeg"
+   ],
+   "excerpt": "Commercial Type designed a wordmark for PARK at KIMS , a coffee shop located near their New York City office: “parkatkims is just a couple of blocks from our New York studio, and we’ve been regulars since the first week they opened. We were thrilled when…"
+  },
+  {
+   "id": "81798",
+   "title": "KLABU",
+   "url": "https://fontsinuse.com/uses/81798/klabu",
+   "date": "2026-12-16T09:22:29.000Z",
+   "author": "TypeTogether",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "149676",
+     "name": "Lektorat",
+     "url": "https://fontsinuse.com/typefaces/149676/lektorat",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7735/440/4/6006f0d0/lektorat.png"
+    },
+    {
+     "id": "132647",
+     "name": "Barlow",
+     "url": "https://fontsinuse.com/typefaces/132647/barlow",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6866/440/4/5efd91dd/barlow.png"
+    },
+    {
+     "id": "32912",
+     "name": "JHA Times Now",
+     "url": "https://fontsinuse.com/typefaces/32912/jha-times-now",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14610/440/4/67866419/jha-times-now.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311984/upto-700xauto/6b225869/2023_lektorat_klabu_main.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311982/upto-700xauto/6b05c23f/2023_lektorat_klabu_06_gallery_03%20copy.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311979/upto-700xauto/6b05c23e/2023_lektorat_klabu_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311981/upto-700xauto/6b05c23f/2023_lektorat_klabu_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311980/upto-700xauto/6b05c23f/2023_lektorat_klabu_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311983/upto-700xauto/6b05c234/2023_lektorat_klabu_12.jpeg"
+   ],
+   "excerpt": "KLABU is an unique combination of NGO and social enterprise, using the power of sports to build clubhouses which support refugees. KLABU works with local communities around the world to create these hubs for play, wellbeing, entrepreneurship, and…"
+  },
+  {
+   "id": "81819",
+   "title": "Klin d’œil internship report",
+   "url": "https://fontsinuse.com/uses/81819/klin-d-oeil-internship-report",
+   "date": "2026-12-16T09:09:47.000Z",
+   "author": "Chloé Gateaud",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "230823",
+     "name": "Chantier",
+     "url": "https://fontsinuse.com/typefaces/230823/chantier",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12332/440/4/671915b9/chantier.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312059/upto-700xauto/6b06b2f5/snapgram-io_i7g1zpez1p8q.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312060/upto-700xauto/6b06b331/%5BRapport%20de%20stage%20-%20@klindoeil%20%5DSeptembre%202025,%20reliure%20anneaux,%20papier%2090g%20et%20240g,%2015cm%20x%2028c%20%285%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312061/upto-700xauto/6b06b346/snapgram-io_dpneil4nx4wy.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312064/upto-700xauto/6b06b3c3/snapgram-io_b8hr3paquc4n.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312065/upto-700xauto/6b06b589/snapgram-io_qv9r8ds8d957.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312067/upto-700xauto/6b06b476/snapgram-io_3683fufry97g.png"
+   ],
+   "excerpt": "This is my internship report, produced last year at Klin d’œil , a creative agency specializing in publishing, scenography and events, which is also a designers' boutique in Paris. Presented as a keepsake album, it brings together numerous photographs,…"
+  },
+  {
+   "id": "81786",
+   "title": "Pantin, l’été",
+   "url": "https://fontsinuse.com/uses/81786/pantin-l-ete",
+   "date": "2026-12-16T09:01:39.000Z",
+   "author": "Julien Priez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245972",
+     "name": "Montreuil",
+     "url": "https://fontsinuse.com/typefaces/245972/montreuil",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16996/440/4/691350f2/montreuil.png"
+    },
+    {
+     "id": "245973",
+     "name": "Montreuil Play",
+     "url": "https://fontsinuse.com/typefaces/245973/montreuil-play",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16997/440/4/691350fc/montreuil-play.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311959/upto-700xauto/6b05ba2d/colonne.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311960/upto-700xauto/6b05ba2e/IMG_6189.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311964/upto-700xauto/6b05ba4b/IMG_7158.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314574/upto-700xauto/6b2253b8/PANTIN_14_JUILLET.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311961/upto-700xauto/6b225359/IMG_7146-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311963/upto-700xauto/6b225356/IMG_7150.jpeg"
+   ],
+   "excerpt": "The event PANTIN, l’été – stylized with a tilde (~) between town name and description – is a highlight of life in the city of Pantin , Île de France, that provides everyone with access to sports, culture, festive activities, and community life during the…"
+  },
+  {
+   "id": "81834",
+   "title": "Aide aux Trans de Québec (ATQ)",
+   "url": "https://fontsinuse.com/uses/81834/aide-aux-trans-de-quebec-atq",
+   "date": "2026-12-16T08:48:41.000Z",
+   "author": "Heather Lynn McDonell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "210896",
+     "name": "At Gambit",
+     "url": "https://fontsinuse.com/typefaces/210896/at-gambit",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10578/440/4/634711cf/at-gambit.png"
+    },
+    {
+     "id": "206761",
+     "name": "Uncut Sans",
+     "url": "https://fontsinuse.com/typefaces/206761/uncut-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10375/440/4/631331cf/uncut-sans.png"
+    },
+    {
+     "id": "5602",
+     "name": "PT Serif",
+     "url": "https://fontsinuse.com/typefaces/5602/pt-serif",
+     "sample": "https://assets.fontsinuse.com/static/renders/6/5602/400/4/6b22506a/pt-serif.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312132/upto-700xauto/6b22512a/ATQ-poster@2x-2048x1228.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312130/upto-700xauto/6b08a0ae/ATQ_Logo_1920x1080-1.gif",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312131/upto-700xauto/6b08a0ae/ATQ-desktop-mockup@2x-2048x1228.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312135/upto-700xauto/6b08a0ae/ATQ-1980-graphique@2x.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312133/upto-700xauto/6b08a0ae/ATQ-mobile-mockup@2x-2048x1228.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312134/upto-700xauto/6b06fb68/ATQ-instagram@2x-2048x1228.png"
+   ],
+   "excerpt": "Founded in 1980, Aide aux Trans du Québec (ATQ) was the first organization in Canada dedicated to providing front-line support services to trans, non-binary, and questioning individuals, helping them break free from isolation."
+  },
+  {
+   "id": "81800",
+   "title": "Que Afeto é Esse?",
+   "url": "https://fontsinuse.com/uses/81800/que-afeto-e-esse",
+   "date": "2026-12-16T08:37:08.000Z",
+   "author": "Diphusa Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4919",
+     "name": "Courier New",
+     "url": "https://fontsinuse.com/typefaces/4919/courier-new",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4919/400/4/6b224db5/courier-new.png"
+    },
+    {
+     "id": "4869",
+     "name": "Arial",
+     "url": "https://fontsinuse.com/typefaces/4869/arial",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4869/400/4/6b224db5/arial.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311995/upto-700xauto/6b05e147/FONTSINUSE-KVs-2026-QAEE-02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311996/upto-700xauto/6b05e171/FONTSINUSE-KVs-2026-QAEE-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311998/upto-700xauto/6b05e174/FONTSINUSE-KVs-2026-QAEE-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311999/upto-700xauto/6b224dcb/FONTSINUSE-KVs-2026-QAEE-06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311997/upto-700xauto/6b05e173/FONTSINUSE-KVs-2026-QAEE-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/312000/upto-700xauto/6b05e13a/FONTSINUSE-KVs-2026-QAEE-07.jpeg"
+   ],
+   "excerpt": "Que Afeto É Esse? (“What is This Thing Called Affection?”) is the sixth edition of the Contemporâneas Vivara exhibition series, which brings together female artists for group shows."
+  },
+  {
+   "id": "81884",
+   "title": "Courir – The Sneaker Odyssey",
+   "url": "https://fontsinuse.com/uses/81884/courir-the-sneaker-odyssey",
+   "date": "2026-12-16T07:44:00.000Z",
+   "author": "Tom Watkins",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "155977",
+     "name": "Denton",
+     "url": "https://fontsinuse.com/typefaces/155977/denton",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10979/440/4/6958fd17/denton.png"
+    },
+    {
+     "id": "31435",
+     "name": "Roboto",
+     "url": "https://fontsinuse.com/typefaces/31435/roboto",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/678/440/4/60bc9660/roboto.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312363/upto-700xauto/6b095867/01-sneaker-odyssey-title.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312364/upto-700xauto/6b0951db/02-billboard-posters.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312365/upto-700xauto/6b0951db/03-metro-poster-and-phone-invite.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312366/upto-700xauto/6b0951dc/04-save-the-date-cards.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312367/upto-700xauto/6b0951dd/05-sneaker-bar-menus.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312368/upto-700xauto/6b0951dd/06-documentary-screening.jpeg"
+   ],
+   "excerpt": "The Sneaker Odyssey was an immersive event by French sneaker retailer Courir , tracing 50 years of the sneaker, from sport to fashion. Paris-based studio Midi:Quinze named it and designed the identity, campaign and scenography for the one-day event, held…"
+  },
   {
    "id": "45178",
    "title": "Jean Paul Gaultier",
@@ -2357,7 +2632,7 @@
    "url": "https://fontsinuse.com/uses/81613/festival-deroutes-2026",
    "date": "2026-12-09T06:02:00.000Z",
    "author": "Benoît Bodhuin",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "248096",
@@ -4547,7 +4822,7 @@
    "url": "https://fontsinuse.com/uses/81443/kelp-kombucha",
    "date": "2026-12-01T09:19:00.000Z",
    "author": "EDITO",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "246144",
@@ -4556,10 +4831,10 @@
      "sample": "https://assets.fontsinuse.com/static/samples/18/17131/440/4/6a9f101a/sirca-display.png"
     },
     {
-     "id": "250691",
-     "name": "Selectric Century Kutilek",
-     "url": "https://fontsinuse.com/typefaces/250691/selectric-century-kutilek",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19697/440/4/6b09a678/selectric-century-kutilek.png"
+     "id": "76054",
+     "name": "Selectric Century",
+     "url": "https://fontsinuse.com/typefaces/76054/century-ibm",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4401/440/4/5aa5b7ad/century-ibm.png"
     }
    ],
    "images": [
@@ -4578,7 +4853,7 @@
    "url": "https://fontsinuse.com/uses/80594/utopia-libri-1",
    "date": "2026-12-01T09:09:38.000Z",
    "author": "Heavyweight",
-   "staffPick": false,
+   "staffPick": true,
    "typefaces": [
     {
      "id": "248754",
@@ -19259,268 +19534,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/305/304519/upto-700xauto/6ab2a7bd/Cherub%20Tricho@300x.jpeg"
    ],
    "excerpt": "Cherub Tricho is a premier trichology clinic located in Canary Wharf, London. Strategic branding agency Atin was commissioned to undertake a complete visual evolution, establishing a “Minimalist Physician” persona that balances scientific authority with a…"
-  },
-  {
-   "id": "80227",
-   "title": "Fusion Festivalguide",
-   "url": "https://fontsinuse.com/uses/80227/fusion-festivalguide",
-   "date": "2026-10-16T08:31:49.000Z",
-   "author": "Andreas Seidel",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "41793",
-     "name": "Vtg Stencil DIN",
-     "url": "https://fontsinuse.com/typefaces/41793/vtg-stencil-din",
-     "sample": "https://assets.fontsinuse.com/static/renders/44/41793/400/4/6ad1e0f6/vtg-stencil-din.png"
-    },
-    {
-     "id": "83243",
-     "name": "Massimo Grafia",
-     "url": "https://fontsinuse.com/typefaces/83243/massimo-grafia",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4809/440/4/5b69b229/massimo-grafia.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304330/upto-700xauto/6ab17d24/fusion-festival-guide-2026-cover.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304331/upto-700xauto/6ab17d03/fusion-festival-guide-2026-01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304332/upto-700xauto/6ab17d05/fusion-festival-guide-2026-02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304333/upto-700xauto/6ab17d09/fusion-festival-guide-2026-03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304334/upto-700xauto/6ac2982e/fusion-festival-guide-2026-04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304335/upto-700xauto/6ac29831/fusion-festival-guide-2026-05.jpeg"
-   ],
-   "excerpt": "Held annually at a former military airfield in Lärz, Germany, Fusion Festival is one of Europe’s most iconic counter-culture gatherings. Known for its blend of electronic music, performative arts, and non-commercial ethos, the festival creates a temporary…"
-  },
-  {
-   "id": "79713",
-   "title": "localhost:2026",
-   "url": "https://fontsinuse.com/uses/79713/localhost-2026",
-   "date": "2026-10-15T09:20:54.000Z",
-   "author": "Sale Character",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "248634",
-     "name": "Sc Gerrit",
-     "url": "https://fontsinuse.com/typefaces/248634/sc-gerrit",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18334/440/4/6a156fac/sc-gerrit.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304448/upto-700xauto/6ab26038/Localhost-Fontinuse-04.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304436/upto-700xauto/6ab2603b/Localhost-Fontinuse-02.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304437/upto-700xauto/6ab2603b/Localhost-Fontinuse-03.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304435/upto-700xauto/6ab2603b/Localhost-Fontinuse-01.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304439/upto-700xauto/6ab26020/Localhost-Fontinuse-05.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304440/upto-700xauto/6ab26021/Localhost-Fontinuse-06.png"
-   ],
-   "excerpt": "Organized by METAA (Media Experiments in Technology and Art Association), localhost:2026 brings together artists and designers who question the uses of digital technologies and explore new critical and creative forms."
-  },
-  {
-   "id": "80246",
-   "title": "Radu Jude, L’hérétique by Victor Morozov",
-   "url": "https://fontsinuse.com/uses/80246/radu-jude-l-heretique-by-victor-morozov",
-   "date": "2026-10-15T09:16:09.000Z",
-   "author": "PALACIOS-DALENS PAULE",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "5444",
-     "name": "Borges",
-     "url": "https://fontsinuse.com/typefaces/5444/borges",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12645/440/4/656df017/borges.png"
-    },
-    {
-     "id": "3300",
-     "name": "Choc",
-     "url": "https://fontsinuse.com/typefaces/3300/choc",
-     "sample": "https://assets.fontsinuse.com/static/renders/4/3300/400/4/6ad099da/choc.png"
-    },
-    {
-     "id": "3483",
-     "name": "Neue Helvetica",
-     "url": "https://fontsinuse.com/typefaces/3483/neue-helvetica",
-     "sample": "https://assets.fontsinuse.com/static/renders/4/3483/400/4/6ad099da/neue-helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304410/upto-700xauto/6ab243e5/1B_COUV_RADUJUDE_202ED.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304411/upto-700xauto/6ab243e6/3B_RADUJUDE_202ED.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304412/upto-700xauto/6ab243e7/4B_RADUJUDE_202ED.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304413/upto-700xauto/6ab243e7/7B_RADUJUDE_202ED.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304414/upto-700xauto/6ab243e8/10B_RADUJUDE_202ED.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304415/upto-700xauto/6ab243e9/13B_RADUJUDE_202ED.jpeg"
-   ],
-   "excerpt": "This book by Victor Morozov , published by 202 éditions based in Bordeaux (France), is the first monograph on the contemporary Romanian filmmaker Radu Jude (b. 1977). In barely twenty years, he has built up a rich filmography that blends historical…"
-  },
-  {
-   "id": "59245",
-   "title": "Bordeaux Open Air 2026",
-   "url": "https://fontsinuse.com/uses/59245/bordeaux-open-air-2026",
-   "date": "2026-10-15T09:14:06.000Z",
-   "author": "Éma Perret",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "11029",
-     "name": "Gradient",
-     "url": "https://fontsinuse.com/typefaces/11029/gradient",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9242/440/4/61a8c24b/gradient.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304388/upto-700xauto/6ab228a5/Bordeaux_Open_Air_Saison_2026.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304396/upto-700xauto/6ab22cc6/BOA%20Line%20Up%20%E2%80%94%C2%A026.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304397/upto-700xauto/6ab22cd1/BOA%20%E2%80%9426.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306861/upto-700xauto/6ad0990a/817390797_18477432457117134_279844939961947485_n.jpeg"
-   ],
-   "excerpt": "For the 2026 season of Bordeaux Open Air , I envisioned a dreamlike, weightless world where moments of life unfold amid colorful clouds. This sunny and playful artistic vision captures the spirit of the festival: coming together, discovering, and sharing…"
-  },
-  {
-   "id": "80249",
-   "title": "EN COURS exhibition poster and booklet",
-   "url": "https://fontsinuse.com/uses/80249/en-cours-exhibition-poster-and-booklet",
-   "date": "2026-10-15T08:38:20.000Z",
-   "author": "Alexandre Créquer",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245747",
-     "name": "Ring",
-     "url": "https://fontsinuse.com/typefaces/245747/ring-alexandre-crequer",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16868/440/4/68fa36f0/ring-alexandre-crequer.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304403/upto-700xauto/6ab2426e/leagarait_encours_10.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304402/upto-700xauto/6ab24490/leagarait_encours_03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304404/upto-700xauto/6ab24490/leagarait_encours_01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304405/upto-700xauto/6ab24492/leagarait_encours_02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304416/upto-700xauto/6ab24492/leagarait_encours_07-1920x1422.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304406/upto-700xauto/6ab2448e/leagarait_encours_12.jpeg"
-   ],
-   "excerpt": "EN COURS is an exhibition that took place in 2026 at the 22galerie (Ivry-Sur-Seine, France), showcasing the work of Charlotte Asmonti and Olga de Bastier , exploring the idea of movement and reality's fugacity. The exhibition was curated by Romane Delatte…"
-  },
-  {
-   "id": "80257",
-   "title": "41 fragments pour habiter",
-   "url": "https://fontsinuse.com/uses/80257/41-fragments-pour-habiter",
-   "date": "2026-10-15T08:38:00.000Z",
-   "author": "Électro Bibliothèque",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "142603",
-     "name": "EB Trainer Grotesk",
-     "url": "https://fontsinuse.com/typefaces/142603/eb-trainer-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7398/440/4/65550063/eb-trainer-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304465/upto-700xauto/6ab26c9c/01-DSC02557.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304466/upto-700xauto/6ab26c9d/03-DSC02567.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304467/upto-700xauto/6ab26c9e/04-DSC02827.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304468/upto-700xauto/6ab26c9f/05-DSC02612.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304469/upto-700xauto/6ab26c9f/06-DSC02585.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304470/upto-700xauto/6ab26ca0/07-DSC02677.jpeg"
-   ],
-   "excerpt": "41 fragments pour habiter (“41 habits for living”) is an exhibition-laboratory bringing together 41 young architects, urbanists and landscape architects to share a fragment of their way of thinking about how we live, today and tomorrow. The exhibition is…"
-  },
-  {
-   "id": "80271",
-   "title": "Stand der Dinge 2015–18",
-   "url": "https://fontsinuse.com/uses/80271/stand-der-dinge-2015-18",
-   "date": "2026-10-15T08:30:00.000Z",
-   "author": "Sophie Taeuber",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "38578",
-     "name": "Gt Cinetype",
-     "url": "https://fontsinuse.com/typefaces/38578/gt-cinetype",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1665/440/4/570e20f6/gt-cinetype.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304534/upto-700xauto/6ad09bc3/1605-stand-der-dinge-diplom-unfolded-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304535/upto-700xauto/6ab2b3d1/1605-stand-der-dinge-diplom-unfolded-2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304537/upto-700xauto/6ab2b3d3/1605-stand-der-dinge-diplom-unfolded-4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304538/upto-700xauto/6ab2b3d5/1605-stand-der-dinge-diplom-unfolded-5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304532/upto-700xauto/6ab2b3d5/1605-stand-der-dinge-diplom-unfolded-17.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304545/upto-700xauto/6ab2b37a/1605-stand-der-dinge-diplom-unfolded-12.jpeg"
-   ],
-   "excerpt": "Stand der Dinge is the diploma publication of the Bachelor’s programme in Art & Media at Zurich University of the Arts ( ZHdK ). The publication accompanies the diploma exhibition and serves as a contemporary snapshot of the show."
-  },
-  {
-   "id": "80218",
-   "title": "Brasserie des Prés and Glacier des Prés",
-   "url": "https://fontsinuse.com/uses/80218/brasserie-des-pres-and-glacier-des-pres",
-   "date": "2026-10-15T08:21:32.000Z",
-   "author": "Rodrigo Saiani",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "40397",
-     "name": "Tenez",
-     "url": "https://fontsinuse.com/typefaces/40397/tenez",
-     "sample": "https://assets.fontsinuse.com/static/renders/43/40397/400/4/6ad08d0d/tenez.png"
-    },
-    {
-     "id": "4",
-     "name": "Futura",
-     "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6ad08d0d/futura.png"
-    },
-    {
-     "id": "41957",
-     "name": "Aleo",
-     "url": "https://fontsinuse.com/typefaces/41957/aleo",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2745/440/4/573aeda0/aleo.png"
-    },
-    {
-     "id": "27239",
-     "name": "SAA Series",
-     "url": "https://fontsinuse.com/typefaces/27239/saa-series",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10317/440/4/62f4a7cc/saa-series.png"
-    },
-    {
-     "id": "10754",
-     "name": "Motter Ombra",
-     "url": "https://fontsinuse.com/typefaces/10754/motter-ombra",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/575/440/4/570e203f/motter-ombra.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304298/upto-700xauto/6ab1475e/51-acumen-magazine-city-guide-brasserie-des-pres-2.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304299/upto-700xauto/6ab1475e/51-acumen-magazine-city-guide-brasserie-des-pres-3.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304300/upto-700xauto/6ab146b1/Brasserie-Des-Pr-S_9b029233c4abb91f169e033778d88251.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304301/upto-700xauto/6ab146b3/Brasserie-des-Pres-07746-Edit-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304302/upto-700xauto/6ab146b4/brasserie8123.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304303/upto-700xauto/6ab14758/brasserie-despres.jpeg"
-   ],
-   "excerpt": "Brasserie des Prés is a contemporary Parisian brasserie in Saint‑Germain‑des‑Prés that revisits classic French cuisine in a polished, almost bourgeois spirit. The interior mixes warm wood panelling, leather banquettes and vintage lighting with a brighter,…"
-  },
-  {
-   "id": "80224",
-   "title": "O último conhaque by Carlos Herculano Lopes",
-   "url": "https://fontsinuse.com/uses/80224/o-ultimo-conhaque-by-carlos-herculano-lopes",
-   "date": "2026-10-15T08:06:15.000Z",
-   "author": "Caio Maia",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "250283",
-     "name": "Caqui",
-     "url": "https://fontsinuse.com/typefaces/250283/caqui",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19188/440/4/6aba8352/caqui.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304762/upto-700xauto/6ab3db60/mock%20up%20frente%20%282%29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304321/upto-700xauto/6ab3db60/o%20u%CC%81ltimo%20conhaque%201.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304320/upto-700xauto/6ab3db60/mock%20up%20verso.jpeg"
-   ],
-   "excerpt": "Caqui is used for the cover of O último conhaque (“The Last Cognac”), a novel by Carlos Herculano Lopes, published by Editora Record. The story is centered on grief, childhood memories, and rootlessness in rural Minas Gerais."
   }
  ]
 }
