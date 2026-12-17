@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-16T18:53:02.951Z",
+ "updated": "2026-12-17T15:01:12.910Z",
  "day": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "picks": [
-   "248754",
-   "248096",
-   "246704",
-   "250628",
-   "76054",
-   "45594",
-   "191301",
-   "161117",
-   "218407"
+   "46823",
+   "31898",
+   "76362",
+   "248215",
+   "219875",
+   "246144",
+   "555",
+   "4631",
+   "246163"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-16",
-   "picks": [
-    "159384",
-    "13630",
-    "233568",
-    "76362",
-    "1143",
-    "249633",
-    "246144",
-    "111484",
-    "74361"
-   ]
-  },
   {
    "date": "2026-11-17",
    "picks": [
@@ -434,9 +420,336 @@
     "161117",
     "218407"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "picks": [
+    "46823",
+    "31898",
+    "76362",
+    "248215",
+    "219875",
+    "246144",
+    "555",
+    "4631",
+    "246163"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82244",
+   "title": "Simon Fraser University signage",
+   "url": "https://fontsinuse.com/uses/82244/simon-fraser-university-signage",
+   "date": "2026-12-17T08:40:19.000Z",
+   "author": "Typotheque",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "46823",
+     "name": "November",
+     "url": "https://fontsinuse.com/typefaces/46823/november",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3739/440/4/59660d2b/november.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314400/upto-700xauto/6b23a016/Naming_BurnabyCampus_DSC07929.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314401/upto-700xauto/6b1ed72e/Naming_FPGH_R5_04281.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314402/upto-700xauto/6b1ed72e/Naming_Garden_R5_05649.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314403/upto-700xauto/6b1ed72f/Naming_ICRC_R5_05876_edit.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314730/upto-700xauto/6b23a8f3/Scherm%C2%ADafbeelding%202026-12-17%20om%2010-18-06.jpeg"
+   ],
+   "excerpt": "Simon Fraser University has given hən̓q̓əmin̓əm̓ ( Halkomelem ) and Sḵwx̱wú7mesh ( Squamish ) names to its Burnaby campus and four Indigenous spaces on it. The names were developed with the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Nations. The…"
+  },
+  {
+   "id": "82134",
+   "title": "Bjella & Tvangsgutan kompani – Live i sentrum album art",
+   "url": "https://fontsinuse.com/uses/82134/bjella-and-tvangsgutan-kompani-live-i-sentrum",
+   "date": "2026-12-17T08:29:23.000Z",
+   "author": "Robin Mientjes",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250934",
+     "name": "Monumental Neon",
+     "url": "https://fontsinuse.com/typefaces/250934/monumental-neon",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19752/440/4/6b22b02c/monumental-neon.png"
+    },
+    {
+     "id": "42353",
+     "name": "Monumental Grotesk",
+     "url": "https://fontsinuse.com/typefaces/42353/monumental-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2865/440/4/57766858/monumental-grotesk.png"
+    },
+    {
+     "id": "7288",
+     "name": "Flama",
+     "url": "https://fontsinuse.com/typefaces/7288/flama",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/201/440/4/570e1ffd/flama.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313746/upto-700xauto/6b23af05/_DSC1859.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313750/upto-700xauto/6b193924/74A5EE95-F174-4E8A-9F7A-7338BC4B435A.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313749/upto-700xauto/6b19373b/_DSC1911.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313747/upto-700xauto/6b19373b/_DSC1883.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313748/upto-700xauto/6b19373b/_DSC1892.jpeg"
+   ],
+   "excerpt": "The album Live i sentrum is a recording of a Stein Torleif Bjella concert from November 2023, featuring fifteen years of his music. Håvard Gjelseth designed the record cover by first designing a trailer. A, uh, a literal trailer. A truck trailer. For horses."
+  },
+  {
+   "id": "81931",
+   "title": "Julia bakery & café",
+   "url": "https://fontsinuse.com/uses/81931/julia-bakery-and-cafe",
+   "date": "2026-12-17T08:26:34.000Z",
+   "author": "Krista Radoeva",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247478",
+     "name": "Beige Mono",
+     "url": "https://fontsinuse.com/typefaces/247478/beige-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19712/440/4/6b0d5ffc/beige-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312843/upto-700xauto/6b239ccd/01_AboutBeigeMono_Menu.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312844/upto-700xauto/6b0d5d53/02_AboutBeigeMono_Coffee.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312845/upto-700xauto/6b0d5d56/03_AboutBeigeMono_Tshirt.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312846/upto-700xauto/6b0d5d58/04_AboutBeigeMono_Cups.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312847/upto-700xauto/6b0d5d59/05_AboutBeigeMono_Cards.jpeg"
+   ],
+   "excerpt": "Julia is a small specialty coffee shop in Poblenou, Barcelona. Its visual identity, designed by Hey Studio , draws inspiration from the simple gesture of tying a bow. The custom wordmark was shaped by hand using real ribbon and then photographed, retaining…"
+  },
+  {
+   "id": "81885",
+   "title": "Split u našim očima",
+   "url": "https://fontsinuse.com/uses/81885/split-u-nasim-ocima",
+   "date": "2026-12-17T08:19:29.000Z",
+   "author": "Anya Danilova",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247622",
+     "name": "Awke",
+     "url": "https://fontsinuse.com/typefaces/247622/awke",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17730/440/4/6999ee86/awke.png"
+    },
+    {
+     "id": "113118",
+     "name": "Apfel Grotezk",
+     "url": "https://fontsinuse.com/typefaces/113118/apfel-grotezk",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6119/440/4/5dd56562/apfel-grotezk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312382/upto-700xauto/6b0979c5/DSCF0275.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312383/upto-700xauto/6b0979a5/DSCF0311-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312381/upto-700xauto/6b0979a5/8.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312384/upto-700xauto/6b09798d/DSCF0363-4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312385/upto-700xauto/6b09798f/DSCF0414-3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312386/upto-700xauto/6b0979ac/DSCF0431-2.jpeg"
+   ],
+   "excerpt": "Split u našim očima (“Split Through Our Eyes”) is a children’s picture book created by children aged 10 to 17 participating in the half-day programme at Maestral, a community-based care centre in Split, Croatia. Initiated by educator Filipa Dora Ćapeta,…"
+  },
+  {
+   "id": "81855",
+   "title": "Frontier: Garamba National Park",
+   "url": "https://fontsinuse.com/uses/81855/frontier-garamba-national-park",
+   "date": "2026-12-17T08:02:02.000Z",
+   "author": "Ramiro Espinoza",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "248215",
+     "name": "Botter",
+     "url": "https://fontsinuse.com/typefaces/248215/botter",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18102/440/4/69eb7cbd/botter.png"
+    },
+    {
+     "id": "31898",
+     "name": "Neutral",
+     "url": "https://fontsinuse.com/typefaces/31898/neutral",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1001/440/4/570e2082/neutral.png"
+    },
+    {
+     "id": "219875",
+     "name": "LL Ivory",
+     "url": "https://fontsinuse.com/typefaces/219875/ll-ivory",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11775/440/4/64873436/ll-ivory.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314539/upto-700xauto/6b21840a/312252.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312253/upto-700xauto/6b217ef1/Z62_5620_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312254/upto-700xauto/6b217ef2/Z62_5634_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312255/upto-700xauto/6b217ef2/Z62_5635_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312256/upto-700xauto/6b217ef2/Z62_5632_Corrected.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312258/upto-700xauto/6b217ef1/Z62_5633_Corrected.jpeg"
+   ],
+   "excerpt": "Garamba is an archetypical frontier: located in the far northeast of the Democratic Republic of Congo, on the border with South Sudan and Uganda, it is a place considered unruly and hard to control, where the state is only weakly present and different…"
+  },
+  {
+   "id": "81239",
+   "title": "Ibrahim Mahama – Le temps des récoltes",
+   "url": "https://fontsinuse.com/uses/81239/ibrahim-mahama-le-temps-des-recoltes",
+   "date": "2026-12-17T07:53:04.000Z",
+   "author": "Store Norske Skriftkompani",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217867",
+     "name": "Store Norske Jernskrift",
+     "url": "https://fontsinuse.com/typefaces/217867/store-norske-jernskrift",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11249/440/4/6400c5d8/store-norske-jernskrift.png"
+    },
+    {
+     "id": "194848",
+     "name": "ABC Marist",
+     "url": "https://fontsinuse.com/typefaces/194848/abc-marist",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11066/440/4/63c510b3/abc-marist.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309298/upto-700xauto/6ae8dbc1/877871650_18638302477001622_4806390262994224599_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309293/upto-700xauto/6ae8db8b/871179157_18638302519001622_8889205936191413033_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309301/upto-700xauto/6b081953/878257237_18638302741001622_4949511696322532318_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309294/upto-700xauto/6b081958/871305079_18638302504001622_6995695552973134768_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309296/upto-700xauto/6b081958/874775046_18638302732001622_6218889504910609242_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309295/upto-700xauto/6b081958/872368014_18638302552001622_6835963493160518925_n.jpeg"
+   ],
+   "excerpt": "The Harvest Season / Le temps des récoltes is the catalogue accompanying Ibrahim Mahama’s 2026 exhibition at Fondation Cartier pour l’art contemporain , designed by Atelier Pierre Pierre . The exhibition brings Mahama together with nine invited artists and…"
+  },
+  {
+   "id": "81883",
+   "title": "Maison Voyage",
+   "url": "https://fontsinuse.com/uses/81883/maison-voyage",
+   "date": "2026-12-17T07:42:29.000Z",
+   "author": "Tom Watkins",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248190",
+     "name": "Ashcroft",
+     "url": "https://fontsinuse.com/typefaces/248190/ashcroft",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18070/440/4/69e8a546/ashcroft.png"
+    },
+    {
+     "id": "127861",
+     "name": "DM Sans",
+     "url": "https://fontsinuse.com/typefaces/127861/dm-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6660/440/4/5ebe8fef/dm-sans.png"
+    },
+    {
+     "id": "168706",
+     "name": "DM Mono",
+     "url": "https://fontsinuse.com/typefaces/168706/dm-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8952/440/4/615e6e52/dm-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312357/upto-700xauto/6b095786/01-voyage-wordmark-house.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314710/upto-700xauto/6b2390cc/VOY_VideoClip_2.mp4",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314711/upto-700xauto/6b23919a/Screenshot%202026-12-17%20at%2008-38-45%20Voyage.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312358/upto-700xauto/6b239199/02-the-maison-is-opening.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312359/upto-700xauto/6b23927e/03-maison-voyage-london.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312360/upto-700xauto/6b239199/04-editorial-spreads.jpeg"
+   ],
+   "excerpt": "Ashcroft sets the wordmark for Voyage , a London company that calls itself a “Maison for Mind Computing”. The startup aims to be “a deep tech couture house making neural interfaces as objects of desire”. Their visual identity was designed by Twice Measured…"
+  },
+  {
+   "id": "79567",
+   "title": "The Mandarin",
+   "url": "https://fontsinuse.com/uses/79567/the-mandarin",
+   "date": "2026-12-17T07:02:00.000Z",
+   "author": "CLAUDE TYPE",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "110622",
+     "name": "Romie",
+     "url": "https://fontsinuse.com/typefaces/110622/romie",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6020/440/4/640eed7d/romie.png"
+    },
+    {
+     "id": "79460",
+     "name": "ABC Diatype",
+     "url": "https://fontsinuse.com/typefaces/79460/abc-diatype",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4584/440/4/5ee9bf2f/abc-diatype.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312514/upto-700xauto/6b23c557/3_5fa93b16de00f121fbadf36305065bfe48e90416-1500x2000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314718/upto-700xauto/6b23c60e/000TM2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312513/upto-700xauto/6b23c557/2_6eae68c5eef6595deee1446999fa6e66bf0f8b71-1500x2000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312522/upto-700xauto/6b23c556/9_c4d096b1e7667e515ab9fd92dcf55f2127a289d3-3000x2000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312525/upto-700xauto/6b23c556/b9c838271e3502c05e76d94858c91ab72bc7c943-3000x2000%20%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312534/upto-700xauto/6b23c557/thumbnail%20%285%29.jpeg"
+   ],
+   "excerpt": "The Mandarin is an all-day café at 113 Madison Street in Two Bridges, on the edge of Manhattan’s Chinatown, New York City. It began as the Lucky Bar, a black mobile espresso cart for shoots and events, before opening its brick-and-mortar space in late…"
+  },
+  {
+   "id": "81888",
+   "title": "Bellebbuono. Improvvisamente il meteo a Napoli / Suddenly, the Weather in Naples",
+   "url": "https://fontsinuse.com/uses/81888/bellebbuono-improvvisamente-il-meteo-a-napoli",
+   "date": "2026-12-17T06:53:00.000Z",
+   "author": "CAST",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "146882",
+     "name": "Valnera",
+     "url": "https://fontsinuse.com/typefaces/146882/valnera",
+     "sample": "https://assets.fontsinuse.com/static/renders/71/146882/400/4/6b23a2f3/valnera.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312392/upto-700xauto/6b23a2b8/IMG_8594-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312393/upto-700xauto/6b098d17/IMG_8600.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312394/upto-700xauto/6b098d19/IMG_8603-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312405/upto-700xauto/6b23a2aa/indice.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312398/upto-700xauto/6b23a2aa/IMG_8620.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312396/upto-700xauto/6b23a2a7/IMG_8614.jpeg"
+   ],
+   "excerpt": "Bellebbuono. Improvvisamente il meteo a Napoli / Suddenly, the Weather in Naples is the catalogue accompanying an exhibition by the same name, curated by Mauro Gargano for INAF – Astronomical Observatory of Capodimonte . The exhibition explores three…"
+  },
+  {
+   "id": "81910",
+   "title": "New Head",
+   "url": "https://fontsinuse.com/uses/81910/new-head",
+   "date": "2026-12-17T06:15:00.000Z",
+   "author": "Abraham Mast",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "44337",
+     "name": "Neue Kabel",
+     "url": "https://fontsinuse.com/typefaces/44337/neue-kabel",
+     "sample": "https://assets.fontsinuse.com/static/renders/54/44337/400/4/6b23a834/neue-kabel.png"
+    },
+    {
+     "id": "2052",
+     "name": "Mrs Eaves XL Serif",
+     "url": "https://fontsinuse.com/typefaces/2052/mrs-eaves-xl-serif",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/2052/400/4/6b23a834/mrs-eaves-xl-serif.png"
+    },
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312566/upto-700xauto/6b0b3ad8/Screenshot%202026-11-28%20at%209-08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312568/upto-700xauto/6b0b3ad9/Screenshot%202026-11-28%20at%209-10.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312571/upto-700xauto/6b0b3ad9/Screenshot%202026-11-28%20at%209-13.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312567/upto-700xauto/6b0b3ad9/Screenshot%202026-11-28%20at%209-09.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312569/upto-700xauto/6b0b3ace/Screenshot%202026-11-28%20at%209-11.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312570/upto-700xauto/6b0b3ace/Screenshot%202026-11-28%20at%209-12.jpeg"
+   ],
+   "excerpt": "New Head offers tips, tricks and animated assets for animators, graphic designers, and editors. The website pairs three typefaces, all used from big to small sizes: Neue Kabel , Mrs Eaves XL Serif and Inter ."
+  },
   {
    "id": "81287",
    "title": "The Best Danish Book Design 2026",
@@ -19176,364 +19489,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/292/291533/upto-700xauto/6a09174d/lp_im-movin-on_jerry-reed_0000.jpeg"
    ],
    "excerpt": "Jerry Reed ’s I’m Movin’ On is a country-folk compilation album released in 1971 on Harmony Records . This album features his song that were recorded for Columbia Records between 1961 and 1963. His name and title are set in Gothic (Nesbitt) with the song…"
-  },
-  {
-   "id": "80581",
-   "title": "The Kingsmen – Greatest Hits album art",
-   "url": "https://fontsinuse.com/uses/80581/the-kingsmen-greatest-hits-album-art",
-   "date": "2026-10-17T08:59:53.000Z",
-   "author": "",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "4027",
-     "name": "Egyptienne Bold Condensed",
-     "url": "https://fontsinuse.com/typefaces/4027/egyptienne-bold-condensed",
-     "sample": "https://assets.fontsinuse.com/static/renders/4/4027/400/4/6ad3390a/egyptienne-bold-condensed.png"
-    },
-    {
-     "id": "31705",
-     "name": "Akzidenz-Grotesk",
-     "url": "https://fontsinuse.com/typefaces/31705/akzidenz-grotesk-condensed",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/895/440/4/570e2072/akzidenz-grotesk-condensed.png"
-    },
-    {
-     "id": "1160",
-     "name": "Univers",
-     "url": "https://fontsinuse.com/typefaces/1160/univers",
-     "sample": "https://assets.fontsinuse.com/static/renders/13/1160/400/4/6ad3390a/univers.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306139/upto-700xauto/6ad33546/55574539170_95e51f8881_4k.jpeg"
-   ],
-   "excerpt": "The Kingsmen are a rock band from Portland, Oregon, best known for their 1963 recording of R&B singer Richard Berry ’s “ Louie Louie ”. This greatest hits compilation was released by Wand Records in 1966."
-  },
-  {
-   "id": "80658",
-   "title": "Galaxia – “La noticia” / “Caminando” French single cover",
-   "url": "https://fontsinuse.com/uses/80658/galaxia-la-noticia-caminando-french-single-co",
-   "date": "2026-10-17T08:59:46.000Z",
-   "author": "",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "16837",
-     "name": "Davison Psyche",
-     "url": "https://fontsinuse.com/typefaces/16837/davison-psyche-contest",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7692/440/4/5ffca201/davison-psyche-contest.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306496/upto-700xauto/6accda85/55581336089_b72868a475_o.jpeg"
-   ],
-   "excerpt": "Galaxia was a Spanish band formed by brothers José Luis and Manuel Garrido. Shown here is the French pressing of their debut single on Decca, featuring psych flamenco rock. The band name is presented in a handdrawn version of Contest, Mecanorma copy of…"
-  },
-  {
-   "id": "78391",
-   "title": "Later",
-   "url": "https://fontsinuse.com/uses/78391/later",
-   "date": "2026-10-16T09:05:06.000Z",
-   "author": "NaN",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245652",
-     "name": "Nan Superx Sans",
-     "url": "https://fontsinuse.com/typefaces/245652/nan-superx-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16786/440/4/68ee5c5a/nan-superx-sans.png"
-    },
-    {
-     "id": "93554",
-     "name": "Inter",
-     "url": "https://fontsinuse.com/typefaces/93554/inter",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/296/295251/upto-700xauto/6a33c477/1773669234059.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/296/295254/upto-700xauto/6ad1e8d9/1773669251841.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/296/295255/upto-700xauto/6ab3bd9f/1773669254519.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/296/295237/upto-700xauto/6ab3bd9f/product-influencer-marketing-software-img.png",
-    "https://assets.fontsinuse.com/static/use-media-items/296/295253/upto-700xauto/6ab3bda7/1773669251824.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304739/upto-700xauto/6ab3bdbc/Screenshot%202026-06-19%20at%2011-49-44%20Later%20Influencer%20Marketing%20and%20Social%20Media%20Management.png"
-   ],
-   "excerpt": "Later Media is a company specialising in social media marketing and the creator economy, offering tools that enable brands, creators and agencies to manage their online presence. Its platform allows users to plan, schedule, publish, and analyse content…"
-  },
-  {
-   "id": "80139",
-   "title": "Overplay card game",
-   "url": "https://fontsinuse.com/uses/80139/overplay-card-game",
-   "date": "2026-10-16T08:59:52.000Z",
-   "author": "Costantino Cherubini",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "217267",
-     "name": "Baustraße",
-     "url": "https://fontsinuse.com/typefaces/217267/baustrasse",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11039/440/4/63bddd29/baustrasse.png"
-    },
-    {
-     "id": "45671",
-     "name": "Halyard",
-     "url": "https://fontsinuse.com/typefaces/45671/halyard-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3407/440/4/59233e03/halyard-display.png"
-    },
-    {
-     "id": "46366",
-     "name": "Halyard Text",
-     "url": "https://fontsinuse.com/typefaces/46366/halyard-text",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3612/440/4/59233df3/halyard-text.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304763/upto-700xauto/6ad1e795/DSC_3515%20copia.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304764/upto-700xauto/6ab3e0e8/DSC_3529%20copia.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304770/upto-700xauto/6ab3e0ea/DSC_3669%20copia.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304769/upto-700xauto/6ab3e939/DSC_3531%20copia.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304766/upto-700xauto/6ab3e939/DSC_3618%20copia.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304771/upto-700xauto/6ab3eaa1/DSC_3631%20copia.jpeg"
-   ],
-   "excerpt": "Overplay is a card game focused on mixed-media cinema, exploring the history and visual language where live-action footage and real-world backgrounds coexist on screen with hand-drawn animation or CGI elements. Developed during the Digital Aesthetics…"
-  },
-  {
-   "id": "80292",
-   "title": "ORO",
-   "url": "https://fontsinuse.com/uses/80292/oro",
-   "date": "2026-10-16T08:50:11.000Z",
-   "author": "EDITO",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "219881",
-     "name": "Katalog",
-     "url": "https://fontsinuse.com/typefaces/219881/katalog",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11784/440/4/64886263/katalog.png"
-    },
-    {
-     "id": "233306",
-     "name": "KMR Melange Grotesk",
-     "url": "https://fontsinuse.com/typefaces/233306/kmr-melange-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13077/440/4/65eaa85c/kmr-melange-grotesk.png"
-    },
-    {
-     "id": "240579",
-     "name": "General Grotesque Mono",
-     "url": "https://fontsinuse.com/typefaces/240579/general-grotesque-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14370/440/4/6746d81d/general-grotesque-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304712/upto-700xauto/6ad1e6e3/76d2b294dc87bcf9d3af2f85ac811e684a030c87-4428x7205.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304711/upto-700xauto/6ab3acec/IMG_2797.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307166/upto-700xauto/6ad22877/161025_FIU_ORO_%3F14.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304720/upto-700xauto/6ab3ad8d/twotimeselliott_1789240270_3984758126955515701_2369029.mp4",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304714/upto-700xauto/6ab3ad8d/twotimeselliott_1789240270_3984758111270476550_2369029.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304715/upto-700xauto/6ab3ad8d/twotimeselliott_1789240270_3984758106564418285_2369029.jpeg"
-   ],
-   "excerpt": "ORO is a Jordanian water brand built around precision and consistency. Unlike natural water, whose mineral composition varies depending on geology, season and weather, ORO draws water from an aquifer around 400 metres underground, purifies it to a neutral…"
-  },
-  {
-   "id": "77649",
-   "title": "Casa website",
-   "url": "https://fontsinuse.com/uses/77649/casa-website",
-   "date": "2026-10-16T08:47:17.000Z",
-   "author": "Store Norske Skriftkompani",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245411",
-     "name": "Store Norske Litteratur",
-     "url": "https://fontsinuse.com/typefaces/245411/store-norske-litteratur",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16652/440/4/68e679ed/store-norske-litteratur.png"
-    },
-    {
-     "id": "79460",
-     "name": "ABC Diatype",
-     "url": "https://fontsinuse.com/typefaces/79460/abc-diatype",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4584/440/4/5ee9bf2f/abc-diatype.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/299/298657/upto-700xauto/6a69b608/1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/299/298658/upto-700xauto/6ab3bb6a/2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/299/298659/upto-700xauto/6a61d27b/3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/299/298660/upto-700xauto/6a61d27c/4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/299/298661/upto-700xauto/6a61d27e/5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/299/298662/upto-700xauto/6a61d27f/6.jpeg"
-   ],
-   "excerpt": "Casa is a membership service for homeowners, built around the idea of putting everyday home care on autopilot. The website presents a broad set of services, from concierge support and in-house handymen to care plans, home inventory, package pickups,…"
-  },
-  {
-   "id": "80274",
-   "title": "Questbean coffee packaging",
-   "url": "https://fontsinuse.com/uses/80274/questbean-coffee-packaging",
-   "date": "2026-10-16T08:46:40.000Z",
-   "author": "Alex Slobzheninov",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "242867",
-     "name": "Onlysans",
-     "url": "https://fontsinuse.com/typefaces/242867/onlysans",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14919/440/4/67d85507/onlysans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304562/upto-700xauto/6ad13423/__-24.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304565/upto-700xauto/6ac64bcb/v_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304567/upto-700xauto/6ac64bcb/d_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304569/upto-700xauto/6ac64bcb/m_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304571/upto-700xauto/6ac64bcb/a_1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304573/upto-700xauto/6ac64bcb/f_1.jpeg"
-   ],
-   "excerpt": "Roadside Picnic redesigned the packaging for Questbean ’s Blend and Instant Coffee product lines:"
-  },
-  {
-   "id": "79695",
-   "title": "Alternative Layout Systems",
-   "url": "https://fontsinuse.com/uses/79695/alternative-layout-systems",
-   "date": "2026-10-16T08:39:56.000Z",
-   "author": "ToSupply",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "160549",
-     "name": "To Process",
-     "url": "https://fontsinuse.com/typefaces/160549/to-process",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8334/440/4/671ba879/to-process.png"
-    },
-    {
-     "id": "237392",
-     "name": "To Alter",
-     "url": "https://fontsinuse.com/typefaces/237392/to-alter",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14222/440/4/671ba89b/to-alter.png"
-    },
-    {
-     "id": "98247",
-     "name": "To Blend",
-     "url": "https://fontsinuse.com/typefaces/98247/to-blend",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5583/440/4/671b93cb/to-blend.png"
-    },
-    {
-     "id": "160550",
-     "name": "To Record",
-     "url": "https://fontsinuse.com/typefaces/160550/to-record",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8333/440/4/671ba883/to-record.png"
-    },
-    {
-     "id": "38634",
-     "name": "Ll Unica77",
-     "url": "https://fontsinuse.com/typefaces/38634/ll-unica77",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5056/440/4/5bd035c6/ll-unica77.png"
-    },
-    {
-     "id": "218335",
-     "name": "Ll Geigy",
-     "url": "https://fontsinuse.com/typefaces/218335/ll-geigy",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11445/440/4/642e8b84/ll-geigy.png"
-    },
-    {
-     "id": "191904",
-     "name": "Rapid St",
-     "url": "https://fontsinuse.com/typefaces/191904/rapid-st",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9848/440/4/646e63dc/rapid-st.png"
-    },
-    {
-     "id": "217860",
-     "name": "Store Norske Skandia",
-     "url": "https://fontsinuse.com/typefaces/217860/store-norske-skandia",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11235/440/4/640076d4/store-norske-skandia.png"
-    },
-    {
-     "id": "230901",
-     "name": "Ll Home",
-     "url": "https://fontsinuse.com/typefaces/230901/ll-home",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12435/440/4/6526c352/ll-home.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304337/upto-700xauto/6ad1e2f8/Alternative_Layout_System-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304342/upto-700xauto/6ab17e69/Alternative_Layout_System-a.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304343/upto-700xauto/6ab17e6e/Alternative_Layout_System-b.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304339/upto-700xauto/6ab17e6e/Alternative_Layout_System-2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304340/upto-700xauto/6ab17e6e/Alternative_Layout_System-3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304341/upto-700xauto/6ab17e6e/Alternative_Layout_System-4.jpeg"
-   ],
-   "excerpt": "Alternative Layout Systems is a graphic research project lead by Giliane Cachin that rethinks paragraph formatting, inspired by techniques from Hebrew and Arabic manuscripts to challenge conventional layouts. Created with Adobe’s plugin tools, the project…"
-  },
-  {
-   "id": "80297",
-   "title": "Crumbling Land",
-   "url": "https://fontsinuse.com/uses/80297/crumbling-land",
-   "date": "2026-10-16T08:37:49.000Z",
-   "author": "Murathan Biliktü",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "250295",
-     "name": "Bm Survey",
-     "url": "https://fontsinuse.com/typefaces/250295/bm-survey",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19198/440/4/6ab48c6d/bm-survey.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304786/upto-700xauto/6ab49ada/DSC08514%20Large.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304795/upto-700xauto/6ab49abf/crumbling-land-stills.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304798/upto-700xauto/6ab49ac5/crumbling-land-booklet-16x9.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304790/upto-700xauto/6ab49adf/%20.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304806/upto-700xauto/6ab49fa0/169_entrance_vinyl.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304794/upto-700xauto/6ad1e31e/crumbling-land-phone-wide.png"
-   ],
-   "excerpt": "Crumbling Land is a project studying climate migration’s impact on property and sovereignty in North America. Noah Gotlib is using BM Survey drawn by Biliktü Foundry for the project. Noah asked for a typeface that looked like government forms, close to…"
-  },
-  {
-   "id": "80268",
-   "title": "Cherub Tricho",
-   "url": "https://fontsinuse.com/uses/80268/cherub-tricho",
-   "date": "2026-10-16T08:35:09.000Z",
-   "author": "Atin",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "148015",
-     "name": "Tenor Sans",
-     "url": "https://fontsinuse.com/typefaces/148015/tenor-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7634/440/4/5fe79a48/tenor-sans.png"
-    },
-    {
-     "id": "12",
-     "name": "Neue Haas Grotesk",
-     "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6ad1e1be/neue-haas-grotesk.png"
-    },
-    {
-     "id": "93554",
-     "name": "Inter",
-     "url": "https://fontsinuse.com/typefaces/93554/inter",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
-    },
-    {
-     "id": "42363",
-     "name": "Canela",
-     "url": "https://fontsinuse.com/typefaces/42363/canela",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2874/440/4/57793bfa/canela.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304514/upto-700xauto/6ad1e16c/IMG_9718.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304512/upto-700xauto/6ad1e34f/Artboard%2026.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304513/upto-700xauto/6ad1e187/Artboard%2027.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304519/upto-700xauto/6ab2a7bd/Cherub%20Tricho@300x.jpeg"
-   ],
-   "excerpt": "Cherub Tricho is a premier trichology clinic located in Canary Wharf, London. Strategic branding agency Atin was commissioned to undertake a complete visual evolution, establishing a “Minimalist Physician” persona that balances scientific authority with a…"
   }
  ]
 }
