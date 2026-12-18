@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-17T15:01:12.910Z",
+ "updated": "2026-12-18T14:56:48.015Z",
  "day": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "picks": [
-   "46823",
-   "31898",
-   "76362",
-   "248215",
-   "219875",
-   "246144",
-   "555",
-   "4631",
-   "246163"
+   "32912",
+   "166536",
+   "245651",
+   "38182",
+   "218203",
+   "86938",
+   "250631",
+   "105578",
+   "249472"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-17",
-   "picks": [
-    "250327",
-    "75762",
-    "217362",
-    "169393",
-    "107291",
-    "76",
-    "14581",
-    "34807",
-    "250332"
-   ]
-  },
   {
    "date": "2026-11-18",
    "picks": [
@@ -434,9 +420,274 @@
     "4631",
     "246163"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "picks": [
+    "32912",
+    "166536",
+    "245651",
+    "38182",
+    "218203",
+    "86938",
+    "250631",
+    "105578",
+    "249472"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "80614",
+   "title": "New Provostry fountain at St. Vitus Cathedral, Prague",
+   "url": "https://fontsinuse.com/uses/80614/new-provostry-fountain-at-st-vitus-cathedral-",
+   "date": "2026-12-18T10:47:16.000Z",
+   "author": "Heavyweight",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "47030",
+     "name": "Left",
+     "url": "https://fontsinuse.com/typefaces/47030/left",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8947/440/4/615c7456/left.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306294/upto-700xauto/6ac8e6a3/33d35632-4158-4474-9748-52517ec034df.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306302/upto-700xauto/6ac8f18e/LEFT_%20Prazksyhrad.png",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306295/upto-700xauto/6ac8f18f/b494d25c-0090-4abf-a58d-d2dd513faf1a.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306303/upto-700xauto/6ac8f18f/IMG_9866%202.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306299/upto-700xauto/6ac8f1c3/432b8228-1d94-4817-8655-2958503f2c5a.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306296/upto-700xauto/6ac8f1c3/studio-acht-new-provostry-tomas-slavik-24-1200x1799.jpeg"
+   ],
+   "excerpt": "The New Provostry is a neo-Gothic building beside St. Vitus Cathedral, inside the walled complex of Prague Castle, originally designed by Josef Mocker in 1877. It was seized, partly destroyed and largely abandoned from the 1950s. Ownership returned to the…"
+  },
+  {
+   "id": "79287",
+   "title": "Polar Inertia – π album art",
+   "url": "https://fontsinuse.com/uses/79287/polar-inertia-album-art",
+   "date": "2026-12-18T10:33:43.000Z",
+   "author": "Outline Online",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "244570",
+     "name": "Oo Theran",
+     "url": "https://fontsinuse.com/typefaces/244570/oo-theran",
+     "sample": "https://assets.fontsinuse.com/static/samples/16/15998/440/4/685bdeff/oo-theran.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/304/303539/upto-700xauto/6aa81bcf/SnapInsta-to_734367496_18325802557276699_5761582584519111125_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303542/upto-700xauto/6b250c23/SnapInsta-to_741361306_18325802542276699_8873006814749710833_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303540/upto-700xauto/6aa81c9b/SnapInsta-to_735415695_18325802509276699_6892823571820143758_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303541/upto-700xauto/6aa81c9b/SnapInsta-to_741168838_18325802476276699_4141538774248607890_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303538/upto-700xauto/6aa81c9b/SnapInsta-to_733397829_18325802467276699_2783904844435899731_n.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/304/303547/upto-700xauto/6aa81c9b/SnapInsta-to_619826726_18139820839470319_4662564225597392228_n.jpeg"
+   ],
+   "excerpt": "The final release by Polar Inertia titled π (MTY 3.14) is published by Mama Told Ya (the record label of Anetha) as a limited edition. The eleven-track album is pressed across three neon vinyl records, alongside a slipmat, a book of images and texts, and a…"
+  },
+  {
+   "id": "81595",
+   "title": "2026 REVIVE Calendar",
+   "url": "https://fontsinuse.com/uses/81595/2026-revive-calendar",
+   "date": "2026-12-18T10:23:25.000Z",
+   "author": "WeType Co",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "246620",
+     "name": "Supergolf",
+     "url": "https://fontsinuse.com/typefaces/246620/supergolf",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17328/440/4/694877b2/supergolf.png"
+    },
+    {
+     "id": "124736",
+     "name": "Tosh A",
+     "url": "https://fontsinuse.com/typefaces/124736/tosh-a",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14212/440/4/671b2f19/tosh-a.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311032/upto-700xauto/6b250a0b/Revive%20Calendar-3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311031/upto-700xauto/6b0cd4ef/Revive%20Calendar-4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311033/upto-700xauto/6afc2ba5/Revive%20Calendar-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311034/upto-700xauto/6afc2ba7/Revive%20Calendar-1.jpeg"
+   ],
+   "excerpt": "“REVIVE” is the theme of KUDOS Design Collaboratory 2026 calendar, continuing the studio’s annual tradition of sharing calendars with colleagues and friends: “Following a year marked by fatigue, adaptation, and survival, REVIVE calls for a renewed sense of…"
+  },
+  {
+   "id": "81887",
+   "title": "“Out of Proportion” poster",
+   "url": "https://fontsinuse.com/uses/81887/out-of-proportion-poster",
+   "date": "2026-12-18T10:17:55.000Z",
+   "author": "Nguyen Gobber",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "135158",
+     "name": "Generation Mono",
+     "url": "https://fontsinuse.com/typefaces/135158/generation-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6986/440/4/5f22f8af/generation-mono.png"
+    },
+    {
+     "id": "99681",
+     "name": "Tiny",
+     "url": "https://fontsinuse.com/typefaces/99681/tiny",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5628/440/4/5cd31b41/tiny.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312375/upto-700xauto/6b09b28a/POS-OUT-OF-Foto-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314896/upto-700xauto/6b25074a/Scherm%C2%ADafbeelding%202026-12-18%20om%2011-12-42.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312412/upto-700xauto/6b25074b/POS-OUT-OF-Poster-F24-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312378/upto-700xauto/6b250749/POS-OUT-OF-Foto-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312379/upto-700xauto/6b250746/POS-OUT-OF-Foto-05.jpeg"
+   ],
+   "excerpt": "Poster Safari is a public-space group exhibition held as part of Zurich Design Weeks . For the 2026 edition, participating designers responded to the theme “OUT OF…” with large-format posters extended through augmented reality."
+  },
+  {
+   "id": "81921",
+   "title": "Mundial magazine #31, “The Goals Issue”",
+   "url": "https://fontsinuse.com/uses/81921/mundial-magazine-31-the-goals-issue",
+   "date": "2026-12-18T09:49:37.000Z",
+   "author": "Becky Dore",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "249884",
+     "name": "Golazo",
+     "url": "https://fontsinuse.com/typefaces/249884/golazo",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18869/440/4/6a6c9d82/golazo.png"
+    },
+    {
+     "id": "140530",
+     "name": "Public Sans",
+     "url": "https://fontsinuse.com/typefaces/140530/public-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7208/440/4/5f6cfa30/public-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312710/upto-700xauto/6b2501ba/Screenshot%202026-11-29%20at%2017-06-34.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312707/upto-700xauto/6b0c5c25/Screenshot%202026-11-29%20at%2017-05-11.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314887/upto-700xauto/6b25012c/Scherm%C2%ADafbeelding%202026-12-18%20om%2010-41-33.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312709/upto-700xauto/6b25012c/Screenshot%202026-11-29%20at%2017-06-27.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312711/upto-700xauto/6b25012c/Screenshot%202026-11-29%20at%2017-06-43.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314889/upto-700xauto/6b2505bd/Scherm%C2%ADafbeelding%202026-12-18%20om%2011-06-21.png"
+   ],
+   "excerpt": "Golazo is a retro display typeface inspired by vintage football graphics and classic sporting ephemera. It was used across all four collectible covers of Mundial magazine #31 , “The Goals Issue”, as well as throughout the magazine’s editorial design, art…"
+  },
+  {
+   "id": "81890",
+   "title": "MOUTHPRINT website",
+   "url": "https://fontsinuse.com/uses/81890/mouthprint-website",
+   "date": "2026-12-18T09:35:06.000Z",
+   "author": "George Kroustallis",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "7584",
+     "name": "Trim",
+     "url": "https://fontsinuse.com/typefaces/7584/trim",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4893/440/4/5b8ae21d/trim.png"
+    },
+    {
+     "id": "250255",
+     "name": "ABC Areal",
+     "url": "https://fontsinuse.com/typefaces/250255/abc-areal",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19157/440/4/6aa80c75/abc-areal.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312411/upto-700xauto/6b24ff33/01-launch-homepage.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312408/upto-700xauto/6b24fbae/02-case-cover.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312409/upto-700xauto/6b24fbb8/03-reading.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314885/upto-700xauto/6b24fe83/Screenshot%202026-12-18%20at%2010-28-22%20Worn%20into%20shape%20and%20the%20pebble%20in%20product%20design%20%E2%96%AA%20MOUTHPRINT.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312410/upto-700xauto/6b24fbbc/04-archive.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314886/upto-700xauto/6b24fd0a/Screenshot%202026-12-18%20at%2010-29-22%20About%20MOUTHPRINT%20and%20its%20founders%20%E2%96%AA%20MOUTHPRINT%20groot.jpeg"
+   ],
+   "excerpt": "The homepage during launch week. A single drag across the masthead reveals its ridged lettering."
+  },
+  {
+   "id": "81347",
+   "title": "Valsavarenche Grand Paradis",
+   "url": "https://fontsinuse.com/uses/81347/valsavarenche-grand-paradis",
+   "date": "2026-12-18T09:20:08.000Z",
+   "author": "Sarah Schroeder",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248188",
+     "name": "Bárur",
+     "url": "https://fontsinuse.com/typefaces/248188/barur",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18085/440/4/69ea0b3e/barur.png"
+    },
+    {
+     "id": "250404",
+     "name": "ALT Nadrey",
+     "url": "https://fontsinuse.com/typefaces/250404/alt-nadrey",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19309/440/4/6ac628c2/alt-nadrey.png"
+    },
+    {
+     "id": "219915",
+     "name": "Instrument Serif",
+     "url": "https://fontsinuse.com/typefaces/219915/instrument-serif",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11812/440/4/648c6044/instrument-serif.png"
+    },
+    {
+     "id": "26193",
+     "name": "PRINTF",
+     "url": "https://fontsinuse.com/typefaces/26193/printf",
+     "sample": "https://assets.fontsinuse.com/static/renders/30/26193/400/4/6b24fac9/printf.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314881/upto-700xauto/6b24f842/Screenshot%202026-12-18%20at%2010-08-35%20Valsavarenche%20groot.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314882/upto-700xauto/6b24f8d6/Screenshot%202026-12-18%20at%2010-11-24%20Valsavarenche%20Parco%20Nazionale%20Gran%20Paradiso%20Valle%20d%27Aosta%20groot.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314884/upto-700xauto/6b24f99c/Screenshot%202026-12-18%20at%2010-14-12%20Valsavarenche%20Parco%20Nazionale%20Gran%20Paradiso%20Valle%20d%27Aosta.png",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309866/upto-700xauto/6b24f842/Bildschirmfoto-2026-11-06-um-14-31-06-web.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309854/upto-700xauto/6b24f842/Bildschirmaufnahme%202026-11-06%20um%2014-40-24.quicktime",
+    "https://assets.fontsinuse.com/static/use-media-items/310/309858/upto-700xauto/6b24f842/Bildschirmfoto%202026-11-06%20um%2014-32-13.png"
+   ],
+   "excerpt": "Valsavarenche is a wild valley along the Savara River in Italy’s Aosta Valley, set inside Gran Paradiso National Park. The municipality’s new website , with creative direction by Enrico Granzotto ( Vault Studio ), invites visitors to explore its trails,…"
+  },
+  {
+   "id": "81937",
+   "title": "Neredeyim?",
+   "url": "https://fontsinuse.com/uses/81937/neredeyim",
+   "date": "2026-12-18T09:02:29.000Z",
+   "author": "Ali Emre Doğramacı",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "314",
+     "name": "Romana",
+     "url": "https://fontsinuse.com/typefaces/314/romana",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6807/440/4/5eeb662a/romana.png"
+    },
+    {
+     "id": "1160",
+     "name": "Univers",
+     "url": "https://fontsinuse.com/typefaces/1160/univers",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1160/400/4/6b24f6a6/univers.png"
+    },
+    {
+     "id": "31989",
+     "name": "Bebas Neue",
+     "url": "https://fontsinuse.com/typefaces/31989/bebas-neue",
+     "sample": "https://assets.fontsinuse.com/static/renders/141/31989/400/4/6b24f6a6/bebas-neue.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312859/upto-700xauto/6b0d78e3/Neredeyim-.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312856/upto-700xauto/6b24f66e/poster.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312855/upto-700xauto/6b24f671/poster2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312854/upto-700xauto/6b24f674/poster4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312853/upto-700xauto/6b24f677/poster5.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312852/upto-700xauto/6b0d70d8/poster3.png"
+   ],
+   "excerpt": "Neredeyim? (“Where Am I?”) was a screening program presented by Fol Sinema and curated by Burak Çevik. Held at Aynalıgeçit in Istanbul in May 2017, the program featured five films, each with a poster designed for this event: Özden Demir’s Otoportre , Bahar…"
+  },
   {
    "id": "82244",
    "title": "Simon Fraser University signage",
@@ -591,8 +842,8 @@
   },
   {
    "id": "81239",
-   "title": "Ibrahim Mahama – Le temps des récoltes",
-   "url": "https://fontsinuse.com/uses/81239/ibrahim-mahama-le-temps-des-recoltes",
+   "title": "Ibrahim Mahama – The Harvest Season / Le temps des récoltes",
+   "url": "https://fontsinuse.com/uses/81239/ibrahim-mahama-the-harvest-season-le-temps-de",
    "date": "2026-12-17T07:53:04.000Z",
    "author": "Store Norske Skriftkompani",
    "staffPick": false,
@@ -607,7 +858,7 @@
      "id": "194848",
      "name": "ABC Marist",
      "url": "https://fontsinuse.com/typefaces/194848/abc-marist",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11066/440/4/63c510b3/abc-marist.png"
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11066/440/4/6b24021d/abc-marist.png"
     }
    ],
    "images": [
@@ -679,12 +930,12 @@
     }
    ],
    "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/313/312514/upto-700xauto/6b23c557/3_5fa93b16de00f121fbadf36305065bfe48e90416-1500x2000.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/315/314718/upto-700xauto/6b23c60e/000TM2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/312513/upto-700xauto/6b23c557/2_6eae68c5eef6595deee1446999fa6e66bf0f8b71-1500x2000.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/312522/upto-700xauto/6b23c556/9_c4d096b1e7667e515ab9fd92dcf55f2127a289d3-3000x2000.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/312525/upto-700xauto/6b23c556/b9c838271e3502c05e76d94858c91ab72bc7c943-3000x2000%20%282%29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/312534/upto-700xauto/6b23c557/thumbnail%20%285%29.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/313/312525/upto-700xauto/6b240c6a/b9c838271e3502c05e76d94858c91ab72bc7c943-3000x2000%20%282%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312514/upto-700xauto/6b240c6a/3_5fa93b16de00f121fbadf36305065bfe48e90416-1500x2000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314718/upto-700xauto/6b240c69/000TM2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312513/upto-700xauto/6b240c80/2_6eae68c5eef6595deee1446999fa6e66bf0f8b71-1500x2000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312534/upto-700xauto/6b240c76/thumbnail%20%285%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312530/upto-700xauto/6b240c77/thumbnail%20%2810%29.jpeg"
    ],
    "excerpt": "The Mandarin is an all-day café at 113 Madison Street in Two Bridges, on the edge of Manhattan’s Chinatown, New York City. It began as the Lucky Bar, a black mobile espresso cart for shoots and events, before opening its brick-and-mortar space in late…"
   },
@@ -19269,226 +19520,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/308/307408/upto-700xauto/6ad496fe/54936607390_b5e43c139c_6k.jpeg"
    ],
    "excerpt": "In 1948 the Sheffield based iron and steel conglomerate United Steel Companies issued a series of twelve adverts based on the theme of “Trade Winds”; using the dictionary meaning alongside John Masefield ’s poem of the same name ten artists were…"
-  },
-  {
-   "id": "80680",
-   "title": "Café de Pont, Amsterdam",
-   "url": "https://fontsinuse.com/uses/80680/cafe-de-pont-amsterdam",
-   "date": "2026-10-17T14:56:45.000Z",
-   "author": "Richard Keijzer",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245037",
-     "name": "Mokum Tooneel",
-     "url": "https://fontsinuse.com/typefaces/245037/mokum-tooneel",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16341/440/4/6891e02d/mokum-tooneel.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306564/upto-700xauto/6acdff98/image.png"
-   ],
-   "excerpt": "The owner of this café in Amsterdam-Noord put the name on the façade. And then the place was sold. It turned out that the new owner did not like the typeface, so it got pulled down again"
-  },
-  {
-   "id": "80762",
-   "title": "New Chinatown Chinese Restaurant sign",
-   "url": "https://fontsinuse.com/uses/80762/new-chinatown-chinese-restaurant-sign",
-   "date": "2026-10-17T14:53:44.000Z",
-   "author": "gladys magnus",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "1546",
-     "name": "Df Yan Kai",
-     "url": "https://fontsinuse.com/typefaces/1546/df-yan-kai",
-     "sample": "https://assets.fontsinuse.com/static/renders/2/1546/400/4/6ad5c6fb/df-yan-kai.png"
-    },
-    {
-     "id": "4336",
-     "name": "Peignot",
-     "url": "https://fontsinuse.com/typefaces/4336/peignot",
-     "sample": "https://assets.fontsinuse.com/static/renders/5/4336/400/4/6ad38bf9/peignot.png"
-    },
-    {
-     "id": "4291",
-     "name": "Minion",
-     "url": "https://fontsinuse.com/typefaces/4291/minion",
-     "sample": "https://assets.fontsinuse.com/static/renders/14/4291/400/4/6ad38bf9/minion.png"
-    },
-    {
-     "id": "250508",
-     "name": "Df Li Shu",
-     "url": "https://fontsinuse.com/typefaces/250508/df-li-shu",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19403/440/4/6ad5bff3/df-li-shu.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307043/upto-700xauto/6ad38c0a/IMG_1803.jpeg"
-   ],
-   "excerpt": "Located in Chicago’s Chinatown, this restaurant has been open since 2013 and serves northern and northeastern Chinese cuisine. The logo is in Peignot . On the sign, it’s accompanied by what appears to be Minion Italic with added stroke. The Chinese fonts…"
-  },
-  {
-   "id": "79954",
-   "title": "Tom and Jerry (2021) credits",
-   "url": "https://fontsinuse.com/uses/79954/tom-and-jerry-2021-credits",
-   "date": "2026-10-17T14:53:14.000Z",
-   "author": "Daniel Dell",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "238882",
-     "name": "Shermlock",
-     "url": "https://fontsinuse.com/typefaces/238882/shermlock",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16085/440/4/686f7afd/shermlock.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302944/upto-700xauto/6aa220bc/IMG_0098.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302945/upto-700xauto/6aa220bd/IMG_0099.jpeg"
-   ],
-   "excerpt": "Tom and Jerry , released as Tom & Jerry: The Movie in some territories, is a 2021 American comedy film based on the cartoon characters Tom and Jerry created by William Hanna and Joseph Barbera . Produced by Warner Animation Group , it is the second…"
-  },
-  {
-   "id": "80760",
-   "title": "Alex Augustus – “Among the Dead and the Living” single cover",
-   "url": "https://fontsinuse.com/uses/80760/alex-augustus-among-the-dead-and-the-living-s",
-   "date": "2026-10-17T10:39:52.000Z",
-   "author": "Alexandra Brown",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "4981",
-     "name": "Castellar",
-     "url": "https://fontsinuse.com/typefaces/4981/castellar",
-     "sample": "https://assets.fontsinuse.com/static/renders/5/4981/400/4/6ad35079/castellar.png"
-    },
-    {
-     "id": "44265",
-     "name": "Atf Headline Gothic",
-     "url": "https://fontsinuse.com/typefaces/44265/atf-headline-gothic",
-     "sample": "https://assets.fontsinuse.com/static/samples/16/15119/440/4/6813a697/atf-headline-gothic.png"
-    },
-    {
-     "id": "250498",
-     "name": "Special Gothic",
-     "url": "https://fontsinuse.com/typefaces/250498/special-gothic",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19389/440/4/6ad34c68/special-gothic.png"
-    },
-    {
-     "id": "1712",
-     "name": "Century Oldstyle",
-     "url": "https://fontsinuse.com/typefaces/1712/century-oldstyle",
-     "sample": "https://assets.fontsinuse.com/static/renders/36/1712/400/4/6ad35079/century-oldstyle.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307038/upto-700xauto/6ad103ac/Alex_Augustus_Cover_1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307040/upto-700xauto/6ad103be/Folio.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307041/upto-700xauto/6ad103be/Name%20Plate.png"
-   ],
-   "excerpt": "Sleeve for “ Among the Dead and the Living ”, the debut single from Alex Augustus , released September 18, 2026 on Night Watch Press."
-  },
-  {
-   "id": "80763",
-   "title": "Simo Laiho – Uusimmat Hammond Hitit album art",
-   "url": "https://fontsinuse.com/uses/80763/simo-laiho-uusimmat-hammond-hitit-album-art",
-   "date": "2026-10-17T10:00:26.000Z",
-   "author": "Miikka Rusi",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "1781",
-     "name": "Gillies Gothic",
-     "url": "https://fontsinuse.com/typefaces/1781/gillies-gothic",
-     "sample": "https://assets.fontsinuse.com/static/renders/2/1781/400/4/6ad3473b/gillies-gothic.png"
-    },
-    {
-     "id": "9204",
-     "name": "Premier Shaded",
-     "url": "https://fontsinuse.com/typefaces/9204/premier-shaded",
-     "sample": "https://assets.fontsinuse.com/static/renders/9/9204/400/4/6ad3473b/premier-shaded.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307044/upto-700xauto/6ad11382/1900x1900-000000-80-0-0.jpeg"
-   ],
-   "excerpt": "Say hello to Simo Laiho – the Finnish Hammond organ legend! The music crazes of the 1960s and ’70s cannot be discussed without mentioning the enormous popularity of so-called easy listening records. James Last, Frank Valdor, Klaus Wunderlich and their…"
-  },
-  {
-   "id": "80717",
-   "title": "Eye to Eye – Eye to Eye album art",
-   "url": "https://fontsinuse.com/uses/80717/eye-to-eye-eye-to-eye-album-art",
-   "date": "2026-10-17T09:07:47.000Z",
-   "author": "ronin",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "1805",
-     "name": "ITC Kabel",
-     "url": "https://fontsinuse.com/typefaces/1805/itc-kabel",
-     "sample": "https://assets.fontsinuse.com/static/renders/2/1805/400/4/6ad33ae4/itc-kabel.png"
-    },
-    {
-     "id": "21113",
-     "name": "Horley Old Style",
-     "url": "https://fontsinuse.com/typefaces/21113/horley-old-style",
-     "sample": "https://assets.fontsinuse.com/static/renders/42/21113/400/4/6ad33ae4/horley-old-style.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306787/upto-700xauto/6acfa0fc/lp_eye-to-eye_eye-to-eye_0000.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306788/upto-700xauto/6acfa134/lp_eye-to-eye_eye-to-eye_0001.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306789/upto-700xauto/6acfa136/lp_eye-to-eye_eye-to-eye_0002.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306790/upto-700xauto/6acfa137/lp_eye-to-eye_eye-to-eye_0003.jpeg"
-   ],
-   "excerpt": "Self-titled debut album of the band Eye to Eye , a duo consisting of pianist Julian Marshall and singer Deborah Berg. “Nice Girls” is a favorite of mine from this album."
-  },
-  {
-   "id": "80787",
-   "title": "Coke Escovedo – Comin’ At Ya! album cover",
-   "url": "https://fontsinuse.com/uses/80787/coke-escovedo-comin-at-ya-album-cover",
-   "date": "2026-10-17T09:04:00.000Z",
-   "author": "TSFan2025's Videos",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "3966",
-     "name": "Shatter",
-     "url": "https://fontsinuse.com/typefaces/3966/shatter",
-     "sample": "https://assets.fontsinuse.com/static/renders/10/3966/400/4/6ad343b9/shatter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307319/upto-700xauto/6ad341b9/Coke%20Escovedo.jpeg"
-   ],
-   "excerpt": "Comin’ at Ya! is the second album by former Santana and Azteca band member Coke Escovedo . It was produced by Patrick Gleeson and released in 1976."
-  },
-  {
-   "id": "77560",
-   "title": "Jerry Reed – I’m Movin’ On album art",
-   "url": "https://fontsinuse.com/uses/77560/jerry-reed-i-m-movin-on-album-art-1",
-   "date": "2026-10-17T09:03:35.000Z",
-   "author": "Javi Gonzalez",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "32720",
-     "name": "Gothic (Nesbitt)",
-     "url": "https://fontsinuse.com/typefaces/32720/gothic-nesbitt",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1496/440/4/570e20d6/gothic-nesbitt.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/292/291533/upto-700xauto/6a09174d/lp_im-movin-on_jerry-reed_0000.jpeg"
-   ],
-   "excerpt": "Jerry Reed ’s I’m Movin’ On is a country-folk compilation album released in 1971 on Harmony Records . This album features his song that were recorded for Columbia Records between 1961 and 1963. His name and title are set in Gothic (Nesbitt) with the song…"
   }
  ]
 }
