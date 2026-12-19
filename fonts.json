@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-18T14:56:48.015Z",
+ "updated": "2026-12-19T14:03:03.419Z",
  "day": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "picks": [
-   "32912",
-   "166536",
-   "245651",
-   "38182",
-   "218203",
-   "86938",
-   "250631",
-   "105578",
-   "249472"
+   "121636",
+   "245973",
+   "42288",
+   "166526",
+   "233745",
+   "250506",
+   "2124",
+   "245226",
+   "31668"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-18",
-   "picks": [
-    "121636",
-    "98241",
-    "4970",
-    "141678",
-    "250328",
-    "159385",
-    "7244",
-    "145690",
-    "217644"
-   ]
-  },
   {
    "date": "2026-11-19",
    "picks": [
@@ -434,9 +420,185 @@
     "105578",
     "249472"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "picks": [
+    "121636",
+    "245973",
+    "42288",
+    "166526",
+    "233745",
+    "250506",
+    "2124",
+    "245226",
+    "31668"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81940",
+   "title": "Victorien Sardou – Journal des expositions / Spiritisme",
+   "url": "https://fontsinuse.com/uses/81940/victorien-sardou-journal-des-expositions-spir",
+   "date": "2026-12-19T06:37:22.000Z",
+   "author": "Alex Slobzheninov",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250812",
+     "name": "Lb Qwerty",
+     "url": "https://fontsinuse.com/typefaces/250812/lb-qwerty",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19689/440/4/6b076727/lb-qwerty.png"
+    },
+    {
+     "id": "27836",
+     "name": "Shelley Script",
+     "url": "https://fontsinuse.com/typefaces/27836/shelley-script",
+     "sample": "https://assets.fontsinuse.com/static/renders/35/27836/400/4/6b262623/shelley-script.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312896/upto-700xauto/6b262818/B_20250411120426_b2-20250411110439-dsc-4608b-2-photo-fabrice-gousset-courtesy-loevenbruck-paris-copie-copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312897/upto-700xauto/6b0da1ba/B_20241023111025_dsc-4600a-photo-fabrice-gousset-courtesy-loevenbruck-paris-copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312898/upto-700xauto/6b0da1ba/B_20241023111012_dsc-4601a-photo-fabrice-gousset-courtesy-loevenbruck-paris-copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312899/upto-700xauto/6b0da1ba/B_20241023111017_dsc-4602a-photo-fabrice-gousset-courtesy-loevenbruck-paris-copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312900/upto-700xauto/6b0da1ba/B_20241026111048_dsc-4600a-22-photo-fabrice-gousset-courtesy-loevenbruck-paris-copie-3.jpeg"
+   ],
+   "excerpt": "The Journal des expositions (exhibition journal) covers and documents the programming of the new space for Galerie Loevenbruck, Paris."
+  },
+  {
+   "id": "81587",
+   "title": "Just Burger",
+   "url": "https://fontsinuse.com/uses/81587/just-burger",
+   "date": "2026-12-19T06:36:10.000Z",
+   "author": "Gaspar Muñoz",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "251010",
+     "name": "Rosso Rounded",
+     "url": "https://fontsinuse.com/typefaces/251010/rosso-rounded",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19800/440/4/6b2624dd/rosso-rounded.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310983/upto-700xauto/6afb3c7f/jb_portada.png",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310981/upto-700xauto/6afb3894/CHD2025-JUSTBURGER-007-1024x576.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310984/upto-700xauto/6afb3885/jb-imagen-2-2048x1536.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310985/upto-700xauto/6afb3886/jb-imagen-4-2048x1536.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310987/upto-700xauto/6afb38d5/oGuFwpmQ2vRHwRDYK-x-1400.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310986/upto-700xauto/6afb38d5/just_burger_manualdemarca_v1_25marzo_1010-067.jpeg"
+   ],
+   "excerpt": "Full rebranding and visual identity for Just Burger , a Chilean burger restaurant chain, developed by design studio 10:10 . Although the brand already had an established product and a loyal customer base, it needed a distinctive visual voice capable of…"
+  },
+  {
+   "id": "78635",
+   "title": "How to Win a Trade War: An Economic Guide for an Anxious World by Soumaya Keynes and Chad Bown",
+   "url": "https://fontsinuse.com/uses/78635/how-to-win-a-trade-war-an-economic-guide-for-",
+   "date": "2026-12-19T06:19:39.000Z",
+   "author": "Aubrey Hays, Frere-Jones Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "2247",
+     "name": "Interstate",
+     "url": "https://fontsinuse.com/typefaces/2247/interstate",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3301/440/4/5889bc0d/interstate.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/297/296688/upto-700xauto/6b262205/How%20To%20Win%20A%20Trade%20War_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/297/296689/upto-700xauto/6a43ce4c/How%20To%20Win%20A%20Trade%20War_02.jpeg"
+   ],
+   "excerpt": "How to Win a Trade War: An Economic Guide for an Anxious World by Soumaya Keynes and Chad P. Bown comes with a cover designed by James Annal, Art and Design Director at Pan Macmillan. The cover typeface is Interstate by Frere-Jones Type ."
+  },
+  {
+   "id": "81961",
+   "title": "Faire Écho, Faire École, “We”",
+   "url": "https://fontsinuse.com/uses/81961/faire-echo-faire-ecole-we",
+   "date": "2026-12-19T06:18:59.000Z",
+   "author": "Arthur Polti",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "183807",
+     "name": "Insitu",
+     "url": "https://fontsinuse.com/typefaces/183807/insitu",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9571/440/4/6204d3fb/insitu.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312999/upto-700xauto/6b0eae49/FontsInUse-Post-FaireEcho.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313002/upto-700xauto/6b2620c7/FontsInUse-Post-FaireEcho4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313001/upto-700xauto/6b0eab6b/FontsInUse-Post-FaireEcho3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313003/upto-700xauto/6b0eab70/FontsInUse-Post-FaireEcho5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313004/upto-700xauto/6b0eab70/FontsInUse-Post-FaireEcho6.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/313000/upto-700xauto/6b0eab6f/FontsInUse-Post-FaireEcho2.jpeg"
+   ],
+   "excerpt": "Faire Écho, Faire École , themed “We,” is a collaborative journal produced as part of the Master’s in Social Design & Ethics at the Fonderie de l’Image campus. This group project, focused on the toponymy of the Coutures neighborhood in Bagnolet, is based…"
+  },
+  {
+   "id": "81860",
+   "title": "Eclipse 2026",
+   "url": "https://fontsinuse.com/uses/81860/eclipse-2026",
+   "date": "2026-12-19T05:59:27.000Z",
+   "author": "Bomba",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250515",
+     "name": "Bomba Narcotic",
+     "url": "https://fontsinuse.com/typefaces/250515/bomba-narcotic",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19404/440/4/6ad60298/bomba-narcotic.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312910/upto-700xauto/6b0da9f4/2610_Portfolio-NM_28_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312911/upto-700xauto/6b0daa22/Eclipse26_Post_2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312914/upto-700xauto/6b0dac95/repro_nathan-102.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312913/upto-700xauto/6b0dac95/2610_Portfolio_ZW-NM-17.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312912/upto-700xauto/6b0dac95/Eclipse26_Post_7.jpeg"
+   ],
+   "excerpt": "Eclipse is a music video event in held in The Groove , Geneva. Driven by the name of the event, we created the poster for the 2026 edition by separating, offsetting and overlapping layers of black and white, both physically with varnish and white ink and…"
+  },
+  {
+   "id": "81186",
+   "title": "Grey Is the Cube, Blue the Ellipse at MCA",
+   "url": "https://fontsinuse.com/uses/81186/grey-is-the-cube-blue-the-ellipse-at-mca",
+   "date": "2026-12-19T05:53:07.000Z",
+   "author": "Manau Quellec",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250028",
+     "name": "Zeyond Stencil",
+     "url": "https://fontsinuse.com/typefaces/250028/zeyond-stencil",
+     "sample": "https://assets.fontsinuse.com/static/renders/395/250028/400/4/6b261bc4/zeyond-stencil.png"
+    },
+    {
+     "id": "74741",
+     "name": "Stunt",
+     "url": "https://fontsinuse.com/typefaces/74741/stunt",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4214/440/4/5a6f39c5/stunt.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308997/upto-700xauto/6ae3e017/ZeyondStencil_inuse_05.png",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308996/upto-700xauto/6ae3e019/ZeyondStencil_inuse_04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308999/upto-700xauto/6ae3e08b/ZeyondStencil_inuse_03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308993/upto-700xauto/6ae74fc2/ZeyondStencil_inuse_01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308994/upto-700xauto/6ae3e017/ZeyondStencil_inuse_02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308998/upto-700xauto/6b261ae0/ZeyondStencil_inuse_06.png"
+   ],
+   "excerpt": "On the invitation of the Beyond the post-soviet collective , Danylo Halkin, originally from Dnipro, Ukraine, presents an installation of Soviet-era stained glass works at the Maison de la Culture in Amiens (MCA). Carefully evacuated from eastern Ukraine…"
+  },
   {
    "id": "80614",
    "title": "New Provostry fountain at St. Vitus Cathedral, Prague",
@@ -19314,212 +19476,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305254/upto-700xauto/6abcf94d/abattre-les-arbres-pia-melissa-laroche-phenicusa-press-book.png"
    ],
    "excerpt": "Abattre les arbres, boucher les fontaines, renverser les pierres is a collection of four chapters from a graphic story drawn and self-published by French artist Pia-Mélissa Laroche in 2021. The book was published in 2023 by Phenicusa Press . It was printed…"
-  },
-  {
-   "id": "80872",
-   "title": "E. Knappe invoices",
-   "url": "https://fontsinuse.com/uses/80872/e-knappe-invoices",
-   "date": "2026-10-18T11:47:00.000Z",
-   "author": "Florian Hardwig",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "38692",
-     "name": "Admiral",
-     "url": "https://fontsinuse.com/typefaces/38692/admiral-woellmer",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1662/440/4/570e20f2/admiral-woellmer.png"
-    },
-    {
-     "id": "250504",
-     "name": "Titus-Zirkular",
-     "url": "https://fontsinuse.com/typefaces/250504/titus-zirkular",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19398/440/4/6ad4e024/titus-zirkular.png"
-    },
-    {
-     "id": "250505",
-     "name": "Antiqua breitfett",
-     "url": "https://fontsinuse.com/typefaces/250505/antiqua-breitfett",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19399/440/4/6ad62cf8/antiqua-breitfett.png"
-    },
-    {
-     "id": "89",
-     "name": "Cheltenham",
-     "url": "https://fontsinuse.com/typefaces/89/cheltenham",
-     "sample": "https://assets.fontsinuse.com/static/renders/12/89/400/4/6ad51373/cheltenham.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307423/upto-700xauto/6ad51105/E-%20Knappe%201921.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307421/upto-700xauto/6ad51117/E-%20Knappe%201922.jpeg"
-   ],
-   "excerpt": "In early 20th-century Germany, coming up with a brand name was a piece of cake. You’re called Eduard Schopf? Alright, your company is EduScho . You are Hans Riegel, based in Bonn? Easy: do business as HaRiBo . E. Knappe’s Ekata is a lesser known example,…"
-  },
-  {
-   "id": "80850",
-   "title": "Otto Kitzing invoice",
-   "url": "https://fontsinuse.com/uses/80850/otto-kitzing-invoice",
-   "date": "2026-10-18T11:45:00.000Z",
-   "author": "Florian Hardwig",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "118336",
-     "name": "Freihand-Kursiv",
-     "url": "https://fontsinuse.com/typefaces/118336/freihand-kursiv",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6341/440/4/5e35ff19/freihand-kursiv.png"
-    },
-    {
-     "id": "7239",
-     "name": "Bernhard-Antiqua",
-     "url": "https://fontsinuse.com/typefaces/7239/bernhard-antiqua",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2802/440/4/6925a36d/bernhard-antiqua.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307366/upto-700xauto/6ad51ba7/Otto%20Kitzing.jpeg"
-   ],
-   "excerpt": "In 1930, Otto Kitzing’s cigar factory in Leisnig, Saxony, was run by Werner Kitzing. Erich Hesse from Möbertitz near Zschaitz ordered half a package of “Siegesfahrt” (“victory ride”) cigars. The invoice is set in five sizes of Freihand-Kursiv ( Genzsch &…"
-  },
-  {
-   "id": "80217",
-   "title": "Fahrney’s Blood Cleanser trade card and envelope",
-   "url": "https://fontsinuse.com/uses/80217/fahrney-s-blood-cleanser-trade-card-and-envel",
-   "date": "2026-10-18T11:29:34.000Z",
-   "author": "Richard Sheaff",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "227907",
-     "name": "Antique",
-     "url": "https://fontsinuse.com/typefaces/227907/antique-egyptian",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19396/440/4/6ad3cb14/antique-egyptian.png"
-    },
-    {
-     "id": "4970",
-     "name": "Modern/Scotch",
-     "url": "https://fontsinuse.com/typefaces/4970/modern-and-scotch",
-     "sample": "https://assets.fontsinuse.com/static/renders/5/4970/400/4/6ad4ad9f/modern-and-scotch.png"
-    },
-    {
-     "id": "40821",
-     "name": "Antique Extended",
-     "url": "https://fontsinuse.com/typefaces/40821/antique-extended-light",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4966/440/4/5f5de150/antique-extended-light.png"
-    },
-    {
-     "id": "10139",
-     "name": "French Clarendon",
-     "url": "https://fontsinuse.com/typefaces/10139/french-clarendon",
-     "sample": "https://assets.fontsinuse.com/static/renders/44/10139/400/4/6ad4ad9f/french-clarendon.png"
-    },
-    {
-     "id": "250503",
-     "name": "Ornamented Msandj",
-     "url": "https://fontsinuse.com/typefaces/250503/ornamented-msandj",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19397/440/4/6ad4a76a/ornamented-msandj.png"
-    },
-    {
-     "id": "7251",
-     "name": "Unidentified Typeface",
-     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304304/upto-700xauto/6ad4aacf/Fahrney%27sBloodCleanser400.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304322/upto-700xauto/6ad4ab0a/Nauvoo%20Neighbor8-28-1844.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304326/upto-700xauto/6ad4a9d5/DrFahrney%27sAdCvr150.jpeg"
-   ],
-   "excerpt": "“A Sure Blood Cleanser” uses an Antique for the title and a Modern/Scotch for most of the “body text”. Note the asterisks used as buttons, as well as the manicules as (tiny) hands."
-  },
-  {
-   "id": "80644",
-   "title": "“Anti-Poking Your Nose Into Other People’s Business Society” acquaintance card",
-   "url": "https://fontsinuse.com/uses/80644/anti-poking-your-nose-into-other-people-s-bus",
-   "date": "2026-10-18T09:59:05.000Z",
-   "author": "",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "250447",
-     "name": "Cameo",
-     "url": "https://fontsinuse.com/typefaces/250447/cameo",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19392/440/4/6ad3ab50/cameo.png"
-    },
-    {
-     "id": "235451",
-     "name": "Antique Extended Bold",
-     "url": "https://fontsinuse.com/typefaces/235451/antique-extended-bold",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13649/440/4/668cd990/antique-extended-bold.png"
-    },
-    {
-     "id": "250452",
-     "name": "Card Text",
-     "url": "https://fontsinuse.com/typefaces/250452/card-text",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19393/440/4/6ad3ae43/card-text.png"
-    },
-    {
-     "id": "40871",
-     "name": "Celtic",
-     "url": "https://fontsinuse.com/typefaces/40871/celtic",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4687/440/4/5b1cc74d/celtic.png"
-    },
-    {
-     "id": "4970",
-     "name": "Modern And Scotch",
-     "url": "https://fontsinuse.com/typefaces/4970/modern-and-scotch",
-     "sample": "https://assets.fontsinuse.com/static/renders/5/4970/400/4/6ad4ad9f/modern-and-scotch.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306436/upto-700xauto/6ad3b18a/52064835835_a2d6a4388f_c.jpeg"
-   ],
-   "excerpt": "A nineteenth-century acquaintance card . For other versions of this card, see Anti-Poke Your Nose Into Other People's Business Society and Anti-Poke Your Nose Into Other People's Business Society ."
-  },
-  {
-   "id": "20887",
-   "title": "Kuno Drossbach invoice",
-   "url": "https://fontsinuse.com/uses/20887/kuno-drossbach-invoice",
-   "date": "2026-10-18T09:58:17.000Z",
-   "author": "",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "31741",
-     "name": "Schelter-Antiqua",
-     "url": "https://fontsinuse.com/typefaces/31741/schelter-antiqua",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7636/440/4/5fe85608/schelter-antiqua.png"
-    }
-   ],
-   "images": [],
-   "excerpt": "Kuno Drossbach had a factory for egg-based pastry in Nuremberg, Germany. The company also was a wholesaler of milled goods, legumes, and colonial goods. In 1924, their invoice was set in Schelter-Antiqua ."
-  },
-  {
-   "id": "73695",
-   "title": "Trade Winds publicity book by United Steel Companies Limited",
-   "url": "https://fontsinuse.com/uses/73695/trade-winds-publicity-book-by-united-steel-co",
-   "date": "2026-10-18T09:56:37.000Z",
-   "author": "",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "5196",
-     "name": "Elizabeth",
-     "url": "https://fontsinuse.com/typefaces/5196/elizabeth",
-     "sample": "https://assets.fontsinuse.com/static/renders/15/5196/400/4/6ad4b0a6/elizabeth.png"
-    },
-    {
-     "id": "5117",
-     "name": "Times New Roman",
-     "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
-     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6ad497d6/times-new-roman.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/274/273738/upto-700xauto/6ad497eb/54936609090_def1b5daf3_5k.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307408/upto-700xauto/6ad496fe/54936607390_b5e43c139c_6k.jpeg"
-   ],
-   "excerpt": "In 1948 the Sheffield based iron and steel conglomerate United Steel Companies issued a series of twelve adverts based on the theme of “Trade Winds”; using the dictionary meaning alongside John Masefield ’s poem of the same name ten artists were…"
   }
  ]
 }
