@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-19T14:03:03.419Z",
+ "updated": "2026-12-20T14:25:12.103Z",
  "day": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "picks": [
-   "121636",
-   "245973",
-   "42288",
-   "166526",
-   "233745",
-   "250506",
-   "2124",
-   "245226",
-   "31668"
+   "15666",
+   "89",
+   "81107",
+   "115549",
+   "132627",
+   "12494",
+   "41858",
+   "130696",
+   "236081"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-19",
-   "picks": [
-    "89627",
-    "44",
-    "236081",
-    "130696",
-    "250264",
-    "94693",
-    "10139",
-    "184127",
-    "184128"
-   ]
-  },
   {
    "date": "2026-11-20",
    "picks": [
@@ -434,9 +420,332 @@
     "245226",
     "31668"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "picks": [
+    "15666",
+    "89",
+    "81107",
+    "115549",
+    "132627",
+    "12494",
+    "41858",
+    "130696",
+    "236081"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82395",
+   "title": "Gebrauchsgraphik, vol. 6, issue 9, September 1929",
+   "url": "https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9",
+   "date": "2026-12-20T14:13:00.000Z",
+   "author": "Fonts In Use Staff",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "840",
+     "name": "Beton",
+     "url": "https://fontsinuse.com/typefaces/840/beton",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/840/400/4/6b27c67d/beton.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315009/upto-700xauto/6b26bb1e/55716940213_9a929300b4_k.jpeg"
+   ],
+   "excerpt": "Gebrauchsgraphik was a trade journal for commercial art founded in 1924 by H.K. Frenzel (1882–1937) as the precursor of Das Plakat . “Starting in 1927, Gebrauchsgraphik was published bilingually in German and English, and the German title was accompanied…"
+  },
+  {
+   "id": "82038",
+   "title": "“Was geht es Dich an!?” coaster",
+   "url": "https://fontsinuse.com/uses/82038/was-geht-es-dich-an-coaster",
+   "date": "2026-12-20T14:06:00.000Z",
+   "author": "Guido Kühn",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "40826",
+     "name": "Adagio",
+     "url": "https://fontsinuse.com/typefaces/40826/adagio",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2182/440/4/570e2151/adagio.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313389/upto-700xauto/6b27c5b8/DSCF3496.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313332/upto-700xauto/6b12e6d4/DSCF3480.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313390/upto-700xauto/6b141426/DSCF3492.jpeg"
+   ],
+   "excerpt": "An ordinary beer coaster as an artistic intervention in public space. In English, the text reads:"
+  },
+  {
+   "id": "82337",
+   "title": "The Classic Performances of Ten Years After album art",
+   "url": "https://fontsinuse.com/uses/82337/the-classic-performances-of-ten-years-after-a",
+   "date": "2026-12-20T13:25:24.000Z",
+   "author": "Ryan Brotherston",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "12494",
+     "name": "Quaint",
+     "url": "https://fontsinuse.com/typefaces/12494/quaint-desdemona",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/647/440/4/5fe8e822/quaint-desdemona.png"
+    },
+    {
+     "id": "132627",
+     "name": "Eightway",
+     "url": "https://fontsinuse.com/typefaces/132627/eightway",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11713/440/4/6470af38/eightway.png"
+    },
+    {
+     "id": "41858",
+     "name": "Quill Pen",
+     "url": "https://fontsinuse.com/typefaces/41858/quill-pen",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2647/440/4/57252117/quill-pen.png"
+    },
+    {
+     "id": "81107",
+     "name": "Caslon Rounded",
+     "url": "https://fontsinuse.com/typefaces/81107/caslon-rounded",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4694/440/4/5b218cec/caslon-rounded.png"
+    },
+    {
+     "id": "89",
+     "name": "Cheltenham",
+     "url": "https://fontsinuse.com/typefaces/89/cheltenham",
+     "sample": "https://assets.fontsinuse.com/static/renders/12/89/400/4/6b27d85b/cheltenham.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315028/upto-700xauto/6b27d365/Ten%20Years%20After.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315029/upto-700xauto/6b27d368/Ten%20Years%20After%20back.jpeg"
+   ],
+   "excerpt": "Ten Years After were a British blues rock group, mainly active between 1966 and 1975. They have reunited off and on again since the early 1980s."
+  },
+  {
+   "id": "78972",
+   "title": "Willie Nelson – The Troublemaker album art",
+   "url": "https://fontsinuse.com/uses/78972/willie-nelson-the-troublemaker-album-art",
+   "date": "2026-12-20T09:36:28.000Z",
+   "author": "Javi Gonzalez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "105568",
+     "name": "Montgomery Pousse Cafe",
+     "url": "https://fontsinuse.com/typefaces/105568/montgomery-pousse-cafe",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5807/440/4/674b6a42/montgomery-pousse-cafe.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/299/298216/upto-700xauto/6a5ba160/lp_the-troublemaker_willie-nelson_0000.jpeg"
+   ],
+   "excerpt": "The Troublemaker is the 20th studio album by country singer and songwriter Willie Nelson . […] Produced by Arif Mardin , the album was recorded in two days at the Atlantic Records studio in New York City in February 1973. Nelson and his usual backup…"
+  },
+  {
+   "id": "82101",
+   "title": "Broccoli boxes",
+   "url": "https://fontsinuse.com/uses/82101/broccoli-boxes",
+   "date": "2026-12-20T09:06:00.000Z",
+   "author": "gladys magnus",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "3776",
+     "name": "Banco",
+     "url": "https://fontsinuse.com/typefaces/3776/banco",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3776/400/4/6b27c4de/banco.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313594/upto-700xauto/6b25a98c/IMG_2104.jpeg"
+   ],
+   "excerpt": "Banco for Broccoli: A unique use of Roger Excoffon ’s iconic typeface, spotted at Valentino Food Market in Ridgewood Queens, NYC."
+  },
+  {
+   "id": "80888",
+   "title": "Stretch Films website (2000–2006)",
+   "url": "https://fontsinuse.com/uses/80888/stretch-films-website-2000-2006",
+   "date": "2026-12-20T08:49:00.000Z",
+   "author": "Daniel Dell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248773",
+     "name": "DillyPen",
+     "url": "https://fontsinuse.com/typefaces/248773/dillypen",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18434/440/4/6a22d0d4/dillypen.png"
+    },
+    {
+     "id": "7204",
+     "name": "Comic Sans",
+     "url": "https://fontsinuse.com/typefaces/7204/comic-sans",
+     "sample": "https://assets.fontsinuse.com/static/renders/16/7204/400/4/6b27ceee/comic-sans.png"
+    },
+    {
+     "id": "5117",
+     "name": "Times New Roman",
+     "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b27ceee/times-new-roman.png"
+    },
+    {
+     "id": "27346",
+     "name": "Sand",
+     "url": "https://fontsinuse.com/typefaces/27346/sand",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13167/440/4/6611a022/sand.png"
+    },
+    {
+     "id": "7315",
+     "name": "Verdana",
+     "url": "https://fontsinuse.com/typefaces/7315/verdana",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/531/440/4/570e2037/verdana.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307446/upto-700xauto/6b27cf1d/IMG_5246.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307447/upto-700xauto/6ad58bce/IMG_5247.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307448/upto-700xauto/6ad58bce/IMG_5248.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307449/upto-700xauto/6ad58bcf/IMG_5249.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307450/upto-700xauto/6ad58bcf/IMG_5250.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307451/upto-700xauto/6ad58bd0/IMG_5251.jpeg"
+   ],
+   "excerpt": "Stretch Films is the name of John R. Dilworth’s animation studio founded in 1991. From the early-to-mid-2000s, the fonts used on this website included DillyPen , Comic Sans , Times New Roman , and Sand ."
+  },
+  {
+   "id": "82398",
+   "title": "The Tony Bennett/Bill Evans Album",
+   "url": "https://fontsinuse.com/uses/82398/the-tony-bennett-bill-evans-album",
+   "date": "2026-12-19T23:33:07.000Z",
+   "author": "Stephen Coles",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "15666",
+     "name": "Bulletin Typewriter",
+     "url": "https://fontsinuse.com/typefaces/15666/bulletin-typewriter",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19803/440/4/6b271c06/bulletin-typewriter.png"
+    },
+    {
+     "id": "115549",
+     "name": "Pyramid",
+     "url": "https://fontsinuse.com/typefaces/115549/pyramid",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6888/440/4/5f06e189/pyramid.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315017/upto-700xauto/6b2724e8/tony-bennett-bill-evans.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315023/upto-700xauto/6b272588/tony-bennett-bill-evans-bulletin-typewriter.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315018/upto-700xauto/6b272588/tony-bennett-bill-evans-back.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315021/upto-700xauto/6b272248/IBM-Pyramid-specimen.jpeg"
+   ],
+   "excerpt": "When Tony Bennett and Bill Evans recorded their first of two albums together in 1975, it marked a rare moment in pop culture—when a pair of equally respected but vastly different icons could combine their talents, while elevating each other’s artistries in…"
+  },
+  {
+   "id": "80818",
+   "title": "Chippewa Pride",
+   "url": "https://fontsinuse.com/uses/80818/chippewa-pride",
+   "date": "2026-12-19T21:43:42.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "21479",
+     "name": "Introspect",
+     "url": "https://fontsinuse.com/typefaces/21479/introspect",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1273/440/4/570e20b2/introspect.png"
+    },
+    {
+     "id": "34379",
+     "name": "Filmotype York",
+     "url": "https://fontsinuse.com/typefaces/34379/filmotype-york",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5922/440/4/5d7900d2/filmotype-york.png"
+    },
+    {
+     "id": "3359",
+     "name": "Optima",
+     "url": "https://fontsinuse.com/typefaces/3359/optima",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3359/400/4/6b26fa8f/optima.png"
+    },
+    {
+     "id": "303",
+     "name": "News Gothic",
+     "url": "https://fontsinuse.com/typefaces/303/news-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b26fa8f/news-gothic.png"
+    },
+    {
+     "id": "33",
+     "name": "Trade Gothic",
+     "url": "https://fontsinuse.com/typefaces/33/trade-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/33/400/4/6b26fa8f/trade-gothic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307308/upto-700xauto/6ad3208e/Chippewa%20Pride%20can.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307309/upto-700xauto/6ad3208e/Chippewa%20Pride%20bottle.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307304/upto-700xauto/6ad3208e/s-l1600.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307305/upto-700xauto/6ad3208e/20180311_134425.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307310/upto-700xauto/6b26fa0e/Chippewa%20Pride%20beer%20can.png",
+    "https://assets.fontsinuse.com/static/use-media-items/308/307307/upto-700xauto/6b26fa2a/Chippewa%20Pride.jpeg"
+   ],
+   "excerpt": "Chippewa Pride is a beer named after the Chippewa (ᒋᑉᐯᐧᐊ), an Anishinaabe people better known as the Ojibwe ( ᐅᒋᑉᐧᐁ). It’s being “brewed with pure spring water” by the Jacob Leinenkugel Brewing Co. The company was established in 1867 in Chippewa Falls ,…"
+  },
+  {
+   "id": "58408",
+   "title": "Rye & Sons whiskey",
+   "url": "https://fontsinuse.com/uses/58408/rye-and-sons-whiskey",
+   "date": "2026-12-19T15:13:43.000Z",
+   "author": "VJ-Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "114922",
+     "name": "Canopee",
+     "url": "https://fontsinuse.com/typefaces/114922/canopee",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6194/440/4/5df8f763/canopee.png"
+    },
+    {
+     "id": "5152",
+     "name": "Sofia",
+     "url": "https://fontsinuse.com/typefaces/5152/sofia",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/5152/400/4/6b269f28/sofia.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/214/213501/upto-700xauto/69b5bc81/CANOPE%CC%81E_rye%20and%20sons_1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315006/upto-700xauto/6b269fa9/FastDL-io_instagram_720p_hd%20%283%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/214/213500/upto-700xauto/6b269f94/Rye_and_Sons_Launch_Bottle_Hand-V.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315008/upto-700xauto/6b269f96/FastDL-io_instagram_720p_hd%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/214/213499/upto-700xauto/6b269f96/Rye_and_Sons_Launch_Bottle_Corner.jpeg"
+   ],
+   "excerpt": "Rye & Sons is “an easy-drinking and exciting straight rye whiskey” from celebrated sommelier, winemaker, and restaurateur André Hueston Mack . The logo is set in Canopée and other information is set in Sofia ."
+  },
+  {
+   "id": "81957",
+   "title": "Festival de la bande dessinée de Colomiers exhibition 2026",
+   "url": "https://fontsinuse.com/uses/81957/festival-de-la-bande-dessinee-de-colomiers-ex",
+   "date": "2026-12-19T15:05:39.000Z",
+   "author": "Arthur Calame",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247308",
+     "name": "Install",
+     "url": "https://fontsinuse.com/typefaces/247308/install",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17505/440/4/696f813b/install.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313526/upto-700xauto/6b271f12/IAMP-PHOTOGRAPHIE-BDColomiers26-162-5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312980/upto-700xauto/6b16c1cf/IAMP-PHOTOGRAPHIE-BDColomiers26-63-2%20copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312981/upto-700xauto/6b16c1cf/IAMP-PHOTOGRAPHIE-BDColomiers26-64-2%20copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312982/upto-700xauto/6b16c1cf/IAMP-PHOTOGRAPHIE-BDColomiers26-67-3%20copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312984/upto-700xauto/6b16c1ce/IAMP-PHOTOGRAPHIE-BDColomiers26-154-2%20copie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312985/upto-700xauto/6b16c1cf/%C2%A9%20Pauline%20Henric_IAMP-PHOTOGRAPHIE-BDColomiers26-62.jpeg"
+   ],
+   "excerpt": "The Festival de la bande dessinée de Colomiers is an annual French comic book festival held in Colomiers, Haute-Garonne. An exhibition was part of the festival. Its design was handled by Anna Philippi who used the Install family in its different styles…"
+  },
   {
    "id": "81940",
    "title": "Victorien Sardou – Journal des expositions / Spiritisme",
@@ -515,8 +824,8 @@
   },
   {
    "id": "81961",
-   "title": "Faire Écho, Faire École, “We”",
-   "url": "https://fontsinuse.com/uses/81961/faire-echo-faire-ecole-we",
+   "title": "Faire Écho, Faire École #0, “Nous”",
+   "url": "https://fontsinuse.com/uses/81961/faire-echo-faire-ecole-0-nous",
    "date": "2026-12-19T06:18:59.000Z",
    "author": "Arthur Polti",
    "staffPick": false,
@@ -526,6 +835,24 @@
      "name": "Insitu",
      "url": "https://fontsinuse.com/typefaces/183807/insitu",
      "sample": "https://assets.fontsinuse.com/static/samples/10/9571/440/4/6204d3fb/insitu.png"
+    },
+    {
+     "id": "251011",
+     "name": "Crozette",
+     "url": "https://fontsinuse.com/typefaces/251011/crozette",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19802/440/4/6b26c2f4/crozette.png"
+    },
+    {
+     "id": "191306",
+     "name": "PicNic",
+     "url": "https://fontsinuse.com/typefaces/191306/picnic",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9817/440/4/62613681/picnic.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
     }
    ],
    "images": [
@@ -534,9 +861,9 @@
     "https://assets.fontsinuse.com/static/use-media-items/314/313001/upto-700xauto/6b0eab6b/FontsInUse-Post-FaireEcho3.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/314/313003/upto-700xauto/6b0eab70/FontsInUse-Post-FaireEcho5.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/314/313004/upto-700xauto/6b0eab70/FontsInUse-Post-FaireEcho6.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/313000/upto-700xauto/6b0eab6f/FontsInUse-Post-FaireEcho2.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/316/315014/upto-700xauto/6b26c47e/655178463_18145857139486760_6786032409261821372_n.jpeg"
    ],
-   "excerpt": "Faire Écho, Faire École , themed “We,” is a collaborative journal produced as part of the Master’s in Social Design & Ethics at the Fonderie de l’Image campus. This group project, focused on the toponymy of the Coutures neighborhood in Bagnolet, is based…"
+   "excerpt": "Faire Écho, Faire École , themed “Nous” (“We”), is a collaborative journal produced as part of the Master’s in Social Design & Ethics at the Fonderie de l’Image campus. This group project, focused on the toponymy of the Coutures neighborhood in Bagnolet,…"
   },
   {
    "id": "81860",
@@ -622,7 +949,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/307/306299/upto-700xauto/6ac8f1c3/432b8228-1d94-4817-8655-2958503f2c5a.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/307/306296/upto-700xauto/6ac8f1c3/studio-acht-new-provostry-tomas-slavik-24-1200x1799.jpeg"
    ],
-   "excerpt": "The New Provostry is a neo-Gothic building beside St. Vitus Cathedral, inside the walled complex of Prague Castle, originally designed by Josef Mocker in 1877. It was seized, partly destroyed and largely abandoned from the 1950s. Ownership returned to the…"
+   "excerpt": "The New Provostry is a neo-Gothic building beside St. Vitus Cathedral , inside the walled complex of Prague Castle , originally designed by Josef Mocker in 1877. It was seized, partly destroyed and largely abandoned from the 1950s. Ownership returned to…"
   },
   {
    "id": "79287",
@@ -19168,314 +19495,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/292/291791/upto-700xauto/6aab180d/BST%20Fonts%20In%20Use%20Upload%202026%20Q2%20-%20150526%20-%20V5_converted%20%28SONIC%20ACTS%292.jpeg"
    ],
    "excerpt": "Sonic Acts Biennial 2026 brought together more than 200 artists across over 20 venues in Amsterdam, spanning sound, moving image, performance, installation and other forms of experimental art and culture."
-  },
-  {
-   "id": "79561",
-   "title": "Deluge",
-   "url": "https://fontsinuse.com/uses/79561/deluge",
-   "date": "2026-10-19T08:22:49.000Z",
-   "author": "CLAUDE TYPE",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "110622",
-     "name": "Romie",
-     "url": "https://fontsinuse.com/typefaces/110622/romie",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6020/440/4/640eed7d/romie.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304024/upto-700xauto/6aac31d0/460600238_1085015929709774_7710778488795410610_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304030/upto-700xauto/6aac3529/Snapinsta-app_460499415_558859139900065_1443292792555763116_n_1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304026/upto-700xauto/6aac3529/DELUGE_SHOT_008_0059-1-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301128/upto-700xauto/6aac3527/Screenshot%202026-08-18%20at%2021-36-07.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304031/upto-700xauto/6aac351d/Snapinsta-app_460697021_916735023599513_8511937704001520056_n_1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304032/upto-700xauto/6aac351d/Snapinsta-app_460703112_1205705557147405_2389125606100560984_n_1080.jpeg"
-   ],
-   "excerpt": "Brand identity, art direction and packaging designed by Base Design for Deluge, a Belgian haircare brand founded by Sarah Puttemans and Dominique Van Etterijk."
-  },
-  {
-   "id": "80193",
-   "title": "“Conviction” poster",
-   "url": "https://fontsinuse.com/uses/80193/conviction-poster",
-   "date": "2026-10-19T08:21:34.000Z",
-   "author": "David Sieren",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "229938",
-     "name": "SwissPosters",
-     "url": "https://fontsinuse.com/typefaces/229938/swissposters",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12183/440/4/64f1b4f5/swissposters.png"
-    },
-    {
-     "id": "250492",
-     "name": "Nudica Mono",
-     "url": "https://fontsinuse.com/typefaces/250492/nudica-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19384/440/4/6ad1ce2e/nudica-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304193/upto-700xauto/6ab09330/IMG_3076.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304194/upto-700xauto/6ab09331/IMG_3077.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304195/upto-700xauto/6ab0937b/conviction-poster-fold-SM.jpeg"
-   ],
-   "excerpt": "A piece created for an exhibition curated by the Chicago Graphic Design Club in 2026, considering the values that shape our current moment and community."
-  },
-  {
-   "id": "80793",
-   "title": "Elissa Silverman campaign website and logo",
-   "url": "https://fontsinuse.com/uses/80793/elissa-silverman-campaign-website-and-logo",
-   "date": "2026-10-19T08:21:00.000Z",
-   "author": "Darden Studio",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "40263",
-     "name": "Jubilat",
-     "url": "https://fontsinuse.com/typefaces/40263/jubilat",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1989/440/4/5e8a021c/jubilat.png"
-    },
-    {
-     "id": "57",
-     "name": "Graphik",
-     "url": "https://fontsinuse.com/typefaces/57/graphik",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/145/440/4/5a5cf20c/graphik.png"
-    },
-    {
-     "id": "7203",
-     "name": "Stag",
-     "url": "https://fontsinuse.com/typefaces/7203/stag",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/159/440/4/570e1ff6/stag.png"
-    },
-    {
-     "id": "31668",
-     "name": "Stag Sans",
-     "url": "https://fontsinuse.com/typefaces/31668/stag-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2166/440/4/570e2151/stag-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307203/upto-700xauto/6ad24c1c/Elissa%20Silverman%20for%20DC%20Council%20At-Large%201.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307199/upto-700xauto/6ad244f7/A%20Better%20D-C-%20For%20All%20Agenda%20%E2%80%94%20elissafordc.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307198/upto-700xauto/6ad244f7/Get%20Involved%20%E2%80%94%20elissafordc.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307202/upto-700xauto/6ad244f2/Elissa%20Silverman%20for%20DC%20Council%20At-Large%202.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307200/upto-700xauto/6ad244f2/Meet%20Elissa%20%E2%80%94%20elissafordc.png",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307201/upto-700xauto/6ad244f2/Elissa%20Silverman%20for%20DC%20Council%20At-Large%203.png"
-   ],
-   "excerpt": "Elissa Silverman relies on Jubilat for her campaign as candidate for the D.C. Council."
-  },
-  {
-   "id": "79783",
-   "title": "Acting Together magazine",
-   "url": "https://fontsinuse.com/uses/79783/acting-together-magazine",
-   "date": "2026-10-19T08:16:29.000Z",
-   "author": "TypeTogether",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "10056",
-     "name": "Adelle Sans",
-     "url": "https://fontsinuse.com/typefaces/10056/adelle-sans",
-     "sample": "https://assets.fontsinuse.com/static/renders/10/10056/400/4/6ad5d1de/adelle-sans.png"
-    },
-    {
-     "id": "20012",
-     "name": "GHEA Aragast",
-     "url": "https://fontsinuse.com/typefaces/20012/ghea-aragast",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19122/440/4/6aa18832/ghea-aragast.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302153/upto-700xauto/6ad5d1f3/2018_adellesansarm_02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302154/upto-700xauto/6a954ef4/2018_adellesansarm_04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302155/upto-700xauto/6a954ef5/2018_adellesansarm_19.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302156/upto-700xauto/6a954ef7/2018_adellesansarm_21.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302157/upto-700xauto/6a954ef8/2018_adellesansarm_23.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302158/upto-700xauto/6a954efa/2018_adellesansarm_28.jpeg"
-   ],
-   "excerpt": "The Acting Together magazine was the result of a very special field trip to Armenia as part of the reconciliation project “Acting Together” between Armenia and Turkey in memory of the Armenian genocide of 1915, an event that as of yet has not been…"
-  },
-  {
-   "id": "80155",
-   "title": "Maldon Salt",
-   "url": "https://fontsinuse.com/uses/80155/maldon-salt",
-   "date": "2026-10-19T08:15:01.000Z",
-   "author": "Netta Szabo",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "83214",
-     "name": "Passenger Display",
-     "url": "https://fontsinuse.com/typefaces/83214/passenger-display",
-     "sample": "https://assets.fontsinuse.com/static/renders/95/83214/400/4/6ad62d76/passenger-display.png"
-    },
-    {
-     "id": "2050",
-     "name": "Mrs Eaves",
-     "url": "https://fontsinuse.com/typefaces/2050/mrs-eaves",
-     "sample": "https://assets.fontsinuse.com/static/renders/13/2050/400/4/6ad5d186/mrs-eaves.png"
-    },
-    {
-     "id": "42288",
-     "name": "Freight Neo",
-     "url": "https://fontsinuse.com/typefaces/42288/freight-neo",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10143/440/4/62bb5d95/freight-neo.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304060/upto-700xauto/6ad5d199/Maldon_By_big_Fish_H_1000.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304061/upto-700xauto/6accc830/Maldon-box-scaled-1-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304064/upto-700xauto/6aace3f4/website2-1-scaled-1-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304063/upto-700xauto/6accc829/Screenshot%202026-09-18%20at%2009-04-39.png"
-   ],
-   "excerpt": "Maldon Salt uses Passenger Display as their brand typeface, supported by Mrs Eaves for “Est. 1882” on the packaging and Freight Neo for website text."
-  },
-  {
-   "id": "80303",
-   "title": "Alles Liebe by Ronja von Rönne",
-   "url": "https://fontsinuse.com/uses/80303/alles-liebe-by-ronja-von-roenne",
-   "date": "2026-10-19T08:14:24.000Z",
-   "author": "Christian Thalmann",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "45804",
-     "name": "Cormorant",
-     "url": "https://fontsinuse.com/typefaces/45804/cormorant",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3440/440/4/6310a5d3/cormorant.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306756/upto-700xauto/6ad5d16d/alles-liebe-gebundene-ausgabe-ronja-von-roenne.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306757/upto-700xauto/6acf7d86/alles-liebe-gebundene-ausgabe-ronja-von-roenne.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306759/upto-700xauto/6ad1bac2/alles-liebe-gebundene-ausgabe-ronja-von-roenne.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306761/upto-700xauto/6acf7d86/alles-liebe-gebundene-ausgabe-ronja-von-roenne.jpeg"
-   ],
-   "excerpt": "The novel Alles Liebe by Ronja von Rönne uses Cormorant Garamond on its front and back cover. The design is by Miriam Bröckel , using an illustration by Giacomo Bagnara ."
-  },
-  {
-   "id": "80263",
-   "title": "LivestockX visual identity and platform",
-   "url": "https://fontsinuse.com/uses/80263/livestockx-visual-identity-and-platform",
-   "date": "2026-10-19T08:09:46.000Z",
-   "author": "Atin",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "250476",
-     "name": "SuperBlue",
-     "url": "https://fontsinuse.com/typefaces/250476/superblue",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19380/440/4/6ad0c584/superblue.png"
-    },
-    {
-     "id": "44329",
-     "name": "Archivo",
-     "url": "https://fontsinuse.com/typefaces/44329/archivo",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3070/440/4/5cb58d16/archivo.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304478/upto-700xauto/6ad5ced9/Artboard%2055.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304486/upto-700xauto/6ad5cef0/1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304487/upto-700xauto/6ad5cef7/2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304488/upto-700xauto/6ad5cefb/3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304489/upto-700xauto/6ad5ceff/4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307475/upto-700xauto/6ad5cfc6/Screenshot%202026-10-19%20at%2010-06-34%20LivestockX%20%E2%80%94%20Bucking%20Bull%20Marketplace.png"
-   ],
-   "excerpt": "LivestockX is the definitive global platform for the verification, valuation, and movement of performance animals. London & LA-based agency Atin was commissioned to build an institutional-grade brand identity and digital UI/UX that brings transparency and…"
-  },
-  {
-   "id": "80715",
-   "title": "Bordello A Parigi at Noorderlicht, ADE 2026",
-   "url": "https://fontsinuse.com/uses/80715/bordello-a-parigi-at-noorderlicht-ade-2026",
-   "date": "2026-10-18T12:07:04.000Z",
-   "author": "Blaze Type",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "247934",
-     "name": "Nosferatu",
-     "url": "https://fontsinuse.com/typefaces/247934/nosferatu",
-     "sample": "https://assets.fontsinuse.com/static/samples/18/17913/440/4/69c306de/nosferatu.png"
-    },
-    {
-     "id": "250474",
-     "name": "Volpe",
-     "url": "https://fontsinuse.com/typefaces/250474/volpe",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19379/440/4/6ad0f277/volpe.png"
-    },
-    {
-     "id": "7251",
-     "name": "Unidentified Typeface",
-     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
-     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/307/306771/upto-700xauto/6ad4b69f/813136909_18629973802016710_1725045338890072824_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306774/upto-700xauto/6acf966e/797725016_18629973883016710_3908971451231691054_n.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306772/upto-700xauto/6acf966f/796515331_18629973841016710_3455763583268613617_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306775/upto-700xauto/6acf9671/812195542_18629973880016710_7014628334531941128_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306773/upto-700xauto/6acf9671/812696973_18629973856016710_6397097342354104926_n.png",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306776/upto-700xauto/6acf8965/810051827_18629973844016710_2641489605241900913_n.jpeg"
-   ],
-   "excerpt": "As Amsterdam Dance Event (ADE) approaches, record label Bordello A Parigi takes over Noorderlicht on October 24, featuring Alden Tyrell , Budino , Daniel Monaco , John Noseda , and Nunzio Borino . To mark the occasion, Parade Studio designed a…"
-  },
-  {
-   "id": "76005",
-   "title": "Gargamelle by Anna Philippi",
-   "url": "https://fontsinuse.com/uses/76005/gargamelle-by-anna-philippi",
-   "date": "2026-10-18T11:48:33.000Z",
-   "author": "Antoine Pazat",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "247862",
-     "name": "Feroniapi",
-     "url": "https://fontsinuse.com/typefaces/247862/feroniapi",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18448/440/4/6abe7b4d/feroniapi.png"
-    },
-    {
-     "id": "102265",
-     "name": "Redaction",
-     "url": "https://fontsinuse.com/typefaces/102265/redaction",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5715/440/4/5d022da1/redaction.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/285/284904/upto-700xauto/6ad4b6aa/gargamelle.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/285/284905/upto-700xauto/69b61e1d/gargamelle.jpeg"
-   ],
-   "excerpt": "Gargamelle is a zine made by Anna Philippi . This book contains vegan adaptations of classic recipes from the Northern Vosges region. It was screen printed at Atelier La Turbine and released in 2026 at Éditions Liseron ."
-  },
-  {
-   "id": "65683",
-   "title": "Abattre les arbres, boucher les fontaines, renverser les pierres by Pia-Mélissa Laroche",
-   "url": "https://fontsinuse.com/uses/65683/abattre-les-arbres-boucher-les-fontaines-renv",
-   "date": "2026-10-18T11:48:16.000Z",
-   "author": "Antoine Pazat",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "241359",
-     "name": "Feronia",
-     "url": "https://fontsinuse.com/typefaces/241359/feronia",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14622/440/4/6abd1721/feronia.png"
-    },
-    {
-     "id": "47160",
-     "name": "Professor-Krause-Fraktur",
-     "url": "https://fontsinuse.com/typefaces/47160/professor-krause-fraktur",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3878/440/4/59afd009/professor-krause-fraktur.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/247/246782/upto-700xauto/6ad4b242/abattre-boucher-renverser-WEB.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/247/246783/upto-700xauto/69b5f597/abattre-boucher-renverser-WEB-5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305254/upto-700xauto/6abcf94d/abattre-les-arbres-pia-melissa-laroche-phenicusa-press-book.png"
-   ],
-   "excerpt": "Abattre les arbres, boucher les fontaines, renverser les pierres is a collection of four chapters from a graphic story drawn and self-published by French artist Pia-Mélissa Laroche in 2021. The book was published in 2023 by Phenicusa Press . It was printed…"
   }
  ]
 }
