@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-20T14:25:12.103Z",
+ "updated": "2026-12-21T17:51:12.049Z",
  "day": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "picks": [
-   "15666",
-   "89",
-   "81107",
-   "115549",
-   "132627",
-   "12494",
-   "41858",
-   "130696",
-   "236081"
+   "4",
+   "172160",
+   "229523",
+   "7251",
+   "110623",
+   "91064",
+   "1913",
+   "231817",
+   "105568"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-20",
-   "picks": [
-    "246160",
-    "4",
-    "39856",
-    "229523",
-    "241359",
-    "20908",
-    "7251",
-    "249631",
-    "250334"
-   ]
-  },
   {
    "date": "2026-11-21",
    "picks": [
@@ -434,9 +420,225 @@
     "130696",
     "236081"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "picks": [
+    "4",
+    "172160",
+    "229523",
+    "7251",
+    "110623",
+    "91064",
+    "1913",
+    "231817",
+    "105568"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81012",
+   "title": "Les Colporteuses",
+   "url": "https://fontsinuse.com/uses/81012/les-colporteuses",
+   "date": "2026-12-21T05:30:23.000Z",
+   "author": "Antonin Bertrand",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250556",
+     "name": "Vallon",
+     "url": "https://fontsinuse.com/typefaces/250556/vallon",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19465/440/4/6ae778f7/vallon.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/309/308069/upto-700xauto/6adb99dc/P1081489-768x1024.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308070/upto-700xauto/6ada68b8/P1076472.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308085/upto-700xauto/6ada68b9/P1077862.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308078/upto-700xauto/6ada68b8/P1078223.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308080/upto-700xauto/6ada6955/DSCF9941-2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/309/308083/upto-700xauto/6ada68b9/P1080009.jpeg"
+   ],
+   "excerpt": "Les Colporteuses is a monthly Risograph-printed publication created by the Design des Mondes Montagneux collective to tell the story of the Livradois-Forez region through the people who live there. Published in nine issues, it brings together local…"
+  },
+  {
+   "id": "81916",
+   "title": "Comédie-Française 2026–2027",
+   "url": "https://fontsinuse.com/uses/81916/comedie-francaise-2026-2027",
+   "date": "2026-12-21T05:23:38.000Z",
+   "author": "CLAUDE TYPE",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "110623",
+     "name": "Kalice",
+     "url": "https://fontsinuse.com/typefaces/110623/kalice",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6021/440/4/640e063a/kalice.png"
+    },
+    {
+     "id": "172160",
+     "name": "Acid Grotesk",
+     "url": "https://fontsinuse.com/typefaces/172160/acid-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9209/440/4/619dd4bf/acid-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312659/upto-700xauto/6b28da89/00-cf-DZFkZ5IiLY6-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315127/upto-700xauto/6b28da89/cf-DdJczd5CKQS-02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312690/upto-700xauto/6b28b7ff/cf-Dbdhv1DiNgv-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312687/upto-700xauto/6b28b5f4/B_20260724030726_comedie-francaise-bernardlagac-lysandrelecleach1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312688/upto-700xauto/6b28da9e/cf-Dbdhv1DiNgv-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312679/upto-700xauto/6b28daa5/20-cf-DfC3WEDCGvP-09.jpeg"
+   ],
+   "excerpt": "For its 2026–2027 season, the Comédie-Française , the Paris theatre company founded in 1680, unveiled a new visual identity by Bernard Lagacé and Lysandre Le Cléac’h . Built around motion-blurred stage photographs, oversized season numerals and a round…"
+  },
+  {
+   "id": "66346",
+   "title": "Bugatti Type 59 book",
+   "url": "https://fontsinuse.com/uses/66346/bugatti-type-59-book",
+   "date": "2026-12-21T05:10:04.000Z",
+   "author": "TALES OF TOMORROW",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "23106",
+     "name": "Maax",
+     "url": "https://fontsinuse.com/typefaces/23106/maax",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3456/440/4/5e7dd7a6/maax.png"
+    },
+    {
+     "id": "32567",
+     "name": "Maax Mono",
+     "url": "https://fontsinuse.com/typefaces/32567/maax-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3474/440/4/5e7dd82d/maax-mono.png"
+    },
+    {
+     "id": "31903",
+     "name": "Stanley",
+     "url": "https://fontsinuse.com/typefaces/31903/stanley-optimo",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/1000/440/4/570e2082/stanley-optimo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312010/upto-700xauto/6b28b4db/TTM_Type59%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312014/upto-700xauto/6b060ec7/TalesofTomorrow_Type59_ACF.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312011/upto-700xauto/6b060ecb/TTM-Type59-02-vol2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311040/upto-700xauto/6b060ee1/Type59%285%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312013/upto-700xauto/6b060ef9/TalesofTomorrow_Type59_opener.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312008/upto-700xauto/6b060d8c/DP_L9332.jpeg"
+   ],
+   "excerpt": "Books and slipcase designed by Tales of Tomorrow in collaboration with Marc Newson."
+  },
+  {
+   "id": "81820",
+   "title": "Abécédaire de la broderie",
+   "url": "https://fontsinuse.com/uses/81820/abecedaire-de-la-broderie",
+   "date": "2026-12-21T05:02:59.000Z",
+   "author": "Chloé Gateaud",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "5117",
+     "name": "Times New Roman",
+     "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b28b304/times-new-roman.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312073/upto-700xauto/6b28b30d/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312075/upto-700xauto/6b06c25e/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time%20%282%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312074/upto-700xauto/6b28b333/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time%20%281%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312076/upto-700xauto/6b06c1f1/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time%20%283%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312077/upto-700xauto/6b06c206/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time%20%285%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312080/upto-700xauto/6b06c26b/%5BAb%C3%A9c%C3%A9daire%20de%20la%20broderie%5DOctobre%202024,%20s%C3%A9rigraphie,%20papier%20120g,%2042x59,4%20cmTypographie%20-%20Time%20%287%29.png"
+   ],
+   "excerpt": "As part of a workshop with Charlotte Attal, I designed this poster series named Abécédaire de la broderie (“An embroidery alphabet”) , exploring the notions of heritage and graphic notation. I chose to showcase a skill taught to me by my mother, who passed…"
+  },
+  {
+   "id": "81751",
+   "title": "GraphicDesign.zip",
+   "url": "https://fontsinuse.com/uses/81751/graphicdesign-zip",
+   "date": "2026-12-21T04:56:02.000Z",
+   "author": "Slanted Publishers",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "4869",
+     "name": "Arial",
+     "url": "https://fontsinuse.com/typefaces/4869/arial",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4869/400/4/6b28b163/arial.png"
+    },
+    {
+     "id": "234230",
+     "name": "Ductus Amelie Dumont",
+     "url": "https://fontsinuse.com/typefaces/234230/ductus-amelie-dumont",
+     "sample": "https://assets.fontsinuse.com/static/samples/14/13289/440/4/6630f831/ductus-amelie-dumont.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311742/upto-700xauto/6b044936/Slanted_GraphicDesignZip-01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311743/upto-700xauto/6b044937/Slanted_GraphicDesignZip-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311744/upto-700xauto/6b044938/Slanted_GraphicDesignZip-04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311745/upto-700xauto/6b044938/Slanted_GraphicDesignZip-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311746/upto-700xauto/6b28b1e1/Slanted_GraphicDesignZip-06.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315118/upto-700xauto/6b28afdb/graphicdesign.jpeg"
+   ],
+   "excerpt": "GraphicDesign.zip explores almost a century of Swiss postage stamp design, revealing how graphic designers have communicated complex events, identities, and messages within the tiniest of formats. Published by Slanted, the book was initiated, edited and…"
+  },
+  {
+   "id": "81658",
+   "title": "Glenstone",
+   "url": "https://fontsinuse.com/uses/81658/glenstone",
+   "date": "2026-12-21T04:35:05.000Z",
+   "author": "Yibin Yang",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "31411",
+     "name": "LL Circular",
+     "url": "https://fontsinuse.com/typefaces/31411/ll-circular",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/729/440/4/570e205b/ll-circular.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311412/upto-700xauto/6afe88b1/ScreenShot_2026-11-18_224452_328.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311416/upto-700xauto/6afe88be/IMG_8356-2400x1800.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311415/upto-700xauto/6afe88be/IMG_6747-scaled.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311417/upto-700xauto/6afe88c1/IMG_8376-1152x1536.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311413/upto-700xauto/6afe88c1/Screen-Shot-2020-06-04-at-10-10-54-AM-2400x1534.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311414/upto-700xauto/6b28ac42/glenstone-website.png"
+   ],
+   "excerpt": "Glenstone is a museum founded by Mitchell and Emily Wei Rales in Potomac, Maryland. Its collection brings together postwar and contemporary art, architecture on some 300 acres of meadow and woodland. Agency 2x4 developed the museum’s brand strategy,…"
+  },
+  {
+   "id": "81750",
+   "title": "2026 NFL Draft at Highmark Health",
+   "url": "https://fontsinuse.com/uses/81750/2026-nfl-draft-at-highmark-health",
+   "date": "2026-12-21T04:17:08.000Z",
+   "author": "Olivier Gourvat",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "5152",
+     "name": "Sofia",
+     "url": "https://fontsinuse.com/typefaces/5152/sofia",
+     "sample": "https://assets.fontsinuse.com/static/renders/15/5152/400/4/6b28a845/sofia.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311739/upto-700xauto/6b044806/health-02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311740/upto-700xauto/6b044807/health-03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311741/upto-700xauto/6b044808/health-04.jpeg"
+   ],
+   "excerpt": "For the 2026 NFL Draft in Pittsburgh, Sofia Bold was used in the environmental graphics around the headquarters of Highmark Health (an American nonprofit healthcare company). The graphics were designed by The Gush Company . The typeface appears across…"
+  },
   {
    "id": "82395",
    "title": "Gebrauchsgraphik, vol. 6, issue 9, September 1929",
@@ -588,7 +790,7 @@
      "id": "5117",
      "name": "Times New Roman",
      "url": "https://fontsinuse.com/typefaces/5117/times-new-roman",
-     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b27ceee/times-new-roman.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/36/5117/400/4/6b28b304/times-new-roman.png"
     },
     {
      "id": "27346",
@@ -709,7 +911,7 @@
      "id": "5152",
      "name": "Sofia",
      "url": "https://fontsinuse.com/typefaces/5152/sofia",
-     "sample": "https://assets.fontsinuse.com/static/renders/15/5152/400/4/6b269f28/sofia.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/15/5152/400/4/6b28a845/sofia.png"
     }
    ],
    "images": [
@@ -19272,229 +19474,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/295/294101/upto-700xauto/6a2804c2/MIRA-Suzdal-06.jpeg"
    ],
    "excerpt": "A coloring book (Russian: Раскраска ) for МИРА (MYRA), a museum in Suzdal, featuring 48 pages of illustrations inspired by children’s books, posters, toys, and porcelain from 1910 to 1980, drawn from the MYRA Center collection. The project brings together…"
-  },
-  {
-   "id": "80314",
-   "title": "Social Grapes",
-   "url": "https://fontsinuse.com/uses/80314/social-grapes",
-   "date": "2026-10-20T08:57:59.000Z",
-   "author": "Alexandre Créquer",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "235650",
-     "name": "Pouler",
-     "url": "https://fontsinuse.com/typefaces/235650/pouler",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13875/440/4/66d0962f/pouler.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304902/upto-700xauto/6ad739c8/AC0A6485-CF1E-47E4-AC76-D1BC064BA099.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304966/upto-700xauto/6ab664fc/818250242_1108390148197823_8233109966783240824_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304903/upto-700xauto/6ab664fd/Capture%20d%E2%80%99e%CC%81cran%202026-09-24%20a%CC%80%2018-09-57.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304904/upto-700xauto/6ad72d37/Capture%20d%E2%80%99e%CC%81cran%202026-09-24%20a%CC%80%2018-09-57-gigapixel-standard%20v2-2x.png"
-   ],
-   "excerpt": "Logotype for Social Grapes , a Berlin-based wine bar, realised by Özer Y . The logotype is a brunch of grapes made out of Pouler , by Alexandre Créquer ."
-  },
-  {
-   "id": "80304",
-   "title": "Otto Künzli: Ambassador of Jewelry certificate",
-   "url": "https://fontsinuse.com/uses/80304/otto-kuenzli-ambassador-of-jewelry-certificat",
-   "date": "2026-10-20T08:56:55.000Z",
-   "author": "Rohil Borole",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "233306",
-     "name": "Kmr Melange Grotesk",
-     "url": "https://fontsinuse.com/typefaces/233306/kmr-melange-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13077/440/4/65eaa85c/kmr-melange-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304828/upto-700xauto/6ab5442c/1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304890/upto-700xauto/6ab5442c/ezgif-com-optimize.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304885/upto-700xauto/6ab54166/2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304831/upto-700xauto/6ab5415d/4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304832/upto-700xauto/6ab5415d/5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304884/upto-700xauto/6ab5415d/05-ezgif-com-optimize.gif"
-   ],
-   "excerpt": "Letterpress cliché as a certificate for Swiss jewelry designer Otto Künzli , awarded at the Jewelry Matinee of Pinakothek der Moderne – Die Neue Sammlung with the title “Ambassador of Jewelry”. Design: Michael Clasen and Johannes Pejas for kimera Campaign:…"
-  },
-  {
-   "id": "80309",
-   "title": "Twilights: Essays on Artists’ Late Work by Henriette Heise",
-   "url": "https://fontsinuse.com/uses/80309/twilights-essays-on-artists-late-work-by-henr",
-   "date": "2026-10-20T08:56:36.000Z",
-   "author": "WrittenShape Type Foundry",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "167778",
-     "name": "Gaya",
-     "url": "https://fontsinuse.com/typefaces/167778/gaya",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8746/440/4/6145a85d/gaya.png"
-    },
-    {
-     "id": "162439",
-     "name": "Loretta",
-     "url": "https://fontsinuse.com/typefaces/162439/loretta",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8433/440/4/60df788e/loretta.png"
-    },
-    {
-     "id": "2509",
-     "name": "Ff Nuvo Mono",
-     "url": "https://fontsinuse.com/typefaces/2509/ff-nuvo-mono",
-     "sample": "https://assets.fontsinuse.com/static/renders/3/2509/400/4/6ad72cc5/ff-nuvo-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304871/upto-700xauto/6ab51eb3/0-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304872/upto-700xauto/6ab51eb4/0-2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304873/upto-700xauto/6ab51eb4/0-3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304874/upto-700xauto/6ab51eb5/0.jpeg"
-   ],
-   "excerpt": "Published in May 2026 by At Last Books , this book presents the work of artist Henriette Heise . It is introduced by the publisher as follows:"
-  },
-  {
-   "id": "79800",
-   "title": "Simbari website",
-   "url": "https://fontsinuse.com/uses/79800/simbari-website",
-   "date": "2026-10-20T08:56:26.000Z",
-   "author": "Marianna Rossi",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "6838",
-     "name": "URW Imperial",
-     "url": "https://fontsinuse.com/typefaces/6838/urw-imperial",
-     "sample": "https://assets.fontsinuse.com/static/renders/7/6838/400/4/6ad7a464/urw-imperial.png"
-    },
-    {
-     "id": "47810",
-     "name": "HK Grotesk",
-     "url": "https://fontsinuse.com/typefaces/47810/hk-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4002/440/4/6006d092/hk-grotesk.png"
-    },
-    {
-     "id": "34060",
-     "name": "Bodoni Sans",
-     "url": "https://fontsinuse.com/typefaces/34060/bodoni-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/16/15159/440/4/6818a177/bodoni-sans.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304203/upto-700xauto/6ab4ed04/Screenshot%202026-09-21%20alle%2008-57-10.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302465/upto-700xauto/6ad1c483/Screenshot%202026-09-03%20alle%2015-39-20.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302458/upto-700xauto/6ab0d5c1/simbari_type__0003_Livello-9.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302459/upto-700xauto/6ad1c485/simbari_type__0004_Livello-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302457/upto-700xauto/6ad1c489/simbari_type__0001_Livello-5.png",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302461/upto-700xauto/6ad1c488/simbari_type__0006_Livello-3.png"
-   ],
-   "excerpt": "We developed a full website redesign for Simbari Avvocati , a Milan-based law firm."
-  },
-  {
-   "id": "80305",
-   "title": "Miniatures. Trésors cachés du disque pour enfants",
-   "url": "https://fontsinuse.com/uses/80305/miniatures-tresors-caches-du-disque-pour-enfa",
-   "date": "2026-10-19T08:27:35.000Z",
-   "author": "Extraset",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "198482",
-     "name": "Es Allianz",
-     "url": "https://fontsinuse.com/typefaces/198482/es-allianz",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10101/440/4/62b84db0/es-allianz.png"
-    },
-    {
-     "id": "133120",
-     "name": "Rungli",
-     "url": "https://fontsinuse.com/typefaces/133120/rungli",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6882/440/4/5f0385ca/rungli.png"
-    },
-    {
-     "id": "47154",
-     "name": "Norton Slapstick",
-     "url": "https://fontsinuse.com/typefaces/47154/norton-slapstick",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4555/440/4/6708d702/norton-slapstick.png"
-    },
-    {
-     "id": "250473",
-     "name": "Ropest",
-     "url": "https://fontsinuse.com/typefaces/250473/ropest",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19377/440/4/6acf74fd/ropest.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304841/upto-700xauto/6ab4e792/788926802_18216167635352079_1971409300635696606_n%20%281%29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304834/upto-700xauto/6acf7c0d/784732888_18216167572352079_6894510304566827811_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304833/upto-700xauto/6ab4e794/782169548_18216167620352079_9148985016883188438_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304837/upto-700xauto/6ab4e7a3/787889041_18216167581352079_488522965788945857_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304835/upto-700xauto/6ab4e7a5/785777693_18216167629352079_9081743313019558218_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304838/upto-700xauto/6ab4e7a5/788172183_18216167599352079_8767536778646611096_n.jpeg"
-   ],
-   "excerpt": "Miniatures. Trésors cachés du disque pour enfants is a book by Radio Minus , published by L’Articho. Developed over eight years, the 800-page publication documents and contextualizes the history of children’s records on an international scale. It covers a…"
-  },
-  {
-   "id": "80296",
-   "title": "Nike kidswear T-shirts",
-   "url": "https://fontsinuse.com/uses/80296/nike-kidswear-t-shirts",
-   "date": "2026-10-19T08:25:42.000Z",
-   "author": "Nikolas Wrobel",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "108062",
-     "name": "Grand Slang",
-     "url": "https://fontsinuse.com/typefaces/108062/grand-slang",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5895/440/4/5d70b890/grand-slang.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304773/upto-700xauto/6ab3f992/10_GrandSlang_NikeKids_NikolasType.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304774/upto-700xauto/6ab3f803/03_GrandSlang_NikeKids_NikolasType.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304775/upto-700xauto/6ab3f9a7/06_GrandSlang_NikeKids_NikolasType-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304776/upto-700xauto/6ab3f80f/07_GrandSlang_NikeKids_NikolasType.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304777/upto-700xauto/6ab3f816/01_GrandSlang_NikeKids_NikolasType.webp"
-   ],
-   "excerpt": "Nike launched a playful, fresh, colorful and inspiring mini-collection for its kidswear line. Steve Green from Nike in Portland, Oregon, used Grand Slang from Nikolas Type to accompany the Swoosh typographically."
-  },
-  {
-   "id": "77618",
-   "title": "Sonic Acts Biennial 2026",
-   "url": "https://fontsinuse.com/uses/77618/sonic-acts-biennial-2026",
-   "date": "2026-10-19T08:23:58.000Z",
-   "author": "British Standard Type",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "231255",
-     "name": "JL Limpet Granite",
-     "url": "https://fontsinuse.com/typefaces/231255/jl-limpet-granite",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13421/440/4/6654a9a7/jl-limpet-granite.png"
-    },
-    {
-     "id": "250408",
-     "name": "BST Bazaine Mono",
-     "url": "https://fontsinuse.com/typefaces/250408/bst-bazaine-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19318/440/4/6ac63867/bst-bazaine-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/292/291792/upto-700xauto/6aab1825/BST%20Fonts%20In%20Use%20Upload%202026%20Q2%20-%20150526%20-%20V5_converted%20%28SONIC%20ACTS%293.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303890/upto-700xauto/6aab180a/AQOOaKYR-0wlZi6e9B4Rz9DrDfyboZWrMksvcjWShO7JRPaDaZ_AnWXO2ndzYUTaAEGC8nB-MRBsqI62NtVUEHRAfg-OioQGSgoxlnU.mp4",
-    "https://assets.fontsinuse.com/static/use-media-items/292/291805/upto-700xauto/6aab180f/BST%20Fonts%20In%20Use%20Upload%202026%20Q2%20-%20150526%20-%20V5_converted%20%28topslide%29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/304/303887/upto-700xauto/6aab180f/Screenshot%202026-02-11%20at%2009-56-47.png",
-    "https://assets.fontsinuse.com/static/use-media-items/292/291791/upto-700xauto/6aab180d/BST%20Fonts%20In%20Use%20Upload%202026%20Q2%20-%20150526%20-%20V5_converted%20%28SONIC%20ACTS%292.jpeg"
-   ],
-   "excerpt": "Sonic Acts Biennial 2026 brought together more than 200 artists across over 20 venues in Amsterdam, spanning sound, moving image, performance, installation and other forms of experimental art and culture."
   }
  ]
 }
