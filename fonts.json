@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-21T17:51:12.049Z",
+ "updated": "2026-12-22T15:48:36.664Z",
  "day": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "picks": [
-   "4",
-   "172160",
-   "229523",
-   "7251",
-   "110623",
-   "91064",
-   "1913",
-   "231817",
-   "105568"
+   "245704",
+   "183841",
+   "45275",
+   "250623",
+   "135158",
+   "40228",
+   "240195",
+   "152858",
+   "5117"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-21",
-   "picks": [
-    "45733",
-    "240422",
-    "45275",
-    "243420",
-    "183841",
-    "47154",
-    "234344",
-    "40821",
-    "245704"
-   ]
-  },
   {
    "date": "2026-11-22",
    "picks": [
@@ -434,9 +420,276 @@
     "231817",
     "105568"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "picks": [
+    "245704",
+    "183841",
+    "45275",
+    "250623",
+    "135158",
+    "40228",
+    "240195",
+    "152858",
+    "5117"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82089",
+   "title": "Change Forces",
+   "url": "https://fontsinuse.com/uses/82089/change-forces",
+   "date": "2026-12-22T09:52:36.000Z",
+   "author": "OHMY Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "74361",
+     "name": "Roboto Mono",
+     "url": "https://fontsinuse.com/typefaces/74361/roboto-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4194/440/4/5ee1e94f/roboto-mono.png"
+    },
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313537/upto-700xauto/6b16c6e2/CF-Returns%20That%20Matter.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313538/upto-700xauto/6b16c6e4/CF-Desktop.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313539/upto-700xauto/6b16c6e8/CF-Deck.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313540/upto-700xauto/6b16c6e8/CF-Paragraph.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313541/upto-700xauto/6b16c6ec/CF-tin-portrait.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313542/upto-700xauto/6b16c6ed/CF-document-portrait.jpeg"
+   ],
+   "excerpt": "Change Forces is a deep tech climate fund backing founders who use frontier science to unlock the minerals, biology and waste the old economy ignored. Launching their first fund, they needed institutional investors to buy into something most have never…"
+  },
+  {
+   "id": "82108",
+   "title": "Dylan Blaty portfolio website",
+   "url": "https://fontsinuse.com/uses/82108/dylan-blaty-portfolio-website",
+   "date": "2026-12-22T09:48:10.000Z",
+   "author": "Dylan Blaty",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    },
+    {
+     "id": "108838",
+     "name": "Necto Mono",
+     "url": "https://fontsinuse.com/typefaces/108838/necto-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5914/440/4/5d77a492/necto-mono.png"
+    },
+    {
+     "id": "250933",
+     "name": "sMegs",
+     "url": "https://fontsinuse.com/typefaces/250933/smegs",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19757/440/4/6b1a60bb/smegs.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313616/upto-700xauto/6b174e6c/all-desktop.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313617/upto-700xauto/6b174e6c/case-study-desktop.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313618/upto-700xauto/6b174e6d/shot-flipped-desktop.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313619/upto-700xauto/6b174e6e/info-desktop.png"
+   ],
+   "excerpt": "This is my portfolio website, designed in Figma and built by hand in SvelteKit. The whole site is one deck of cards you scroll, filter, and flip. Inter carries the UI and body copy. Necto Mono sets the labels and filter tabs, so the navigation reads like…"
+  },
+  {
+   "id": "82013",
+   "title": "Rebut",
+   "url": "https://fontsinuse.com/uses/82013/rebut",
+   "date": "2026-12-22T09:45:21.000Z",
+   "author": "Bohuslav Poláček",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "244465",
+     "name": "Die Grotesk",
+     "url": "https://fontsinuse.com/typefaces/244465/die-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/16/15900/440/4/68416a97/die-grotesk.png"
+    },
+    {
+     "id": "42644",
+     "name": "GT Pressura Mono",
+     "url": "https://fontsinuse.com/typefaces/42644/gt-pressura-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2950/440/4/6acdeeeb/gt-pressura-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313193/upto-700xauto/6b106ea4/rebut-01-logo.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313194/upto-700xauto/6b106ea5/rebut-03-sit.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313195/upto-700xauto/6b106ea5/rebut-04-typografie.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313196/upto-700xauto/6b106ea6/rebut-09-linkedin.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313197/upto-700xauto/6b106ea7/rebut-10-manual.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313198/upto-700xauto/6b106ea7/rebut-11-barvy.jpeg"
+   ],
+   "excerpt": "Rebut is a Czech company that builds the technology layer of roads and motorways. Die Grotesk is used for the wordmark and headlines. GT Pressura Mono carries the other typography: the GPS coordinates of the company’s Kolín depot (50.0328817N,…"
+  },
+  {
+   "id": "82002",
+   "title": "Gotham Greens",
+   "url": "https://fontsinuse.com/uses/82002/gotham-greens",
+   "date": "2026-12-22T09:30:20.000Z",
+   "author": "TypeType",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "76224",
+     "name": "Tt Commons",
+     "url": "https://fontsinuse.com/typefaces/76224/tt-commons",
+     "sample": "https://assets.fontsinuse.com/static/renders/377/76224/400/4/6b2a432d/tt-commons.png"
+    },
+    {
+     "id": "2422",
+     "name": "FF DIN",
+     "url": "https://fontsinuse.com/typefaces/2422/ff-din",
+     "sample": "https://assets.fontsinuse.com/static/renders/3/2422/400/4/6adc77b9/ff-din.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313156/upto-700xauto/6b102da0/tt_fiu_gotham_greens_web_cover.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313157/upto-700xauto/6b2a44b7/tt_fiu_gotham_greens_web_1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313158/upto-700xauto/6b102da3/tt_fiu_gotham_greens_web_2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313159/upto-700xauto/6b102da5/tt_fiu_gotham_greens_web_3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313160/upto-700xauto/6b102da6/tt_fiu_gotham_greens_web_4.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313161/upto-700xauto/6b102da7/tt_fiu_gotham_greens_web_5.png"
+   ],
+   "excerpt": "The functional TT Commons Pro has become part of the brand identity for the American company and fresh food brand Gotham Greens , who grow leafy greens and vegetables year-round in high-tech urban greenhouses, and also produces ready-to-eat products under…"
+  },
+  {
+   "id": "79061",
+   "title": "Great Bloop website",
+   "url": "https://fontsinuse.com/uses/79061/great-bloop-website",
+   "date": "2026-12-22T09:29:02.000Z",
+   "author": "Store Norske Skriftkompani",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217860",
+     "name": "Store Norske Skandia",
+     "url": "https://fontsinuse.com/typefaces/217860/store-norske-skandia",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11235/440/4/640076d4/store-norske-skandia.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/300/299354/upto-700xauto/6a69b25c/4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/300/299352/upto-700xauto/6a69b23c/2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/300/299353/upto-700xauto/6b2a42fa/3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/300/299351/upto-700xauto/6a69b23c/1.jpeg"
+   ],
+   "excerpt": "Great Bloop is a platform connecting brands with influencers and content creators. The service brings campaign discovery, creator selection, content approval, analytics and payments into a shared workflow for both sides of a collaboration."
+  },
+  {
+   "id": "81465",
+   "title": "Palkovsky Group",
+   "url": "https://fontsinuse.com/uses/81465/palkovsky-group",
+   "date": "2026-12-22T09:28:17.000Z",
+   "author": "Faire Type",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "217462",
+     "name": "Sprig",
+     "url": "https://fontsinuse.com/typefaces/217462/sprig",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11105/440/4/63dfdd4c/sprig.png"
+    },
+    {
+     "id": "244870",
+     "name": "Almarai",
+     "url": "https://fontsinuse.com/typefaces/244870/almarai",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16594/440/4/68cbc1a0/almarai.png"
+    },
+    {
+     "id": "217991",
+     "name": "Store Norske Ja Mono",
+     "url": "https://fontsinuse.com/typefaces/217991/store-norske-ja-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11316/440/4/66308ee2/store-norske-ja-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/311/310476/upto-700xauto/6b2a42cc/Screenshot-2026-05-26-at-9-02-47%E2%80%AFAM.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310480/upto-700xauto/6af49fac/Screenshot-2026-05-26-at-9-02-47%E2%80%AFAM5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310475/upto-700xauto/6af49fac/Screenshot-2026-05-26-at-9-00-07%E2%80%AFAM.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310477/upto-700xauto/6af49fac/Screenshot-2026-05-26-at-9-02-47%E2%80%AFAM1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/311/310479/upto-700xauto/6af49fac/Screenshot-2026-05-26-at-9-02-47%E2%80%AFAM3.jpeg"
+   ],
+   "excerpt": "Palkovsky Group is a family-owned enterprise focused on mineral resource development, renewable energy, and industrial innovation. “Founded on a belief that business should contribute to broader societal progress, the Group combines its Central European…"
+  },
+  {
+   "id": "81922",
+   "title": "TEDxBlumenau 2026: Excessos",
+   "url": "https://fontsinuse.com/uses/81922/tedxblumenau-2026-excessos",
+   "date": "2026-12-22T09:24:19.000Z",
+   "author": "Becky Dore",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245887",
+     "name": "Allsorts Btype",
+     "url": "https://fontsinuse.com/typefaces/245887/allsorts-btype",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16946/440/4/690b2992/allsorts-btype.png"
+    },
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312713/upto-700xauto/6b2503ea/Screenshot%202026-11-29%20at%2017-42-58.png",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312715/upto-700xauto/6b2503ea/55327708895_35da4d866c_k.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312717/upto-700xauto/6b2503ea/Screenshot%202026-07-11%20at%2012-26@1-5x.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312716/upto-700xauto/6b2503ea/Allsorts-InUse-Article_Tedx_Img_3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312714/upto-700xauto/6b0c653a/Screenshot%202026-11-29%20at%2017-43-56.png"
+   ],
+   "excerpt": "TEDxBlumenau is a festival to adjust the pace, make space, and choose what really matters. This event is about relearning the measure of things. About finding meaning in saturation, and remembering that what is essential only appears when everything else…"
+  },
+  {
+   "id": "81799",
+   "title": "Samira Gonsalves Joalheria",
+   "url": "https://fontsinuse.com/uses/81799/samira-gonsalves-joalheria",
+   "date": "2026-12-22T09:23:20.000Z",
+   "author": "Diphusa Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "124907",
+     "name": "Zodiak",
+     "url": "https://fontsinuse.com/typefaces/124907/zodiak",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11436/440/4/642959a8/zodiak.png"
+    },
+    {
+     "id": "250804",
+     "name": "Labor Union",
+     "url": "https://fontsinuse.com/typefaces/250804/labor-union",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19681/440/4/6b05d743/labor-union.png"
+    },
+    {
+     "id": "250805",
+     "name": "LT Perfume",
+     "url": "https://fontsinuse.com/typefaces/250805/lt-perfume",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19682/440/4/6b2a4f0e/lt-perfume.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311987/upto-700xauto/6b2a4f28/FONTSINUSE-KVs-202622.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311988/upto-700xauto/6b05d4b2/FONTSINUSE-KVs-202623.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311989/upto-700xauto/6b05d4c8/FONTSINUSE-KVs-202624.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311990/upto-700xauto/6b05d4ce/FONTSINUSE-KVs-202625.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311991/upto-700xauto/6b05d4d5/FONTSINUSE-KVs-202626.jpeg"
+   ],
+   "excerpt": "Samira Gonsalves Joalheria is a Brazilian (fashion designer and) jewelry brand, named after its owner and based in Piracicaba, São Paulo. For the rebrand we used Zodiak as the primary typeface. The wordmark uses Zodiak Regular to render the brand's…"
+  },
   {
    "id": "81012",
    "title": "Les Colporteuses",
@@ -19231,249 +19484,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/305/304952/upto-700xauto/6ad85fd0/Fritilicious%205-8.png"
    ],
    "excerpt": "Frutilicious is a sweets shop in Antofagasta, Chile, offering all sorts of strawberry desserts. Their vibrant presence, bold identity was designed by Madrid-based Agencia Rosa ."
-  },
-  {
-   "id": "79371",
-   "title": "“Anima Ribelle” scarf",
-   "url": "https://fontsinuse.com/uses/79371/anima-ribelle-scarf",
-   "date": "2026-10-21T06:32:55.000Z",
-   "author": "numerocromatico",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "4983",
-     "name": "Impact",
-     "url": "https://fontsinuse.com/typefaces/4983/impact",
-     "sample": "https://assets.fontsinuse.com/static/renders/15/4983/400/4/6ad85c98/impact.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/301/300173/upto-700xauto/6ad85fa1/f0d74a_285d9b37e2d34e3d92f68928d44050ad~mv2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/301/300169/upto-700xauto/6a759b33/f0d74a_3b091a5e19fa432bb781d8fc33ebe15f~mv2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/301/300171/upto-700xauto/6a759b36/f0d74a_6ecfa5a475aa427e87b071b5f683381d~mv2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/301/300170/upto-700xauto/6a759b37/f0d74a_4b223844929049ddbfb52c221f5df737~mv2.jpeg"
-   ],
-   "excerpt": "With the “Anima ribelle” scarf, Numero Cromatico signs a new love dedication to the Roman neighborhood where it has lived and worked for years: San Lorenzo. The scarf was produced on the occasion of Romadiffusa spinoff in San Lorenzo, taking place in the…"
-  },
-  {
-   "id": "80378",
-   "title": "Deacon website",
-   "url": "https://fontsinuse.com/uses/80378/deacon-website",
-   "date": "2026-10-21T05:07:00.000Z",
-   "author": "Andrew Cathcart",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "237400",
-     "name": "Hedvig Letters Serif",
-     "url": "https://fontsinuse.com/typefaces/237400/hedvig-letters-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13934/440/4/66e27189/hedvig-letters-serif.png"
-    },
-    {
-     "id": "93554",
-     "name": "Inter",
-     "url": "https://fontsinuse.com/typefaces/93554/inter",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305130/upto-700xauto/6acf3521/fiu-1-home.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305131/upto-700xauto/6aba6a0b/fiu-3-features.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305132/upto-700xauto/6aba6a0c/fiu-2-pricing.jpeg"
-   ],
-   "excerpt": "Deacon is an AI customer support agent for founders, from HeyDeacon in London. Its marketing site at heydeacon.com pairs Hedvig Letters Serif for headings, the wide-tracked “DEACON” wordmark and each page’s eyebrow label with Inter for body copy and…"
-  },
-  {
-   "id": "80376",
-   "title": "Hellomatik website",
-   "url": "https://fontsinuse.com/uses/80376/hellomatik-website",
-   "date": "2026-10-21T05:07:00.000Z",
-   "author": "Isaac Correa",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "237400",
-     "name": "Hedvig Letters Serif",
-     "url": "https://fontsinuse.com/typefaces/237400/hedvig-letters-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13934/440/4/66e27189/hedvig-letters-serif.png"
-    },
-    {
-     "id": "93554",
-     "name": "Inter",
-     "url": "https://fontsinuse.com/typefaces/93554/inter",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305127/upto-700xauto/6acf34eb/fiu-1-hero.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305128/upto-700xauto/6acf34e2/fiu-2-casos.png"
-   ],
-   "excerpt": "The website of Hellomatik , a Madrid company that builds AI agents for business operations, sets its headlines in Hedvig Letters Serif and its body copy, labels and interface text in Inter . The homepage opens with a full-bleed video behind a large serif…"
-  },
-  {
-   "id": "78225",
-   "title": "The Face magazine, issue 26",
-   "url": "https://fontsinuse.com/uses/78225/the-face-magazine-issue-26",
-   "date": "2026-10-20T14:27:04.000Z",
-   "author": "Johannes Pejas (Kimera)",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "249987",
-     "name": "KMR Face Grotesk Stencil",
-     "url": "https://fontsinuse.com/typefaces/249987/kmr-face-grotesk-stencil",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19376/440/4/6acf5e6a/kmr-face-grotesk-stencil.png"
-    },
-    {
-     "id": "249988",
-     "name": "OO Face Serif",
-     "url": "https://fontsinuse.com/typefaces/249988/oo-face-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19002/440/4/6a7d67b0/oo-face-serif.png"
-    },
-    {
-     "id": "183841",
-     "name": "KMR Waldenburg",
-     "url": "https://fontsinuse.com/typefaces/183841/kmr-waldenburg",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9590/440/4/64007400/kmr-waldenburg.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/295/294397/upto-700xauto/6a7c546b/11_POST.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294396/upto-700xauto/6ad61f78/09_POST.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294447/upto-700xauto/6ad61f78/16_POST.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294461/upto-700xauto/6ad61f78/24_POST.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294401/upto-700xauto/6ad61f78/03_POST.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307586/upto-700xauto/6ad620b3/TF-TheFace-OOFaceSerif-Print1-300%20.jpeg"
-   ],
-   "excerpt": "The Face was born in London in 1980 and published music, fashion, and culture content until 2004. In 2019, The Face was reborn for a new generation. A final print issue was issued in spring 2026. For this issue titled “A lot, baby, face it”, The Face…"
-  },
-  {
-   "id": "76701",
-   "title": "Jazz sous les pommiers 2026",
-   "url": "https://fontsinuse.com/uses/76701/jazz-sous-les-pommiers-2026",
-   "date": "2026-10-20T14:11:39.000Z",
-   "author": "Oudin Romain",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "239916",
-     "name": "Melun Display",
-     "url": "https://fontsinuse.com/typefaces/239916/melun-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14195/440/4/6716731e/melun-display.png"
-    },
-    {
-     "id": "45323",
-     "name": "Poppins",
-     "url": "https://fontsinuse.com/typefaces/45323/poppins",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302361/upto-700xauto/6a982882/Jazz-sous-les-pommier_2-scaled.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302362/upto-700xauto/6a982882/Jazz-sous-les-pommier_7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302363/upto-700xauto/6ad1ca60/Jazz-sous-les-pommier_6.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/289/288112/upto-700xauto/6ad776b4/jazz_slp.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302364/upto-700xauto/6a982921/jazz.jpeg"
-   ],
-   "excerpt": "The graphic design for the 45th edition of Jazz sous les pommiers celebrates apples and apple trees, which are sprouting up everywhere and bringing rhythm, color, and surprises to the streets, squares, gardens, and venues throughout the city of Coutances,…"
-  },
-  {
-   "id": "80319",
-   "title": "Les Sorties, Vals de Saintonge",
-   "url": "https://fontsinuse.com/uses/80319/les-sorties-vals-de-saintonge",
-   "date": "2026-10-20T14:10:07.000Z",
-   "author": "Benoît Bodhuin",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "248095",
-     "name": "Rolotip",
-     "url": "https://fontsinuse.com/typefaces/248095/rolotip",
-     "sample": "https://assets.fontsinuse.com/static/samples/18/17991/440/4/69dd099c/rolotip.png"
-    },
-    {
-     "id": "45323",
-     "name": "Poppins",
-     "url": "https://fontsinuse.com/typefaces/45323/poppins",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304926/upto-700xauto/6ab62f12/753306872_18087612269407024_6826028032673503379_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304924/upto-700xauto/6ab62ccf/753231834_18087612188407024_7917080634803740817_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304917/upto-700xauto/6ab62cb6/752524882_18087612359407024_6341339636961998478_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304925/upto-700xauto/6ab62cb6/753306460_18087612338407024_6861388540484130196_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304918/upto-700xauto/6ad77650/752917147_18087612230407024_55304832996516453_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304920/upto-700xauto/6ab62c9e/753125250_18087612347407024_355072712034130017_n.jpeg"
-   ],
-   "excerpt": "A series of summer tourism newsletters for the Vals de Saintonge community where festivals, hiking, and family leisure activities take center stage."
-  },
-  {
-   "id": "80321",
-   "title": "1. Filmfestival Radolfzell",
-   "url": "https://fontsinuse.com/uses/80321/1-filmfestival-radolfzell",
-   "date": "2026-10-20T13:57:08.000Z",
-   "author": "Softdrive Foundry",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "232615",
-     "name": "Cidade",
-     "url": "https://fontsinuse.com/typefaces/232615/cidade",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12855/440/4/696f8c16/cidade.png"
-    },
-    {
-     "id": "5240",
-     "name": "Parry",
-     "url": "https://fontsinuse.com/typefaces/5240/parry",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4927/440/4/5b9662ba/parry.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304935/upto-700xauto/6ab63ebd/filmfestival-radolfzell_02.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304936/upto-700xauto/6ad7734b/filmfestival-radolfzell_01.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304937/upto-700xauto/6ab63e19/filmfestival-radolfzell_03.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304938/upto-700xauto/6ab63e1c/filmfestival-radolfzell_04.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304939/upto-700xauto/6ab63e1d/filmfestival-radolfzell_05.png"
-   ],
-   "excerpt": "The 1st Radolfzell Film Festival takes place in 2026 under the title “F_YOU_TURE” and is dedicated to youth and their future."
-  },
-  {
-   "id": "78163",
-   "title": "MYRA coloring book",
-   "url": "https://fontsinuse.com/uses/78163/myra-coloring-book",
-   "date": "2026-10-20T08:59:35.000Z",
-   "author": "Ilya Naumoff",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "245069",
-     "name": "Oceanic Grotesk",
-     "url": "https://fontsinuse.com/typefaces/245069/oceanic-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16362/440/4/689ae9a8/oceanic-grotesk.png"
-    },
-    {
-     "id": "210364",
-     "name": "Ready Active",
-     "url": "https://fontsinuse.com/typefaces/210364/ready-active",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10537/440/4/633f3234/ready-active.png"
-    },
-    {
-     "id": "249052",
-     "name": "Loza",
-     "url": "https://fontsinuse.com/typefaces/249052/loza",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18548/440/4/6a344249/loza.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/295/294096/upto-700xauto/6a2804b4/MIRA-Suzdal-01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294097/upto-700xauto/6a2804b7/MIRA-Suzdal-02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294098/upto-700xauto/6a2804ba/MIRA-Suzdal-03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294099/upto-700xauto/6a2804bc/MIRA-Suzdal-04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294100/upto-700xauto/6a2804bf/MIRA-Suzdal-05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/295/294101/upto-700xauto/6a2804c2/MIRA-Suzdal-06.jpeg"
-   ],
-   "excerpt": "A coloring book (Russian: Раскраска ) for МИРА (MYRA), a museum in Suzdal, featuring 48 pages of illustrations inspired by children’s books, posters, toys, and porcelain from 1910 to 1980, drawn from the MYRA Center collection. The project brings together…"
   }
  ]
 }
