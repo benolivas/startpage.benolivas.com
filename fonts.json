@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-22T15:48:36.664Z",
+ "updated": "2026-12-23T15:44:19.419Z",
  "day": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "picks": [
-   "245704",
-   "183841",
-   "45275",
-   "250623",
-   "135158",
-   "40228",
-   "240195",
-   "152858",
-   "5117"
+   "242569",
+   "233945",
+   "170074",
+   "170073",
+   "4901",
+   "217561",
+   "250812",
+   "134023",
+   "24686"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-22",
-   "picks": [
-    "4376",
-    "143574",
-    "14789",
-    "250330",
-    "170074",
-    "250503",
-    "233945",
-    "170073",
-    "242569"
-   ]
-  },
   {
    "date": "2026-11-23",
    "picks": [
@@ -434,9 +420,238 @@
     "152858",
     "5117"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "picks": [
+    "242569",
+    "233945",
+    "170074",
+    "170073",
+    "4901",
+    "217561",
+    "250812",
+    "134023",
+    "24686"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "81979",
+   "title": "ALTM",
+   "url": "https://fontsinuse.com/uses/81979/altm",
+   "date": "2026-12-23T09:39:46.000Z",
+   "author": "ALTM Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "31635",
+     "name": "Domaine Display",
+     "url": "https://fontsinuse.com/typefaces/31635/domaine-display",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/837/440/4/570e2069/domaine-display.png"
+    },
+    {
+     "id": "93554",
+     "name": "Inter",
+     "url": "https://fontsinuse.com/typefaces/93554/inter",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313050/upto-700xauto/6b0f16ad/1.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313051/upto-700xauto/6b2b9704/2.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313153/upto-700xauto/6b102d46/3.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313054/upto-700xauto/6b2b96a7/5.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313154/upto-700xauto/6b2b96a6/6.png",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313155/upto-700xauto/6b2b96a7/9.png"
+   ],
+   "excerpt": "A little too much (ALTM) is a creative studio based in Madrid, founded by Paula Checa Bermejo and Nicolas Péres-Enciso. In 2025, we decided it was time to give the studio a new look. We wanted to keep what had always been at the heart of A little too much…"
+  },
+  {
+   "id": "80607",
+   "title": "Ecotones: Investigating Sounds and Territories",
+   "url": "https://fontsinuse.com/uses/80607/ecotones-investigating-sounds-and-territories",
+   "date": "2026-12-23T09:32:41.000Z",
+   "author": "Heavyweight",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "75973",
+     "name": "Pano",
+     "url": "https://fontsinuse.com/typefaces/75973/pano",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4366/440/4/5a9dbc08/pano.png"
+    },
+    {
+     "id": "217561",
+     "name": "Affairs",
+     "url": "https://fontsinuse.com/typefaces/217561/affairs",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11114/440/4/63da3df4/affairs.png"
+    },
+    {
+     "id": "217562",
+     "name": "Affairs Mono",
+     "url": "https://fontsinuse.com/typefaces/217562/affairs-mono",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11115/440/4/63da5522/affairs-mono.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/307/306255/upto-700xauto/6b2b9553/Ecotones.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306256/upto-700xauto/6b0eabe1/Ecotones_spectorbook1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315328/upto-700xauto/6b2b947c/Scherm%C2%ADafbeelding%202026-12-23%20om%2010-29-14.png",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306257/upto-700xauto/6b2b947d/Ecotones_spectorbook.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315327/upto-700xauto/6b2b947c/Scherm%C2%ADafbeelding%202026-12-23%20om%2010-27-18.png",
+    "https://assets.fontsinuse.com/static/use-media-items/307/306264/upto-700xauto/6b2b9483/Econotes4.jpeg"
+   ],
+   "excerpt": "Ecotones: Investigating Sounds and Territories is the companion publication to Sonic Investigations , the Luxembourg Pavilion at the 19th Venice Biennale 2025, curated by Valentin Bansac, Mike Fritsch and Alice Loumeau. At its centre was a sound piece by…"
+  },
+  {
+   "id": "81959",
+   "title": "Humble",
+   "url": "https://fontsinuse.com/uses/81959/humble",
+   "date": "2026-12-23T09:19:14.000Z",
+   "author": "Dario Manzo",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "47752",
+     "name": "Heading",
+     "url": "https://fontsinuse.com/typefaces/47752/heading",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9711/440/4/6234749b/heading.png"
+    },
+    {
+     "id": "42518",
+     "name": "Aquawax",
+     "url": "https://fontsinuse.com/typefaces/42518/aquawax",
+     "sample": "https://assets.fontsinuse.com/static/renders/44/42518/400/4/6b2b9213/aquawax.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312989/upto-700xauto/6b0ea43d/1000024051%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312991/upto-700xauto/6b2b91bd/Senza%20titolo-2-05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312993/upto-700xauto/6b0ea707/Senza%20titolo-2-08.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312994/upto-700xauto/6b0ea707/Senza%20titolo-2-18.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312995/upto-700xauto/6b2b91c1/Senza%20titolo-2-20.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312997/upto-700xauto/6b0ea709/Senza%20titolo-2-40.jpeg"
+   ],
+   "excerpt": "Humble is a book created and designed by opticmystic . A typographic meditation on ideas, philosophy and culture. If anything, it is a springboard for potentially interesting exercises."
+  },
+  {
+   "id": "73963",
+   "title": "Wil – “Joutsenet”",
+   "url": "https://fontsinuse.com/uses/73963/wil-joutsenet",
+   "date": "2026-12-23T09:12:12.000Z",
+   "author": "Julian Grönberg",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "245844",
+     "name": "Scribble Fill",
+     "url": "https://fontsinuse.com/typefaces/245844/scribble-fill",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16914/440/4/69087d18/scribble-fill.png"
+    },
+    {
+     "id": "85068",
+     "name": "Neufile Grotesk",
+     "url": "https://fontsinuse.com/typefaces/85068/neufile-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/97/85068/400/4/6b2b906d/neufile-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/277/276442/upto-700xauto/6b100284/Screenshot%202025-12-29%20at%2012-33-51.png",
+    "https://assets.fontsinuse.com/static/use-media-items/276/275177/upto-700xauto/6b100200/WhatsApp%20Image%202025-12-09%20at%2010-18-19%20%281%29.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315325/upto-700xauto/6b2b9021/FastDL-io_instagram_720p_hd.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313119/upto-700xauto/6b1001f7/Frame%208272603.png"
+   ],
+   "excerpt": "For Finnish artist Wil ’s latest single, “ Joutsenet ” (Finnish for “Swans”), we developed a distinctive visual identity centred around a customised version of the typeface Scribble Fill . The lettering was manually stretched and distorted to create a raw,…"
+  },
+  {
+   "id": "81835",
+   "title": "Vienna Design Week 20th Edition",
+   "url": "https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition",
+   "date": "2026-12-23T08:52:32.000Z",
+   "author": "Sirene Studio",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32015",
+     "name": "Futura Extra Bold",
+     "url": "https://fontsinuse.com/typefaces/32015/futura-extra-bold",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5374/440/4/5c5d6108/futura-extra-bold.png"
+    },
+    {
+     "id": "12",
+     "name": "Neue Haas Grotesk",
+     "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b2b8bd1/neue-haas-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312137/upto-700xauto/6b08112a/%C2%A9ApolloniaTheresaBitzan2026April_43310018.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312295/upto-700xauto/6b084b80/vdw-Einreichung-Fonts%20In%20Use-1399x927px_analog.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312273/upto-700xauto/6b084b80/vdw-Einreichung-Fonts%20In%20Use-1399x927px-14-1855.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312251/upto-700xauto/6b101d15/vdw-Einreichung-Fonts%20In%20Use-1399x927_handyfotospx2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/313/312267/upto-700xauto/6b101d15/vdw-Einreichung-Fonts%20In%20Use-1399x927px5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313142/upto-700xauto/6b101d15/vdw-Einreichung-20.jpeg"
+   ],
+   "excerpt": "The poster series celebrating the 20th anniversary of Vienna Design Week explores the relationship between typography and ornament through the theme of “Pattern Recognition”. Futura Extra Bold , the typeface used for the festival’s logo initials, forms the…"
+  },
+  {
+   "id": "81998",
+   "title": "Ich sehe was, was du nicht siehst.",
+   "url": "https://fontsinuse.com/uses/81998/ich-sehe-was-was-du-nicht-siehst-1",
+   "date": "2026-12-23T08:48:19.000Z",
+   "author": "Linus Hamm",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "96751",
+     "name": "Gopher",
+     "url": "https://fontsinuse.com/typefaces/96751/gopher",
+     "sample": "https://assets.fontsinuse.com/static/samples/16/15182/440/4/6818a17d/gopher.png"
+    },
+    {
+     "id": "183835",
+     "name": "Hal Timezone",
+     "url": "https://fontsinuse.com/typefaces/183835/hal-timezone",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9588/440/4/62068632/hal-timezone.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313134/upto-700xauto/6b2b8ae4/261202_FontsInUse_Auswahl1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313135/upto-700xauto/6b100f90/261202_FontsInUse_Auswahl2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313136/upto-700xauto/6b100f94/261202_FontsInUse_Auswahl3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313137/upto-700xauto/6b100f97/261202_FontsInUse_Auswahl4.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313138/upto-700xauto/6b100f9b/261202_FontsInUse_Auswahl5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/314/313139/upto-700xauto/6b100f9d/261202_FontsInUse_Auswahl6.jpeg"
+   ],
+   "excerpt": "I spy with my little eye something you can't see – but I'm not telling you where. In search of a little privacy between the lines, a design-led approach to the art and science of steganography takes shape. This bachelor's thesis explores, through design,…"
+  },
+  {
+   "id": "79201",
+   "title": "Nuit des Musées",
+   "url": "https://fontsinuse.com/uses/79201/nuit-des-musees",
+   "date": "2026-12-23T08:41:55.000Z",
+   "author": "Oudin Romain",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "218194",
+     "name": "Ginka",
+     "url": "https://fontsinuse.com/typefaces/218194/ginka",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11376/440/4/641b5329/ginka.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/306/305193/upto-700xauto/6abaa99c/1.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305194/upto-700xauto/6b2b896c/2.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305195/upto-700xauto/6abaa8f7/3.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305200/upto-700xauto/6abaac36/12.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305197/upto-700xauto/6abaa8f9/5.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/306/305201/upto-700xauto/6abaacbe/sq.jpeg"
+   ],
+   "excerpt": "Studio Pleine Forme designed the visual identity for the 2025 cultural programme of RMM – Réunion des Musées Métropolitains Rouen Normandie , covering Museum Night and the summer programme. The project is built around two contrasting visual worlds, playing…"
+  },
   {
    "id": "82089",
    "title": "Change Forces",
@@ -6242,7 +6457,7 @@
      "id": "12",
      "name": "Neue Haas Grotesk",
      "url": "https://fontsinuse.com/typefaces/12/neue-haas-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b1fbd91/neue-haas-grotesk.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/8/12/400/4/6b2b8bd1/neue-haas-grotesk.png"
     },
     {
      "id": "187865",
@@ -19269,221 +19484,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/281/280798/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-8-960x.jpeg"
    ],
    "excerpt": "Construire sans se trahir by Collectif Etc , published by Éditions Hyperville in 2025, brings together discussions held between 2023 and 2024 as part of the Architecture School of Commons action-research program. The publication examines alternative…"
-  },
-  {
-   "id": "80220",
-   "title": "L’Œil, issue 01",
-   "url": "https://fontsinuse.com/uses/80220/l-oeil-issue-01",
-   "date": "2026-10-21T07:16:04.000Z",
-   "author": "205TF",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "246704",
-     "name": "Gando",
-     "url": "https://fontsinuse.com/typefaces/246704/gando-205tf",
-     "sample": "https://assets.fontsinuse.com/static/samples/18/17406/440/4/695e61bb/gando-205tf.png"
-    },
-    {
-     "id": "245702",
-     "name": "Pinokio",
-     "url": "https://fontsinuse.com/typefaces/245702/pinokio",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16822/440/4/695e47a5/pinokio.png"
-    },
-    {
-     "id": "233292",
-     "name": "Muoto Mono",
-     "url": "https://fontsinuse.com/typefaces/233292/muoto-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13064/440/4/65e7560b/muoto-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304308/upto-700xauto/6ab14cbc/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305133/upto-700xauto/6ad86791/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_2_Web.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305134/upto-700xauto/6aba6bd6/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_3_Web.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305136/upto-700xauto/6aba6c6f/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_4_Web.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305137/upto-700xauto/6aba6c7e/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_5_Web.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305138/upto-700xauto/6aba6c89/2026-09_Gando-Pinokio-Muoto_Oeil-Cacodylate_6_web.jpeg"
-   ],
-   "excerpt": "L’Œil is a bimonthly critical journal published by L’œil cacodylate , an independent bookshop based in Lyon, France. The first issue was released in July 2026. The journal brings together literary and art criticism, social science essays, columns,…"
-  },
-  {
-   "id": "74350",
-   "title": "ARCH+ 262",
-   "url": "https://fontsinuse.com/uses/74350/arch-262",
-   "date": "2026-10-21T07:04:21.000Z",
-   "author": "Alex Lescieux",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "233945",
-     "name": "Display Grotesk",
-     "url": "https://fontsinuse.com/typefaces/233945/display-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13213/440/4/661ef889/display-grotesk.png"
-    },
-    {
-     "id": "4",
-     "name": "Futura",
-     "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6ad863f6/futura.png"
-    },
-    {
-     "id": "229523",
-     "name": "Al Sigla",
-     "url": "https://fontsinuse.com/typefaces/229523/al-sigla",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12040/440/4/64c9f239/al-sigla.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304988/upto-700xauto/6ad86413/649236610_18515558116074207_8017890690754397699_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304996/upto-700xauto/6ad86408/ARCH_262_03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304995/upto-700xauto/6ad86408/ARCH_262_02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/305000/upto-700xauto/6ad86408/ARCH_262_07.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304997/upto-700xauto/6ad86408/ARCH_262_04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304999/upto-700xauto/6ad86408/ARCH_262_06.jpeg"
-   ],
-   "excerpt": "Issue 262 of the iconic architecture magazine ARCH+ is the second issue designed by Dan Solbach . Dedicated to “African Spatial Thinking”, it anticipates the first Pan-African Biennale of Architecture , to be held in Nairobi in September 2026."
-  },
-  {
-   "id": "80358",
-   "title": "To Talk With Others",
-   "url": "https://fontsinuse.com/uses/80358/to-talk-with-others",
-   "date": "2026-10-21T07:03:59.000Z",
-   "author": "Juliette Duhé",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "116093",
-     "name": "Compagnon",
-     "url": "https://fontsinuse.com/typefaces/116093/compagnon",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6237/440/4/5f7ade1c/compagnon.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305079/upto-700xauto/6ab8f4e8/To%20Talk%20With%20Othertotalkwithothers.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305083/upto-700xauto/6ab8f4e8/4.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305082/upto-700xauto/6ab8f74d/3.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305080/upto-700xauto/6ab8f74e/1.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305084/upto-700xauto/6ab8f74c/5.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305081/upto-700xauto/6ab8f527/2.png"
-   ],
-   "excerpt": "To Talk With Others is an exhibition and archival document looking back at a little-known chapter in the history of pipeline development in northern Canada."
-  },
-  {
-   "id": "80333",
-   "title": "A esquerda e o golpe de 1964 by Dênis de Moraes",
-   "url": "https://fontsinuse.com/uses/80333/a-esquerda-e-o-golpe-de-1964-by-denis-de-mora",
-   "date": "2026-10-21T07:00:00.000Z",
-   "author": "Túlio Cerquize",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "113755",
-     "name": "VTC Martin",
-     "url": "https://fontsinuse.com/typefaces/113755/vtc-martin",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6145/440/4/5e0063e9/vtc-martin.png"
-    },
-    {
-     "id": "166526",
-     "name": "Redonda",
-     "url": "https://fontsinuse.com/typefaces/166526/redonda",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8645/440/4/61422068/redonda.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304984/upto-700xauto/6ab6b78c/A%20Esquerda%20e%20o%20golpe%20de%201964_baixa.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304985/upto-700xauto/6ad85eeb/A%20Esquerda%20e%20o%20golpe%20de%201964%202_alt_baixa.jpeg"
-   ],
-   "excerpt": "Marking the 60th anniversary of the civil-military coup, journalist and writer Dênis de Moraes revisits his classic work, presenting previously unpublished accounts and material regarding the experiences and reflections of the Brazilian Left concerning the…"
-  },
-  {
-   "id": "80361",
-   "title": "Galerie C – Mask exhibition catalog",
-   "url": "https://fontsinuse.com/uses/80361/galerie-c-mask-exhibition-catalog",
-   "date": "2026-10-21T06:58:54.000Z",
-   "author": "ToStudio",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "160554",
-     "name": "ToStack",
-     "url": "https://fontsinuse.com/typefaces/160554/to-stack",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8343/440/4/671ba8f9/to-stack.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305085/upto-700xauto/6ad862bf/to_reproductions_maskgaleriec_221.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305086/upto-700xauto/6ab91ed2/to_reproductions_maskgaleriec_222.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305087/upto-700xauto/6ab91ed9/to_reproductions_maskgaleriec_223.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305088/upto-700xauto/6ab91ede/to_reproductions_maskgaleriec_224.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305089/upto-700xauto/6ab91eef/to_reproductions_maskgaleriec_225.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305090/upto-700xauto/6ab91ef0/to_reproductions_maskgaleriec_226.jpeg"
-   ],
-   "excerpt": "Galerie C is an independent contemporary art space in Neuchâtel (Switzerland), created in 2011 by Christian Egger. A Parisian branch opened on September 2020. This catalog has been produced at the occasion of the exhibition Mask , presenting the work of…"
-  },
-  {
-   "id": "80318",
-   "title": "Gather by Chris Viaud",
-   "url": "https://fontsinuse.com/uses/80318/gather-by-chris-viaud",
-   "date": "2026-10-21T06:51:10.000Z",
-   "author": "Richard Lipton",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "2255",
-     "name": "Meno Display",
-     "url": "https://fontsinuse.com/typefaces/2255/meno-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8846/440/4/6a6b1bd1/meno-display.png"
-    },
-    {
-     "id": "172752",
-     "name": "Meno Text",
-     "url": "https://fontsinuse.com/typefaces/172752/meno-text",
-     "sample": "https://assets.fontsinuse.com/static/samples/16/15258/440/4/6abe8a85/meno-text.png"
-    },
-    {
-     "id": "45323",
-     "name": "Poppins",
-     "url": "https://fontsinuse.com/typefaces/45323/poppins",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3327/440/4/69542ae9/poppins.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304915/upto-700xauto/6ac0a645/9781646434473.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304914/upto-700xauto/6ab5c394/content.png"
-   ],
-   "excerpt": "Gather by chef Chris Viaud is an elegantly designed cookbook centered on seasonal recipes and the experience of bringing people together around food. Published by Cider Mill Press , it features photography by Viaud’s brother, Phil Viaud ."
-  },
-  {
-   "id": "80325",
-   "title": "Frutilicious",
-   "url": "https://fontsinuse.com/uses/80325/frutilicious",
-   "date": "2026-10-21T06:35:40.000Z",
-   "author": "Fontfabric Type Foundry",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245536",
-     "name": "Transforma",
-     "url": "https://fontsinuse.com/typefaces/245536/transforma",
-     "sample": "https://assets.fontsinuse.com/static/renders/392/245536/400/4/6ad85d3d/transforma.png"
-    },
-    {
-     "id": "5600",
-     "name": "PT Sans",
-     "url": "https://fontsinuse.com/typefaces/5600/pt-sans",
-     "sample": "https://assets.fontsinuse.com/static/renders/6/5600/400/4/6ad85d3d/pt-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304948/upto-700xauto/6abf3b70/Fritilicious%201-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305416/upto-700xauto/6abf37e2/SaveInta-com_AQP4ORYL2AVa4FsANU5xxPjsfUIzPZNr3E9lWUnj6nuI1dVtGchsmaUCxUGQU0wc7ZxXj525EjMJM7TLjyT4jZz37jN1td7bTXsW2Iw.mp4",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304949/upto-700xauto/6abf3b86/Fritilicious%202-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304950/upto-700xauto/6abf37e2/Fritilicious%203-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304951/upto-700xauto/6abf37e2/Fritilicious%204-8.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304952/upto-700xauto/6ad85fd0/Fritilicious%205-8.png"
-   ],
-   "excerpt": "Frutilicious is a sweets shop in Antofagasta, Chile, offering all sorts of strawberry desserts. Their vibrant presence, bold identity was designed by Madrid-based Agencia Rosa ."
   }
  ]
 }
