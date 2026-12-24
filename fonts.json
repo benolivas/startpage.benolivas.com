@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-23T15:44:19.419Z",
+ "updated": "2026-12-24T15:38:43.785Z",
  "day": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "picks": [
-   "242569",
-   "233945",
-   "170074",
-   "170073",
-   "4901",
-   "217561",
-   "250812",
-   "134023",
-   "24686"
+   "244618",
+   "241223",
+   "75986",
+   "170075",
+   "4919",
+   "48059",
+   "247370",
+   "113112",
+   "245519"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-23",
-   "picks": [
-    "241223",
-    "170075",
-    "303",
-    "249995",
-    "227907",
-    "247934",
-    "231585",
-    "75986",
-    "244618"
-   ]
-  },
   {
    "date": "2026-11-24",
    "picks": [
@@ -434,9 +420,78 @@
     "134023",
     "24686"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "picks": [
+    "244618",
+    "241223",
+    "75986",
+    "170075",
+    "4919",
+    "48059",
+    "247370",
+    "113112",
+    "245519"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "80825",
+   "title": "Christmas 1977 postage stamps, Saint Lucia",
+   "url": "https://fontsinuse.com/uses/80825/christmas-1977-postage-stamps-saint-lucia",
+   "date": "2026-12-24T11:39:00.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "10754",
+     "name": "Motter Ombra",
+     "url": "https://fontsinuse.com/typefaces/10754/motter-ombra",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/575/440/4/570e203f/motter-ombra.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/308/307318/upto-700xauto/6ad33e3f/Christmas%201977.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315437/upto-700xauto/6b2cf2d1/St-%20Lucia%201977%20Christmas.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315438/upto-700xauto/6b2d0d0d/Motter%20Ombra%20glyph%20set.png"
+   ],
+   "excerpt": "Motter Ombra is one of my all-time display favorites, and yet I never paid much attention to its numerals. These Christmas stamps issued in 1977 by Caribbean island Saint Lucia feature several of them, including the 9 that looks like a minimalist nautilus…"
+  },
+  {
+   "id": "82274",
+   "title": "Don Janse & His 60 Voice Children’s Chorus – The Little Drummer Boy album art",
+   "url": "https://fontsinuse.com/uses/82274/don-janse-and-his-60-voice-children-s-chorus-",
+   "date": "2026-12-24T11:12:45.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "32131",
+     "name": "Renaissant",
+     "url": "https://fontsinuse.com/typefaces/32131/renaissant",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/32131/400/4/6b2cfe2e/renaissant.png"
+    },
+    {
+     "id": "238093",
+     "name": "Univers",
+     "url": "https://fontsinuse.com/typefaces/238093/univers-selectric",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14116/440/4/6706e1e8/univers-selectric.png"
+    },
+    {
+     "id": "6793",
+     "name": "Davida",
+     "url": "https://fontsinuse.com/typefaces/6793/davida",
+     "sample": "https://assets.fontsinuse.com/static/samples/12/11173/440/4/63eb6e38/davida.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314529/upto-700xauto/6b2cfdee/55704931661_0f9155567a_4k.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315371/upto-700xauto/6b2cfdc1/Merry%20Christmas.png"
+   ],
+   "excerpt": "This album by Don Janse & His 60 Voice Children’s Chorus was first released in 1962 by Pickwick Records as Christmas Drummer Boy , with a cover starring the ornate Filigree (1878)."
+  },
   {
    "id": "81979",
    "title": "ALTM",
@@ -466,7 +521,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/314/313154/upto-700xauto/6b2b96a6/6.png",
     "https://assets.fontsinuse.com/static/use-media-items/314/313155/upto-700xauto/6b2b96a7/9.png"
    ],
-   "excerpt": "A little too much (ALTM) is a creative studio based in Madrid, founded by Paula Checa Bermejo and Nicolas Péres-Enciso. In 2025, we decided it was time to give the studio a new look. We wanted to keep what had always been at the heart of A little too much…"
+   "excerpt": "A little too much (ALTM) is a creative studio based in Madrid, founded by Paula Checa Bermejo and Nicolás Peréz-Enciso. In 2025, we decided it was time to give the studio a new look. We wanted to keep what had always been at the heart of A little too much…"
   },
   {
    "id": "80607",
@@ -532,7 +587,7 @@
     "https://assets.fontsinuse.com/static/use-media-items/313/312993/upto-700xauto/6b0ea707/Senza%20titolo-2-08.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/313/312994/upto-700xauto/6b0ea707/Senza%20titolo-2-18.jpeg",
     "https://assets.fontsinuse.com/static/use-media-items/313/312995/upto-700xauto/6b2b91c1/Senza%20titolo-2-20.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/313/312997/upto-700xauto/6b0ea709/Senza%20titolo-2-40.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/313/312997/upto-700xauto/6b2bf5ca/Senza%20titolo-2-40.jpeg"
    ],
    "excerpt": "Humble is a book created and designed by opticmystic . A typographic meditation on ideas, philosophy and culture. If anything, it is a springboard for potentially interesting exercises."
   },
@@ -19409,81 +19464,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305099/upto-700xauto/6ad9b272/kokybiskasvetaine-aa-m1-1080x1920.jpeg"
    ],
    "excerpt": "Studio website of Kokybiska Svetaine , the one-person web design and development practice of me, Justas Arbatauskis. “Kokybiska Svetaine” is Lithuanian for “High quality websites”. The custom WordPress theme uses HK Grotesk for the running text and the…"
-  },
-  {
-   "id": "80316",
-   "title": "REVOLUTION 9 magazine feature",
-   "url": "https://fontsinuse.com/uses/80316/revolution-9-magazine-feature",
-   "date": "2026-10-22T06:04:00.000Z",
-   "author": "J. KÅARGHAUS",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "248",
-     "name": "Clarendon",
-     "url": "https://fontsinuse.com/typefaces/248/clarendon",
-     "sample": "https://assets.fontsinuse.com/static/renders/12/248/400/4/6ad9b572/clarendon.png"
-    },
-    {
-     "id": "250542",
-     "name": "Daft Font",
-     "url": "https://fontsinuse.com/typefaces/250542/daft-font",
-     "sample": "https://assets.fontsinuse.com/static/samples/20/19422/440/4/6ad9e09f/daft-font.png"
-    },
-    {
-     "id": "184128",
-     "name": "Exposure",
-     "url": "https://fontsinuse.com/typefaces/184128/exposure",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9615/440/4/62100fb1/exposure.png"
-    },
-    {
-     "id": "130699",
-     "name": "Futura Extra Bold Condensed",
-     "url": "https://fontsinuse.com/typefaces/130699/futura-extra-bold-condensed",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10046/440/4/62a6476d/futura-extra-bold-condensed.png"
-    },
-    {
-     "id": "4325",
-     "name": "Ocr A",
-     "url": "https://fontsinuse.com/typefaces/4325/ocr-a",
-     "sample": "https://assets.fontsinuse.com/static/renders/51/4325/400/4/69a3b063/ocr-a.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304912/upto-700xauto/6ad9b558/%28A4%29%20FEATURE%20PAGE%20-%20NOIZE%20MAGAZINE%20%26%20REV9-3.png"
-   ],
-   "excerpt": "Special magazine feature on live music platform REVOLUTION 9 for Noize Magazine , Vol.3, out in September 2026. The design features a mix of serif, sans-serif and handwritten grunge-inspired fonts with which chaos and structure may sit together in an…"
-  },
-  {
-   "id": "75164",
-   "title": "Construire sans se trahir by Collectif Etc",
-   "url": "https://fontsinuse.com/uses/75164/construire-sans-se-trahir-by-collectif-etc",
-   "date": "2026-10-21T07:17:11.000Z",
-   "author": "Swiss Typefaces",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "7782",
-     "name": "Anchor",
-     "url": "https://fontsinuse.com/typefaces/7782/anchor",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1967/440/4/570e212b/anchor.png"
-    },
-    {
-     "id": "7884",
-     "name": "Suisse Int L",
-     "url": "https://fontsinuse.com/typefaces/7884/suisse-int-l",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1811/440/4/570e210f/suisse-int-l.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/281/280800/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-11c-1920x.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/281/280794/upto-700xauto/6a8702d7/asoc-etc-25-super-terrain-1-1920x.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/281/280795/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-4b-960x.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/281/280796/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-5b-960x.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/281/280797/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-6b-960x.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/281/280798/upto-700xauto/69b61af3/asoc-etc-25-super-terrain-8-960x.jpeg"
-   ],
-   "excerpt": "Construire sans se trahir by Collectif Etc , published by Éditions Hyperville in 2025, brings together discussions held between 2023 and 2024 as part of the Architecture School of Commons action-research program. The publication examines alternative…"
   }
  ]
 }
