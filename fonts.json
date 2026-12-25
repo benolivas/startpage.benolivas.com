@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-24T15:38:43.785Z",
+ "updated": "2026-12-25T15:39:51.092Z",
  "day": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "picks": [
-   "244618",
-   "241223",
-   "75986",
-   "170075",
-   "4919",
-   "48059",
-   "247370",
-   "113112",
-   "245519"
+   "191302",
+   "250556",
+   "250788",
+   "245561",
+   "4907",
+   "247846",
+   "21479",
+   "45889",
+   "3357"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-24",
-   "picks": [
-    "57",
-    "205972",
-    "250788",
-    "245561",
-    "233292",
-    "191302",
-    "229051",
-    "250556",
-    "250341"
-   ]
-  },
   {
    "date": "2026-11-25",
    "picks": [
@@ -434,9 +420,301 @@
     "113112",
     "245519"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "picks": [
+    "191302",
+    "250556",
+    "250788",
+    "245561",
+    "4907",
+    "247846",
+    "21479",
+    "45889",
+    "3357"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82414",
+   "title": "Public Zone – “Naive” single cover",
+   "url": "https://fontsinuse.com/uses/82414/public-zone-naive-single-cover",
+   "date": "2026-12-25T14:43:00.000Z",
+   "author": "Herb Lubalin Study Center",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "39241",
+     "name": "Penny Farthing",
+     "url": "https://fontsinuse.com/typefaces/39241/penny-farthing",
+     "sample": "https://assets.fontsinuse.com/static/samples/2/1779/440/4/570e2108/penny-farthing.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b2e6bf7/futura.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315108/upto-700xauto/6b286c7f/naive.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315107/upto-700xauto/6b2e6aea/naive_back.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315109/upto-700xauto/6b2e6af1/R-3423673-1379347857-2551.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315106/upto-700xauto/6b2e6b0c/777867301_1740200847245594_5919410117391380541_n.jpeg"
+   ],
+   "excerpt": "Cover of the 7″ single released by the band Public Zone. This was their only release. The band consisted of Peter Godwin , Duncan Brown and Sean Lyons who were members of Metro . The band briefly changed their name to Public Zone and released this single…"
+  },
+  {
+   "id": "28182",
+   "title": "Chiswick logo",
+   "url": "https://fontsinuse.com/uses/28182/chiswick-logo",
+   "date": "2026-12-25T14:40:20.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "1825",
+     "name": "Le Griffe",
+     "url": "https://fontsinuse.com/typefaces/1825/le-griffe",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1825/400/4/6b2e8055/le-griffe.png"
+    },
+    {
+     "id": "6101",
+     "name": "Grotesque No. 9",
+     "url": "https://fontsinuse.com/typefaces/6101/grotesque-no-9",
+     "sample": "https://assets.fontsinuse.com/static/renders/7/6101/400/4/6b2e8055/grotesque-no-9.png"
+    },
+    {
+     "id": "134618",
+     "name": "Bold Antique",
+     "url": "https://fontsinuse.com/typefaces/134618/bold-antique",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6969/440/4/64427610/bold-antique.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/103/102480/upto-700xauto/6b2e8090/48256761397_f4d1c07989_k.jpeg"
+   ],
+   "excerpt": "“Hang Loose (I’ve Gotta Rock)” with B-side “Together For Ever” by Whirlwind, CH NS 25, 1978"
+  },
+  {
+   "id": "82407",
+   "title": "Crass – Yes Sir, I Will album art",
+   "url": "https://fontsinuse.com/uses/82407/crass-yes-sir-i-will-album-art",
+   "date": "2026-12-25T13:27:00.000Z",
+   "author": "Jakob Maser",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "7697",
+     "name": "Kabel Black",
+     "url": "https://fontsinuse.com/typefaces/7697/kabel-black",
+     "sample": "https://assets.fontsinuse.com/static/renders/8/7697/400/4/6b2e6981/kabel-black.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315065/upto-700xauto/6b2826d0/crass--yes-sir-i-will--a.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315066/upto-700xauto/6b2826d7/crass--yes-sir-i-will--b.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315067/upto-700xauto/6b2e6736/crass--yes-sir-i-will--c.jpeg"
+   ],
+   "excerpt": "Released in 1983 on Crass Records , Yes Sir, I Will features a predominantly typographic sleeve design combining the geometric letterforms of Kabel Black with distinctive stencil letters. The latter are either custom, or from an unidentified typeface.…"
+  },
+  {
+   "id": "82399",
+   "title": "Simple Minds – Empires and Dance album art",
+   "url": "https://fontsinuse.com/uses/82399/simple-minds-empires-and-dance-album-art",
+   "date": "2026-12-25T13:06:18.000Z",
+   "author": "ronin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "45",
+     "name": "Gill Sans",
+     "url": "https://fontsinuse.com/typefaces/45/gill-sans",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/45/400/4/6b2e6a4b/gill-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315024/upto-700xauto/6b278ae2/lp_empires-and-dance_simple-minds_0000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315025/upto-700xauto/6b278ae4/lp_empires-and-dance_simple-minds_0001.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315026/upto-700xauto/6b278ae7/lp_empires-and-dance_simple-minds_0002.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315027/upto-700xauto/6b278ae9/lp_empires-and-dance_simple-minds_0003.jpeg"
+   ],
+   "excerpt": "Empires and Dance is the third album of the Simple Minds discography. This was during their early experimental post-punk era, before they transitioned into a stadium sound with Sparkle in the Rain and Once Upon a Time ."
+  },
+  {
+   "id": "79385",
+   "title": "Wayne King and His Orchestra – The Sweetest Sounds album art",
+   "url": "https://fontsinuse.com/uses/79385/wayne-king-and-his-orchestra-the-sweetest-sou",
+   "date": "2026-12-25T13:01:00.000Z",
+   "author": "Javi Gonzalez",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "240198",
+     "name": "Filmotype Earl",
+     "url": "https://fontsinuse.com/typefaces/240198/filmotype-earl",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14386/440/4/674bcf36/filmotype-earl.png"
+    },
+    {
+     "id": "1591",
+     "name": "Alternate Gothic",
+     "url": "https://fontsinuse.com/typefaces/1591/alternate-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1591/400/4/6b2e6e94/alternate-gothic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/301/300262/upto-700xauto/6a774b04/lp_the-sweetest-sounds_wayne-king-and-his-orchestra_0000.jpeg"
+   ],
+   "excerpt": "The Sweetest Sounds is a 1963 easy-listening 12-inch vinyl LP by Wayne King and His Orchestra , released on Decca Records. Known as the “Waltz King,” Wayne King (1901–1985) offers smooth, romantic orchestral pop and jazz-influenced interpretations of early…"
+  },
+  {
+   "id": "82067",
+   "title": "Marina Watanabe – Mood Moonish album art",
+   "url": "https://fontsinuse.com/uses/82067/marina-watanabe-mood-moonish-album-art",
+   "date": "2026-12-25T12:56:33.000Z",
+   "author": "Justin Desnoyers",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "82065",
+     "name": "Filmotype Portly",
+     "url": "https://fontsinuse.com/typefaces/82065/filmotype-metro-and-portly",
+     "sample": "https://assets.fontsinuse.com/static/samples/6/5884/440/4/5d8b56c2/filmotype-metro-and-portly.png"
+    },
+    {
+     "id": "31653",
+     "name": "Kestrel Script",
+     "url": "https://fontsinuse.com/typefaces/31653/kestrel-script",
+     "sample": "https://assets.fontsinuse.com/static/renders/36/31653/400/4/6b2e6802/kestrel-script.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315474/upto-700xauto/6b2e5fc9/Mood%20Moonish.jpeg"
+   ],
+   "excerpt": "Mood Moonish is the 1991 studio album by Japanese pop singer Marina Watanabe , released by Epic/Sony Records (ESCB-1167)."
+  },
+  {
+   "id": "48688",
+   "title": "The Best of Lee Dorsey album art",
+   "url": "https://fontsinuse.com/uses/48688/the-best-of-lee-dorsey-album-art",
+   "date": "2026-12-25T12:54:21.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "1160",
+     "name": "Univers",
+     "url": "https://fontsinuse.com/typefaces/1160/univers",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1160/400/4/6b2e677e/univers.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/293/292168/upto-700xauto/6a11c2a2/The%20Best%20of%20Lee%20Dorsey.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/171/170160/upto-700xauto/6a11c2a2/52297805237_a9573ac7c1_4k.jpeg"
+   ],
+   "excerpt": "Lee Dorsey was a pop and R&B singer born on Christmas Eve 1924 in New Orleans, Louisiana. A childhood friend of Fats Domino , he entered the music business in 1958. His biggest hits were “ Ya Ya ” (1961) and “ Working in the Coal Mine ” (1966), the former…"
+  },
+  {
+   "id": "24497",
+   "title": "Roméo – “Petit Papa Noël” / “Ah! Les Petites Filles” single cover",
+   "url": "https://fontsinuse.com/uses/24497/romeo-petit-papa-noel-ah-les-petites-filles-s",
+   "date": "2026-12-25T11:39:00.000Z",
+   "author": "Garrison Martin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "41539",
+     "name": "Schmalfette Grotesk",
+     "url": "https://fontsinuse.com/typefaces/41539/schmalfette-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17506/440/4/696f9348/schmalfette-grotesk.png"
+    },
+    {
+     "id": "130699",
+     "name": "Futura Extra Bold Condensed",
+     "url": "https://fontsinuse.com/typefaces/130699/futura-extra-bold-condensed",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10046/440/4/62a6476d/futura-extra-bold-condensed.png"
+    }
+   ],
+   "images": [],
+   "excerpt": "A-side is a cover of the French Christmas classic “ Petit Papa Noël ” originally by Tino Rossi . This version is by Roméo (born Georges Brize). Photography by Jim Lansley."
+  },
+  {
+   "id": "82521",
+   "title": "Paul Parnes – Merry Christmas from Hank Ketcham’s Dennis the Menace single cover",
+   "url": "https://fontsinuse.com/uses/82521/paul-parnes-merry-christmas-from-hank-ketcham",
+   "date": "2026-12-25T10:04:00.000Z",
+   "author": "Fonts In Use Staff",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "247194",
+     "name": "Plato",
+     "url": "https://fontsinuse.com/typefaces/247194/filmotype-plato",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17691/440/4/69917d17/filmotype-plato.png"
+    },
+    {
+     "id": "3480",
+     "name": "Flyer",
+     "url": "https://fontsinuse.com/typefaces/3480/filmotype-flyer",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/3480/400/4/6b2e77f0/filmotype-flyer.png"
+    },
+    {
+     "id": "11884",
+     "name": "Twentieth Century Ultrabold",
+     "url": "https://fontsinuse.com/typefaces/11884/twentieth-century-ultrabold",
+     "sample": "https://assets.fontsinuse.com/static/samples/17/16765/440/4/68ec0774/twentieth-century-ultrabold.png"
+    },
+    {
+     "id": "76",
+     "name": "Akzidenz-Grotesk",
+     "url": "https://fontsinuse.com/typefaces/76/akzidenz-grotesk",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/894/440/4/570e2072/akzidenz-grotesk.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315475/upto-700xauto/6b2e72d8/4068797759_75bb037a4b_b.jpeg"
+   ],
+   "excerpt": "This 7″ record with two Christmas-themed songs written and composed by Paul Parnes (1925–2017) was released by Little Golden Records ."
+  },
+  {
+   "id": "30136",
+   "title": "Kees de Kort – Wat de Bijbel ons vertelt",
+   "url": "https://fontsinuse.com/uses/30136/kees-de-kort-wat-de-bijbel-ons-vertelt",
+   "date": "2026-12-24T21:04:00.000Z",
+   "author": "Matthijs Sluiter",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "10649",
+     "name": "Mercator",
+     "url": "https://fontsinuse.com/typefaces/10649/mercator",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/530/440/4/570e2037/mercator.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/103/102351/upto-700xauto/6b2d83fc/jezusisgeboren.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/103/102354/upto-700xauto/6b2d839e/jezusisopgestaan.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/103/102349/upto-700xauto/6b2d83a5/opgestaan.png",
+    "https://assets.fontsinuse.com/static/use-media-items/103/102347/upto-700xauto/6b2d83d1/demandiegedooptwerd.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/103/102355/upto-700xauto/6b2d83f2/dewagenstaatstil.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/103/102350/upto-700xauto/6b2d8404/Jozef.jpeg"
+   ],
+   "excerpt": "Jezus is geboren (“Jezus is born“), the first edition of the series"
+  },
   {
    "id": "80825",
    "title": "Christmas 1977 postage stamps, Saint Lucia",
@@ -19187,283 +19465,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305350/upto-700xauto/6adb225d/05-guests.jpeg"
    ],
    "excerpt": "White paper, black ink and one red: djdb.kr is the archive of Daejang Dakbal, a small chicken-feet restaurant in Seongnam, Korea. It was built by me, its owner, when it closed after 1,330 days."
-  },
-  {
-   "id": "80456",
-   "title": "AI Zeitgeist website",
-   "url": "https://fontsinuse.com/uses/80456/ai-zeitgeist-website",
-   "date": "2026-10-23T09:00:00.000Z",
-   "author": "Sascha van den Bloock",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245321",
-     "name": "Schibsted Grotesk",
-     "url": "https://fontsinuse.com/typefaces/245321/schibsted-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16580/440/4/68cad8b4/schibsted-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/309/308175/upto-700xauto/6adb5239/01-wall-square.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308187/upto-700xauto/6adb5408/05-quote.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308170/upto-700xauto/6adb53fd/09-menu.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308172/upto-700xauto/6adb53fc/14-mobile.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308171/upto-700xauto/6adb53fc/10-speaker-page.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308173/upto-700xauto/6adb52a3/13-daily-mail.jpeg"
-   ],
-   "excerpt": "The wall: the current quote types itself in Schibsted Grotesk ExtraBold, earlier quotes fill the background in Bold"
-  },
-  {
-   "id": "80379",
-   "title": "Encounters: Giacometti guidebook",
-   "url": "https://fontsinuse.com/uses/80379/encounters-giacometti-guidebook",
-   "date": "2026-10-22T07:49:00.000Z",
-   "author": "HAL Typefaces",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "232874",
-     "name": "HAL Repost",
-     "url": "https://fontsinuse.com/typefaces/232874/hal-repost",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12904/440/4/65bd1d45/hal-repost.png"
-    },
-    {
-     "id": "75986",
-     "name": "Girott",
-     "url": "https://fontsinuse.com/typefaces/75986/girott",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4378/440/4/5aa00a94/girott.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305177/upto-700xauto/6ad9bbb9/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%201.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305179/upto-700xauto/6aba7b35/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%2012.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305182/upto-700xauto/6aba7b35/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%208.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305180/upto-700xauto/6aba7b35/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%202.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305183/upto-700xauto/6aba7b35/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%205.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305181/upto-700xauto/6aba7b35/251112%20Barbican%20Giacometti%20Encounters%20Mona%20Hatoum%20IG%2010.jpeg"
-   ],
-   "excerpt": "Encounters: Giacometti is a series of three exhibitions at London’s Barbican in collaboration with the Fondation Giacometti, which positions historic sculptures by Alberto Giacometti with new works by contemporary artists. The year-long series launched in…"
-  },
-  {
-   "id": "80375",
-   "title": "The North Face – “Never just a hike.” campaign",
-   "url": "https://fontsinuse.com/uses/80375/the-north-face-never-just-a-hike-campaign",
-   "date": "2026-10-22T07:47:00.000Z",
-   "author": "Vincenzo Marchese Ragona",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "3483",
-     "name": "Neue Helvetica",
-     "url": "https://fontsinuse.com/typefaces/3483/neue-helvetica",
-     "sample": "https://assets.fontsinuse.com/static/renders/4/3483/400/4/6af18a0e/neue-helvetica.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305151/upto-700xauto/6ad9bfc1/CS_Posters.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305129/upto-700xauto/6aba7a5c/CS_Hero-ezgif-com-resize.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305142/upto-700xauto/6aba7a5c/CS_BrightLights.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305148/upto-700xauto/6aba7a5c/CS_Layout.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305147/upto-700xauto/6aba7a5b/CS_HinLad.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305146/upto-700xauto/6aba7a5b/CS_Framed.png"
-   ],
-   "excerpt": "The campaign is built around the idea that no two hikes are the same. Every person moves through the landscape differently, shaped by individual decisions, unexpected encounters, and moments unique to their experience. Rather than presenting hiking as a…"
-  },
-  {
-   "id": "80416",
-   "title": "FIBER Festival 2026",
-   "url": "https://fontsinuse.com/uses/80416/fiber-festival-2026",
-   "date": "2026-10-22T07:46:48.000Z",
-   "author": "Inès Davodeau",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "248734",
-     "name": "OVR Demorny",
-     "url": "https://fontsinuse.com/typefaces/248734/ovr-demorny",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18387/440/4/6a4e65fd/ovr-demorny.png"
-    },
-    {
-     "id": "41429",
-     "name": "Favorit",
-     "url": "https://fontsinuse.com/typefaces/41429/abc-favorit",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2330/440/4/570e216b/abc-favorit.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305300/upto-700xauto/6abd3e2c/Capture%20d%E2%80%99e%CC%81cran%202026-09-30%20a%CC%80%2018-51-15.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305292/upto-700xauto/6abd3e22/Exhibition-Fragile-TerrainsMay-22-31-2026-de-Brakke-GrondIn-a-time-marked-by-ecological-strain-and-geopolitical-violence-where-hard-power-often-produc%20%281%29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305299/upto-700xauto/6abd3e22/Thank-you-for-bringing-FIBER-Festival-2026-to-life-Our-hearts-are-full-after-four-festival-days-exploring-all-matters-of-Fragile-Forces-Following-our-.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305294/upto-700xauto/6abd3e22/Dear-community-and-visitors-in-keeping-with-this-years-theme-Fragile-Forces-we-are-sharing-this-message-with-you-This-is-in-response-to-sharp-rises-in.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305295/upto-700xauto/6abd3e22/Exhibition-Fragile-TerrainsMay-22-31-2026-de-Brakke-GrondIn-a-time-marked-by-ecological-strain-and-geopolitical-violence-where-hard-power-often-produc.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305296/upto-700xauto/6abd3e22/FIBER-Festival-2026-Opening-ConcertMay-28-20302230-de-Brakke-GrondFIBER-Festival-2026-begins-with-a-slow-immersion-a-night-shaped-by-two-performances-.jpeg"
-   ],
-   "excerpt": "OVR Demorny and Favorit were used for the branding of the 11th edition of FIBER Festival , taking place in Amsterdam."
-  },
-  {
-   "id": "79910",
-   "title": "Stéréo Couleurs by Atelier Bingo",
-   "url": "https://fontsinuse.com/uses/79910/stereo-couleurs-by-atelier-bingo",
-   "date": "2026-10-22T07:45:00.000Z",
-   "author": "Omnitype",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "218207",
-     "name": "Ot Format Display",
-     "url": "https://fontsinuse.com/typefaces/218207/ot-format-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11391/440/4/641c3de7/ot-format-display.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/303/302748/upto-700xauto/6ad9bdb5/Atelier-Bingo_IG_01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302749/upto-700xauto/6a9ffa25/Atelier-Bingo_IG_2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302750/upto-700xauto/6a9ffa26/Atelier-Bingo_IG_3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302751/upto-700xauto/6a9ffa27/Atelier-Bingo_IG_4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302752/upto-700xauto/6a9ffa28/Atelier-Bingo_IG_5.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/303/302753/upto-700xauto/6a9ffa29/Atelier-Bingo_IG_6.jpeg"
-   ],
-   "excerpt": "Stéréo Couleurs is the second book by Atelier Bingo published by Éditions FP&CF , after Mambo published in 2015. This new book, in pocket format, brings together a set of handmade collages with cut-out papers, scattered scraps gleaned here and there,…"
-  },
-  {
-   "id": "80308",
-   "title": "Uman monograph",
-   "url": "https://fontsinuse.com/uses/80308/uman-monograph",
-   "date": "2026-10-22T07:41:27.000Z",
-   "author": "Edouard Berard",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245646",
-     "name": "Sita Sans",
-     "url": "https://fontsinuse.com/typefaces/245646/sita-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16782/440/4/68ee3122/sita-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305103/upto-700xauto/6ad9be5c/Screenshot%202026-09-28%20at%2010-32-29.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304850/upto-700xauto/6ad9be37/M-uman-en-3728-3d-spread-1-3000-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305216/upto-700xauto/6ad9be37/IMG_2245.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305217/upto-700xauto/6ad9be38/IMG_2249.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304851/upto-700xauto/6ad9be38/M-uman-en-3728-3d-spread-2-3000-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304853/upto-700xauto/6ad9be38/M-uman-en-3728-3d-spread-4-3000-jpg.webp"
-   ],
-   "excerpt": "Uman is the first comprehensive book on the expansive, kaleidoscopic work of Somali American artist Uman ."
-  },
-  {
-   "id": "79495",
-   "title": "Duurzame Masterchef",
-   "url": "https://fontsinuse.com/uses/79495/duurzame-masterchef",
-   "date": "2026-10-22T07:37:51.000Z",
-   "author": "Jonas Pelzer",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "157447",
-     "name": "Fictional",
-     "url": "https://fontsinuse.com/typefaces/157447/fictional",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8174/440/4/608804d1/fictional.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305268/upto-700xauto/6abd1349/Logo.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305269/upto-700xauto/6abd18b2/Schort.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305266/upto-700xauto/6abd134c/Hadnleiding-binnenwerk.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305267/upto-700xauto/6abd134c/Hadnleiding-voorkant.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305270/upto-700xauto/6abd1347/Werkblad.webp"
-   ],
-   "excerpt": "Duurzame Masterchef (“Sustainable Masterchef”)is an educational project about sustainable food, developed for Natuur- en Milieueducatie Den Haag . The project includes a visual identity, an educational booklet, worksheets and a cooking apron."
-  },
-  {
-   "id": "80332",
-   "title": "Rocksteady",
-   "url": "https://fontsinuse.com/uses/80332/rocksteady",
-   "date": "2026-10-22T07:29:15.000Z",
-   "author": "ABC-ETC.COM",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "236060",
-     "name": "Giornale Etc",
-     "url": "https://fontsinuse.com/typefaces/236060/giornale-etc",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14143/440/4/670e70b9/giornale-etc.png"
-    },
-    {
-     "id": "74361",
-     "name": "Roboto Mono",
-     "url": "https://fontsinuse.com/typefaces/74361/roboto-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4194/440/4/5ee1e94f/roboto-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/305/304976/upto-700xauto/6ab6ae8d/ROCKSTEADY_Brand_17.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304975/upto-700xauto/6ab6af7e/ROCKSTEADY_Brand_00.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304977/upto-700xauto/6ab6af7e/ROCKSTEADY_Brand_06.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304983/upto-700xauto/6ab6af7e/ROCKSTEADY_Brand_05.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304978/upto-700xauto/6ab6af79/ROCKSTEADY_Brand_15.png",
-    "https://assets.fontsinuse.com/static/use-media-items/305/304979/upto-700xauto/6ab6af78/ROCKSTEADY_Brand_16.png"
-   ],
-   "excerpt": "A custom version of Giornale Etc – with a modified R and K – is used for the logo of Korean fashion brand Rocksteady . It is paired with Roboto Mono ."
-  },
-  {
-   "id": "80373",
-   "title": "Vestee",
-   "url": "https://fontsinuse.com/uses/80373/vestee",
-   "date": "2026-10-22T07:09:59.000Z",
-   "author": "Giulia Boggio",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245736",
-     "name": "DGM Sprinter",
-     "url": "https://fontsinuse.com/typefaces/245736/dgm-sprinter",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16861/440/4/68f9c082/dgm-sprinter.png"
-    },
-    {
-     "id": "168474",
-     "name": "Tarnac Sans",
-     "url": "https://fontsinuse.com/typefaces/168474/tarnac-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8807/440/4/61532e02/tarnac-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305110/upto-700xauto/6aba2ffe/Screenshot%202026-09-28%20at%2011-04-45.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305111/upto-700xauto/6aba2e6c/Screenshot%202026-09-28%20at%2011-04-54.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305112/upto-700xauto/6aba2e6d/Screenshot%202026-09-28%20at%2011-05-26.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305113/upto-700xauto/6aba2e6e/Screenshot%202026-09-28%20at%2011-06-59.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305114/upto-700xauto/6ad9b707/Screenshot%202026-09-28%20at%2011-07-06.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305115/upto-700xauto/6aba2e70/Screenshot%202026-09-28%20at%2011-07-23.png"
-   ],
-   "excerpt": "Vestee (formerly Zagga) is a New Zealand peer-to-peer lending platform that connects investors with borrowers seeking property-backed loans."
-  },
-  {
-   "id": "80363",
-   "title": "Kokybiska Svetaine portfolio website",
-   "url": "https://fontsinuse.com/uses/80363/kokybiska-svetaine-portfolio-website",
-   "date": "2026-10-22T06:56:27.000Z",
-   "author": "Justas Arbatauskis",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "105971",
-     "name": "Space Grotesk",
-     "url": "https://fontsinuse.com/typefaces/105971/space-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5840/440/4/5d46f232/space-grotesk.png"
-    },
-    {
-     "id": "47810",
-     "name": "HK Grotesk",
-     "url": "https://fontsinuse.com/typefaces/47810/hk-grotesk",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4002/440/4/6006d092/hk-grotesk.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305096/upto-700xauto/6ad9b3b4/kokybiskasvetaine-aa-1-1920x1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305097/upto-700xauto/6ad9b26a/kokybiskasvetaine-aa-2-1920x1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305098/upto-700xauto/6ad9b26e/kokybiskasvetaine-aa-3-1920x1080.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305099/upto-700xauto/6ad9b272/kokybiskasvetaine-aa-m1-1080x1920.jpeg"
-   ],
-   "excerpt": "Studio website of Kokybiska Svetaine , the one-person web design and development practice of me, Justas Arbatauskis. “Kokybiska Svetaine” is Lithuanian for “High quality websites”. The custom WordPress theme uses HK Grotesk for the running text and the…"
   }
  ]
 }
