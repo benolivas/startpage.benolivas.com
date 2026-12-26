@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-25T15:39:51.092Z",
+ "updated": "2026-12-26T14:51:40.446Z",
  "day": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "picks": [
-   "191302",
-   "250556",
-   "250788",
-   "245561",
-   "4907",
-   "247846",
-   "21479",
-   "45889",
-   "3357"
+   "47197",
+   "16567",
+   "250391",
+   "95594",
+   "7242",
+   "217612",
+   "237409",
+   "88995",
+   "75973"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-25",
-   "picks": [
-    "28860",
-    "250391",
-    "250473",
-    "100795",
-    "5203",
-    "85897",
-    "47197",
-    "242238",
-    "250331"
-   ]
-  },
   {
    "date": "2026-11-26",
    "picks": [
@@ -434,9 +420,117 @@
     "45889",
     "3357"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "picks": [
+    "47197",
+    "16567",
+    "250391",
+    "95594",
+    "7242",
+    "217612",
+    "237409",
+    "88995",
+    "75973"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82381",
+   "title": "Fortnum & Mason cracker advertising flyers",
+   "url": "https://fontsinuse.com/uses/82381/fortnum-and-mason-cracker-advertising-flyers",
+   "date": "2026-12-26T12:17:00.000Z",
+   "author": "Stephen Coles",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "8863",
+     "name": "Monotype Garamond",
+     "url": "https://fontsinuse.com/typefaces/8863/monotype-garamond",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8446/440/4/60e40ff7/monotype-garamond.png"
+    },
+    {
+     "id": "4319",
+     "name": "Nicolas Cochin",
+     "url": "https://fontsinuse.com/typefaces/4319/nicolas-cochin",
+     "sample": "https://assets.fontsinuse.com/static/samples/13/12906/440/4/65bd21c3/nicolas-cochin.png"
+    },
+    {
+     "id": "236",
+     "name": "Caslon",
+     "url": "https://fontsinuse.com/typefaces/236/caslon",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/236/400/4/6b2f891b/caslon.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314979/upto-700xauto/6b2577e0/1004526_3.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314980/upto-700xauto/6b257803/1004526.webp"
+   ],
+   "excerpt": "Via John Overholt , from Honey & Wax Booksellers , “Two illustrated advertising flyers for Fortnum & Mason Christmas crackers, folded as issued for inclusion in promotional mailings”."
+  },
+  {
+   "id": "82380",
+   "title": "“Das Problem” card",
+   "url": "https://fontsinuse.com/uses/82380/das-problem-card",
+   "date": "2026-12-26T12:01:28.000Z",
+   "author": "Guido Kühn",
+   "staffPick": true,
+   "typefaces": [
+    {
+     "id": "16567",
+     "name": "Claudius",
+     "url": "https://fontsinuse.com/typefaces/16567/claudius",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2156/440/4/5a3e8d1c/claudius.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314974/upto-700xauto/6b25633a/DSCF3617.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314975/upto-700xauto/6b25633c/DSCF3612.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314976/upto-700xauto/6b2facac/DSCF3613.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314977/upto-700xauto/6b256342/DSCF3587.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314978/upto-700xauto/6b256345/DSCF3585.jpeg"
+   ],
+   "excerpt": "Claudius – Between Typographic Tradition, the Ideal of Craftsmanship, and the Shattering of Social Certainties"
+  },
+  {
+   "id": "82448",
+   "title": "“Wishes for Peace on Earth” / “Work for Peace on Earth” holiday cards",
+   "url": "https://fontsinuse.com/uses/82448/wishes-for-peace-on-earth-work-for-peace-on-e",
+   "date": "2026-12-26T09:45:36.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "28344",
+     "name": "Solemnis",
+     "url": "https://fontsinuse.com/typefaces/28344/solemnis",
+     "sample": "https://assets.fontsinuse.com/static/renders/377/28344/400/4/6b2f8cc1/solemnis.png"
+    },
+    {
+     "id": "3361",
+     "name": "Palatino",
+     "url": "https://fontsinuse.com/typefaces/3361/palatino",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/3361/400/4/6b2f8cc1/palatino.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315300/upto-700xauto/6b2f8950/55721339955_625e6e28d9_4k.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315311/upto-700xauto/6b2f8cf0/315301.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315509/upto-700xauto/6b2f8bd0/55721345590_666103c3d2_o.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315506/upto-700xauto/6b2f8bd0/55720933086_2e5401b4e7_o.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315507/upto-700xauto/6b2f8bcf/55721345485_b81276658d_k.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315511/upto-700xauto/6b2f89b9/55721345440_2700df6cae_o.jpeg"
+   ],
+   "excerpt": "These festive holiday cards were designed and printed by Michael Babcock of Interrobang Letterpress . He used foundry Solemnis , an uncial typeface by Günter Gerhard Lange , and two-color wreaths by ATF . The paper stock is Mohawk Superfine. The small…"
+  },
   {
    "id": "82414",
    "title": "Public Zone – “Naive” single cover",
@@ -19356,115 +19450,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305448/upto-700xauto/6abf743d/4.jpeg"
    ],
    "excerpt": "The NBC Chimes Museum is a research website by Michael Shoshani devoted to the history of NBC’s three-note radio signature and the dinner chimes that preceded it. The site brings together historical recordings, photographs, advertisements, correspondence…"
-  },
-  {
-   "id": "80447",
-   "title": "Dotremont au Pays des Logoneiges by Caroline Ghyselen",
-   "url": "https://fontsinuse.com/uses/80447/dotremont-au-pays-des-logoneiges-by-caroline-",
-   "date": "2026-10-23T09:42:25.000Z",
-   "author": "Pascal Liénard",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "38329",
-     "name": "Trianon",
-     "url": "https://fontsinuse.com/typefaces/38329/trianon",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1613/440/4/570e20ea/trianon.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305471/upto-700xauto/6abf7c13/AvecDotremont_0002.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305472/upto-700xauto/6abf7c14/AvecDotremont_0003.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305473/upto-700xauto/6abf7c3c/AvecDotremont_0004.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305474/upto-700xauto/6abf7c3c/AvecDotremont_0005.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305478/upto-700xauto/6abf7c1c/AvecDotremont_0011.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305480/upto-700xauto/6abf7c21/AvecDotremont_0013.jpeg"
-   ],
-   "excerpt": "In May 1976, poet and Cobra co-founder Christian Dotremont travelled to the Sámi homeland with young art historian Caroline Ghyselen. Published forty years later, this book is the first account of that journey to the land of “logoneiges”, the logograms…"
-  },
-  {
-   "id": "80448",
-   "title": "Folktory slit rail system",
-   "url": "https://fontsinuse.com/uses/80448/folktory-slit-rail-system",
-   "date": "2026-10-23T09:29:30.000Z",
-   "author": "Alt Type",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "245519",
-     "name": "ALT Picaro",
-     "url": "https://fontsinuse.com/typefaces/245519/alt-picaro",
-     "sample": "https://assets.fontsinuse.com/static/samples/17/16712/440/4/68e3c540/alt-picaro.png"
-    },
-    {
-     "id": "232232",
-     "name": "ALT Riviera",
-     "url": "https://fontsinuse.com/typefaces/232232/alt-riviera",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12727/440/4/658ee268/alt-riviera.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305468/upto-700xauto/6adb2ce3/Slit%20Rail_18.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305454/upto-700xauto/6abf7c90/Slit%20Rail_04.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305456/upto-700xauto/6abf7c91/Slit%20Rail_06.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305457/upto-700xauto/6abf7c90/Slit%20Rail_07.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305458/upto-700xauto/6abf7c90/Slit%20Rail_08.mp4",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305465/upto-700xauto/6adb27f9/Slit%20Rail_15.png"
-   ],
-   "excerpt": "Jade Liou designed the graphics promoting and explaining the slit rail system by Taiwan design studio Folktory , shown at the Taiwan Designer Furniture Exhibition , hosted by zzZoom . Her design uses ALT Picaro and ALT Riviera ."
-  },
-  {
-   "id": "80435",
-   "title": "DJDB, Daejang Dakbal archive website",
-   "url": "https://fontsinuse.com/uses/80435/djdb-daejang-dakbal-archive-website",
-   "date": "2026-10-23T09:14:57.000Z",
-   "author": "Jihoon Kang",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "219915",
-     "name": "Instrument Serif",
-     "url": "https://fontsinuse.com/typefaces/219915/instrument-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11812/440/4/648c6044/instrument-serif.png"
-    },
-    {
-     "id": "237493",
-     "name": "Geist Sans",
-     "url": "https://fontsinuse.com/typefaces/237493/geist-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13965/440/4/66e99a43/geist-sans.png"
-    },
-    {
-     "id": "237491",
-     "name": "Geist Mono",
-     "url": "https://fontsinuse.com/typefaces/237491/geist-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13964/440/4/66e999a3/geist-mono.png"
-    },
-    {
-     "id": "46751",
-     "name": "Source Han Serif",
-     "url": "https://fontsinuse.com/typefaces/46751/source-han-serif",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3719/440/4/595be37d/source-han-serif.png"
-    },
-    {
-     "id": "202260",
-     "name": "Pretendard",
-     "url": "https://fontsinuse.com/typefaces/202260/pretendard",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10292/440/4/62efc80f/pretendard.png"
-    },
-    {
-     "id": "127868",
-     "name": "DM Serif Display",
-     "url": "https://fontsinuse.com/typefaces/127868/dm-serif-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/7/6661/440/4/5ebe94bf/dm-serif-display.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305347/upto-700xauto/6adb269e/04-about.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305348/upto-700xauto/6adb2251/01-home.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305349/upto-700xauto/6adb2257/02-history.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305350/upto-700xauto/6adb225d/05-guests.jpeg"
-   ],
-   "excerpt": "White paper, black ink and one red: djdb.kr is the archive of Daejang Dakbal, a small chicken-feet restaurant in Seongnam, Korea. It was built by me, its owner, when it closed after 1,330 days."
   }
  ]
 }
