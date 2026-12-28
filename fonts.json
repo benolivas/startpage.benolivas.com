@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-27T15:16:19.247Z",
+ "updated": "2026-12-28T18:55:37.809Z",
  "day": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "picks": [
-   "231213",
-   "245558",
-   "248773",
-   "235075",
-   "248508",
-   "6393",
-   "3864",
-   "26133",
-   "229991"
+   "7317",
+   "250301",
+   "7884",
+   "110685",
+   "126060",
+   "250613",
+   "124907",
+   "19419",
+   "160541"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-27",
-   "picks": [
-    "35",
-    "48061",
-    "7317",
-    "250301",
-    "7884",
-    "240352",
-    "229327",
-    "110685",
-    "39028"
-   ]
-  },
   {
    "date": "2026-11-28",
    "picks": [
@@ -434,9 +420,316 @@
     "26133",
     "229991"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "picks": [
+    "7317",
+    "250301",
+    "7884",
+    "110685",
+    "126060",
+    "250613",
+    "124907",
+    "19419",
+    "160541"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82406",
+   "title": "Chicago Seed, Vol. 3, No. 11",
+   "url": "https://fontsinuse.com/uses/82406/chicago-seed-vol-3-no-11",
+   "date": "2026-12-28T19:05:00.000Z",
+   "author": "Juliette Duhé",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "251131",
+     "name": "The American Beauty",
+     "url": "https://fontsinuse.com/typefaces/251131/the-american-beauty",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19841/440/4/6b3291bd/the-american-beauty.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    },
+    {
+     "id": "1117",
+     "name": "News No. 14",
+     "url": "https://fontsinuse.com/typefaces/1117/news-no-14",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1117/400/4/6b3296ed/news-no-14.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315064/upto-700xauto/6b32962d/2.png"
+   ],
+   "excerpt": "Chicago Seed (also known as The Seed ) was a biweekly underground newspaper published from 1967 to 1974. Founded by Don Lewis and Earl Segal, its pages moved through music, poetry, film censorship and countercultural life, before taking a sharp political…"
+  },
+  {
+   "id": "61092",
+   "title": "Camerata Woodwind Quintet – Music Minus One French Horn album art",
+   "url": "https://fontsinuse.com/uses/61092/camerata-woodwind-quintet-music-minus-one-fre",
+   "date": "2026-12-28T17:44:30.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "231485",
+     "name": "Orient Express",
+     "url": "https://fontsinuse.com/typefaces/231485/orient-express",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19842/440/4/6b329b5b/orient-express.png"
+    },
+    {
+     "id": "303",
+     "name": "News Gothic",
+     "url": "https://fontsinuse.com/typefaces/303/news-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b329fff/news-gothic.png"
+    },
+    {
+     "id": "47380",
+     "name": "West Italiano",
+     "url": "https://fontsinuse.com/typefaces/47380/west-italiano",
+     "sample": "https://assets.fontsinuse.com/static/renders/382/47380/400/4/6b329fff/west-italiano.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    },
+    {
+     "id": "3359",
+     "name": "Optima",
+     "url": "https://fontsinuse.com/typefaces/3359/optima",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3359/400/4/6b329fff/optima.png"
+    },
+    {
+     "id": "4",
+     "name": "Futura",
+     "url": "https://fontsinuse.com/typefaces/4/futura",
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b329fff/futura.png"
+    },
+    {
+     "id": "1808",
+     "name": "Windsor",
+     "url": "https://fontsinuse.com/typefaces/1808/windsor",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1808/400/4/6b329fff/windsor.png"
+    },
+    {
+     "id": "48579",
+     "name": "Trade Gothic Extended",
+     "url": "https://fontsinuse.com/typefaces/48579/trade-gothic-extended",
+     "sample": "https://assets.fontsinuse.com/static/renders/314/48579/400/4/6b329fff/trade-gothic-extended.png"
+    },
+    {
+     "id": "238093",
+     "name": "Univers Selectric",
+     "url": "https://fontsinuse.com/typefaces/238093/univers-selectric",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14116/440/4/6706e1e8/univers-selectric.png"
+    },
+    {
+     "id": "44266",
+     "name": "Atf Garamond",
+     "url": "https://fontsinuse.com/typefaces/44266/atf-garamond",
+     "sample": "https://assets.fontsinuse.com/static/samples/4/3061/440/4/57f5874f/atf-garamond.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/226/225468/upto-700xauto/69b5d770/lp_music-minus-one-french-horn_camerata-woodwind-quintet_0000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/226/225469/upto-700xauto/6b329f89/lp_music-minus-one-french-horn_camerata-woodwind-quintet_0001.jpeg"
+   ],
+   "excerpt": "Orient Express is the name of a typeface shown by Photo-Lettering in the “Art Nouveau Xenotypes” section of their 1971 catalog, together with the similar Staudel Xenotype G . It was previously shown in their Alphabet Thesaurus Vol. 2 (1965) as Xenotype…"
+  },
+  {
+   "id": "82323",
+   "title": "Shakkar Shy identity and website",
+   "url": "https://fontsinuse.com/uses/82323/shakkar-shy-identity-and-website",
+   "date": "2026-12-28T15:44:27.000Z",
+   "author": "Steph Lee",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "201080",
+     "name": "Baloo",
+     "url": "https://fontsinuse.com/typefaces/201080/baloo",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19840/440/4/6b3281c4/baloo.png"
+    },
+    {
+     "id": "250974",
+     "name": "TAY Fortune",
+     "url": "https://fontsinuse.com/typefaces/250974/tay-fortune",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19839/440/4/6b32811b/tay-fortune.png"
+    },
+    {
+     "id": "184147",
+     "name": "Khand",
+     "url": "https://fontsinuse.com/typefaces/184147/khand",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9618/440/4/621355a0/khand.png"
+    },
+    {
+     "id": "72783",
+     "name": "Mukta",
+     "url": "https://fontsinuse.com/typefaces/72783/mukta",
+     "sample": "https://assets.fontsinuse.com/static/renders/75/72783/400/4/6b328405/mukta.png"
+    },
+    {
+     "id": "202263",
+     "name": "Mukta Latin",
+     "url": "https://fontsinuse.com/typefaces/202263/mukta-latin",
+     "sample": "https://assets.fontsinuse.com/static/renders/342/202263/400/4/6b3283dc/mukta-latin.png"
+    },
+    {
+     "id": "4869",
+     "name": "Arial",
+     "url": "https://fontsinuse.com/typefaces/4869/arial",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4869/400/4/6b3283dc/arial.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314704/upto-700xauto/6b237e9d/01.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314705/upto-700xauto/6b328368/02.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314706/upto-700xauto/6b237e9e/03.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314707/upto-700xauto/6b237e9f/04.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314708/upto-700xauto/6b237e9f/05.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314709/upto-700xauto/6b237ea0/06.jpeg"
+   ],
+   "excerpt": "Shakkar Shy makes Indian sweets with no added sugar in Abbotsford, British Columbia, from Dharma Devi’s recipes. The name is the same in both scripts, शक्कर शाय and SHAKKAR SHY, so the identity had to carry Devanagari and Latin with equal weight."
+  },
+  {
+   "id": "82290",
+   "title": "Tower of Questions trivia game",
+   "url": "https://fontsinuse.com/uses/82290/tower-of-questions-trivia-game",
+   "date": "2026-12-28T15:23:24.000Z",
+   "author": "fangly",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250965",
+     "name": "Alkhemikal",
+     "url": "https://fontsinuse.com/typefaces/250965/alkhemikal",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19791/440/4/6b237720/alkhemikal.png"
+    },
+    {
+     "id": "251130",
+     "name": "Pixel Operator",
+     "url": "https://fontsinuse.com/typefaces/251130/pixel-operator",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19838/440/4/6b327b3b/pixel-operator.png"
+    },
+    {
+     "id": "240616",
+     "name": "Chakra Petch",
+     "url": "https://fontsinuse.com/typefaces/240616/chakra-petch",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14401/440/4/6b327d50/chakra-petch.png"
+    },
+    {
+     "id": "13320",
+     "name": "Alegreya",
+     "url": "https://fontsinuse.com/typefaces/13320/alegreya",
+     "sample": "https://assets.fontsinuse.com/static/renders/17/13320/400/4/6b327eed/alegreya.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/315/314702/upto-700xauto/6b2378fe/Tower%20or%20Questions.png",
+    "https://assets.fontsinuse.com/static/use-media-items/315/314703/upto-700xauto/6b2378e5/Tower%20Questions%202.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315636/upto-700xauto/6b327e3e/Screenshot%202026-12-28%20at%2016-18-55.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315637/upto-700xauto/6b327e40/Screenshot%202026-12-28%20at%2016-19-41.png"
+   ],
+   "excerpt": "Tower of Questions is a “high-stakes daily trivia game” created by @thinkingshivers ."
+  },
+  {
+   "id": "82077",
+   "title": "Duke Nukem II",
+   "url": "https://fontsinuse.com/uses/82077/duke-nukem-ii",
+   "date": "2026-12-28T15:01:00.000Z",
+   "author": "tabmok99",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "112757",
+     "name": "Cartoon 12",
+     "url": "https://fontsinuse.com/typefaces/112757/cartoon-12",
+     "sample": "https://assets.fontsinuse.com/static/samples/7/6104/440/4/5de29517/cartoon-12.png"
+    },
+    {
+     "id": "7251",
+     "name": "Unidentified Typeface",
+     "url": "https://fontsinuse.com/typefaces/7251/unidentified-typeface",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/591/440/4/570e2042/unidentified-typeface.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313493/upto-700xauto/6b169903/duke%20nukem%20book.png"
+   ],
+   "excerpt": "Duke Nukem II is a 1993 platform game developed and published by Apogee Software . The game consists of four episodes (of eight levels each), the first available as shareware . It is the follow-up to 1991’s Duke Nukem , and followed by Duke Nukem 3D in…"
+  },
+  {
+   "id": "81802",
+   "title": "SparkTop website",
+   "url": "https://fontsinuse.com/uses/81802/sparktop-website",
+   "date": "2026-12-28T14:59:21.000Z",
+   "author": "Daniel Dell",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250613",
+     "name": "DiscoMonkey",
+     "url": "https://fontsinuse.com/typefaces/250613/discomonkey",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19482/440/4/6ae9e304/discomonkey.png"
+    },
+    {
+     "id": "12050",
+     "name": "Impress",
+     "url": "https://fontsinuse.com/typefaces/12050/impress-bitstream",
+     "sample": "https://assets.fontsinuse.com/static/samples/3/2131/440/4/570e2149/impress-bitstream.png"
+    },
+    {
+     "id": "1764",
+     "name": "Freestyle Script",
+     "url": "https://fontsinuse.com/typefaces/1764/freestyle-script",
+     "sample": "https://assets.fontsinuse.com/static/renders/13/1764/400/4/6b32794a/freestyle-script.png"
+    },
+    {
+     "id": "4869",
+     "name": "Arial",
+     "url": "https://fontsinuse.com/typefaces/4869/arial",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4869/400/4/6b3283dc/arial.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/313/312004/upto-700xauto/6b3278cd/Sparktop_pg01-5.webp"
+   ],
+   "excerpt": "Sparktop.org was an American website catering children and teenagers with learning disabilities, especially dyslexia. It was established by Schwab Learning before its rights were handed over to The Professor Garfield Foundation."
+  },
+  {
+   "id": "82100",
+   "title": "Chelsea Florist sign",
+   "url": "https://fontsinuse.com/uses/82100/chelsea-florist-sign",
+   "date": "2026-12-28T14:27:06.000Z",
+   "author": "gladys magnus",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "3897",
+     "name": "Coronet",
+     "url": "https://fontsinuse.com/typefaces/3897/coronet",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3897/400/4/6b3271bb/coronet.png"
+    },
+    {
+     "id": "3475",
+     "name": "Charme",
+     "url": "https://fontsinuse.com/typefaces/3475/charme",
+     "sample": "https://assets.fontsinuse.com/static/renders/4/3475/400/4/6b3271bb/charme.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/314/313593/upto-700xauto/6b3271c9/IMG_2100.jpeg"
+   ],
+   "excerpt": "Spotted in New York City, this florist’s shop at 237 8th Ave has been open since 1977. The name on the awning is set in Coronet . The phone number uses numerals from Charme . This sign is already present in a capture on Google Street View from 2009."
+  },
   {
    "id": "82436",
    "title": "Wild Animals I Have Known by Ernest Thompson Seton, Charles Scribner’s Sons",
@@ -449,7 +742,7 @@
      "id": "11066",
      "name": "Jenson Old Style",
      "url": "https://fontsinuse.com/typefaces/11066/jenson-old-style",
-     "sample": "https://assets.fontsinuse.com/static/renders/36/11066/400/4/6b312789/jenson-old-style.png"
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19826/440/4/6b3170f0/jenson-old-style.png"
     },
     {
      "id": "5417",
@@ -471,12 +764,12 @@
     }
    ],
    "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/316/315222/upto-700xauto/6b2993d4/IMG_1586.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/316/315223/upto-700xauto/6b2993d7/IMG_1587.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/316/315224/upto-700xauto/6b2993db/IMG_1588.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/316/315225/upto-700xauto/6b2993de/IMG_1590.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/316/315226/upto-700xauto/6b2993e2/IMG_1591.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/316/315227/upto-700xauto/6b2993e5/IMG_1593.jpeg"
+    "https://assets.fontsinuse.com/static/use-media-items/316/315577/upto-700xauto/6b318c95/Wild%20Animals.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315223/upto-700xauto/6b318c7c/IMG_1587.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315224/upto-700xauto/6b318c7c/IMG_1588.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315225/upto-700xauto/6b318c7c/IMG_1590.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315226/upto-700xauto/6b318c7d/IMG_1591.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315227/upto-700xauto/6b318c7c/IMG_1593.jpeg"
    ],
    "excerpt": "Wild Animals I Have Known is an 1898 book by naturalist and author Ernest Thompson Seton . It was enormously popular – the images are from the 33rd printing in 1916 – and it began a new genre of sentimental animal stories. One reviewer called it “original…"
   },
@@ -498,7 +791,7 @@
      "id": "303",
      "name": "News Gothic",
      "url": "https://fontsinuse.com/typefaces/303/news-gothic",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b31186b/news-gothic.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b329fff/news-gothic.png"
     }
    ],
    "images": [
@@ -525,7 +818,7 @@
      "id": "303",
      "name": "News Gothic",
      "url": "https://fontsinuse.com/typefaces/303/news-gothic",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b31186b/news-gothic.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/303/400/4/6b329fff/news-gothic.png"
     }
    ],
    "images": [
@@ -533,6 +826,32 @@
     "https://assets.fontsinuse.com/static/use-media-items/316/315545/upto-700xauto/6b3111f3/Joseph%20Andrews.jpeg"
    ],
    "excerpt": "The History of the Adventures of Joseph Andrews and of his Friend Mr. Abraham Adams , was the first full-length novel by the English author Henry Fielding to be published and among the early novels in the English language . Appearing in 1742 and defined by…"
+  },
+  {
+   "id": "82254",
+   "title": "Cat’s Cradle by Kurt Vonnegut, Jr., Delta",
+   "url": "https://fontsinuse.com/uses/82254/cat-s-cradle-by-kurt-vonnegut-jr-delta",
+   "date": "2026-12-27T11:30:00.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "113799",
+     "name": "Staudel Xenotype P",
+     "url": "https://fontsinuse.com/typefaces/113799/staudel-xenotype-p",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17936/440/4/69c97b5e/staudel-xenotype-p.png"
+    },
+    {
+     "id": "4015",
+     "name": "Hobo",
+     "url": "https://fontsinuse.com/typefaces/4015/hobo",
+     "sample": "https://assets.fontsinuse.com/static/renders/14/4015/400/4/6b31756b/hobo.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315552/upto-700xauto/6b312a3b/Cat%E2%80%99s%20Cradle%281%29.png"
+   ],
+   "excerpt": "Cat’s Cradle is Kurt Vonnegut ’s fourth novel, first published by Holt, Rinehart and Winston on March 18, 1963. The paperback edition followed the same year under Dell’s Delta imprint , with a cover designed by Murray Tinkelman (1933–2016)."
   },
   {
    "id": "82295",
@@ -710,7 +1029,7 @@
      "id": "4",
      "name": "Futura",
      "url": "https://fontsinuse.com/typefaces/4/futura",
-     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b2e6bf7/futura.png"
+     "sample": "https://assets.fontsinuse.com/static/renders/1/4/400/4/6b329fff/futura.png"
     }
    ],
    "images": [
@@ -19164,252 +19483,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305384/upto-700xauto/6abe7f36/The%20cocktail%20hour%20has%20a%20new%20dress%20code-.jpeg"
    ],
    "excerpt": "The brand identity for Snazzy Beverages , a ready-made cocktails brand, asked Thirst Craft to create their brand identity. Marques by Typeverything is being used alongside Bicyclette from Kostic and Antonio by Vernon Adams ."
-  },
-  {
-   "id": "81007",
-   "title": "By No Means",
-   "url": "https://fontsinuse.com/uses/81007/by-no-means",
-   "date": "2026-10-24T08:45:05.000Z",
-   "author": "Tom Watkins",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "248190",
-     "name": "Ashcroft",
-     "url": "https://fontsinuse.com/typefaces/248190/ashcroft",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18070/440/4/69e8a546/ashcroft.png"
-    },
-    {
-     "id": "150962",
-     "name": "Garton",
-     "url": "https://fontsinuse.com/typefaces/150962/garton",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7805/440/4/601a9e17/garton.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/309/308047/upto-700xauto/6ada34fa/02-full-bottle-range.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308048/upto-700xauto/6ada336b/01-wordmark-on-grapes.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308049/upto-700xauto/6ada336d/03-pinot-gris-label.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308051/upto-700xauto/6ada33ae/05-business-cards.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308053/upto-700xauto/6ada34c6/Screenshot%202026-10-22%20at%2017-07-05.png",
-    "https://assets.fontsinuse.com/static/use-media-items/309/308050/upto-700xauto/6ada34c6/04-rose-label.jpeg"
-   ],
-   "excerpt": "Ashcroft forms the stacked wordmark for By No Means , an Australian range of alcohol-free botanical drinks inspired by wine. Luke Robertson Studio in Paris developed the visual identity, packaging and art direction."
-  },
-  {
-   "id": "79389",
-   "title": "Potluck Spices",
-   "url": "https://fontsinuse.com/uses/79389/potluck-spices",
-   "date": "2026-10-24T08:42:29.000Z",
-   "author": "Rellence",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "233745",
-     "name": "Albra Sans",
-     "url": "https://fontsinuse.com/typefaces/233745/albra-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13177/440/4/66141a86/albra-sans.png"
-    },
-    {
-     "id": "232248",
-     "name": "Outfit",
-     "url": "https://fontsinuse.com/typefaces/232248/outfit",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12743/440/4/659537a1/outfit.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/302/301247/upto-700xauto/6a9a82c4/imgi_15_706794283_18093709598612339_8672222357235887121_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301936/upto-700xauto/6a915154/imgi_386_ChickenSpice_17c36451-f02e-41a5-b72d-08ab94a97d8e.png",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301933/upto-700xauto/6a915154/GrillfestDeluxe-visu.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301937/upto-700xauto/6a915155/imgi_32_761390844_18103578977612339_4537280027241028436_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301938/upto-700xauto/6a915155/imgi_49_735543747_18099957728612339_6843193833167129131_n.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/302/301254/upto-700xauto/6a915155/imgi_35_760105182_18103273256612339_1145951827053795757_n.jpeg"
-   ],
-   "excerpt": "Albra Sans by Rellence is used for the new brand identity of Potluck Spices , a German manufacturer and distributes high-quality, additive-free spice mixtures and salts packaged in distinctive, airtight ceramic pots designed to preserve optimal aroma."
-  },
-  {
-   "id": "80973",
-   "title": "HOI",
-   "url": "https://fontsinuse.com/uses/80973/hoi",
-   "date": "2026-10-24T08:31:14.000Z",
-   "author": "Andrej Sevcik",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "220009",
-     "name": "Emilio",
-     "url": "https://fontsinuse.com/typefaces/220009/emilio",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13005/440/4/65d5d60d/emilio.png"
-    },
-    {
-     "id": "93554",
-     "name": "Inter",
-     "url": "https://fontsinuse.com/typefaces/93554/inter",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5356/440/4/62a0fc07/inter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307919/upto-700xauto/6adb2020/App_Bier_Hoi_DSC05284_web-aspect-ratio-800-1000-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307915/upto-700xauto/6adb2020/App_Bier_Hoi_DSC05440_web-aspect-ratio-800-1000-1-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307927/upto-700xauto/6adb204e/HOI-Emilio_web.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307917/upto-700xauto/6adb204e/App_Bier_Hoi_DSC05438_web-aspect-ratio-1600-900-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307921/upto-700xauto/6ad8b4be/Hoi_Naturally_Brewed_Visual_2-jpg.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307918/upto-700xauto/6ad8b451/App_Bier_Hoi_DSC05464_web-aspect-ratio-1600-900-jpg.webp"
-   ],
-   "excerpt": "HOI is a line of non-alcoholic fermented malt drinks from Brauerei Locher in Appenzell, Switzerland. It launched with three flavors: grapefruit, maracuja and mate Yuzu. The drinks contain no added sugar, no sweeteners and no artificial additives, relying…"
-  },
-  {
-   "id": "80958",
-   "title": "Liv Health",
-   "url": "https://fontsinuse.com/uses/80958/liv-health",
-   "date": "2026-10-24T08:28:31.000Z",
-   "author": "Evan Deterling",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "248120",
-     "name": "Newsam",
-     "url": "https://fontsinuse.com/typefaces/248120/newsam",
-     "sample": "https://assets.fontsinuse.com/static/samples/19/18014/440/4/69dfe940/newsam.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/308/307862/upto-700xauto/6ad7d2a1/estradiol.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307863/upto-700xauto/6ad7d2b5/methylene-blue.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307864/upto-700xauto/6ad7d2cb/liv-semaglutide.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307865/upto-700xauto/6ad7d2d8/minoxidil-tretinoin.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307867/upto-700xauto/6ad7d324/glutathione.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/308/307868/upto-700xauto/6ad7d35b/l-carnitine.jpeg"
-   ],
-   "excerpt": "New product range launch for Liv Health with packaging design featuring Newsam as a brand signature sans-serif."
-  },
-  {
-   "id": "80528",
-   "title": "Acru",
-   "url": "https://fontsinuse.com/uses/80528/acru",
-   "date": "2026-10-24T08:25:49.000Z",
-   "author": "Hrvoje Živčić",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "206741",
-     "name": "Ergon",
-     "url": "https://fontsinuse.com/typefaces/206741/ergon",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10361/440/4/630e8488/ergon.png"
-    },
-    {
-     "id": "184604",
-     "name": "Aeonik Mono",
-     "url": "https://fontsinuse.com/typefaces/184604/aeonik-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9635/440/4/621e0d2b/aeonik-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305826/upto-700xauto/6ac3d506/7_bb6975c8c3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305827/upto-700xauto/6ac3d4ba/6_4c124c7005.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305828/upto-700xauto/6ac3d4cf/TTM_ACRU_7_e4f9cb0dc9.gif",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305829/upto-700xauto/6ac3d737/TTM_ACRU_11_5c32a45291.jpeg"
-   ],
-   "excerpt": "Acru is the decor atelier of thread painter Amelia Dennigan, whose work blurs the lines between textile, painting and personal memory."
-  },
-  {
-   "id": "80395",
-   "title": "Melissa Auf der Maur – My ’90s Rock Photographs exhibition catalog",
-   "url": "https://fontsinuse.com/uses/80395/melissa-auf-der-maur-my-90s-rock-photographs-",
-   "date": "2026-10-24T04:58:00.000Z",
-   "author": "Alina Skyson",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "143575",
-     "name": "Nein",
-     "url": "https://fontsinuse.com/typefaces/143575/nein",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7843/440/4/6026b0e4/nein.png"
-    },
-    {
-     "id": "86662",
-     "name": "Rhymes",
-     "url": "https://fontsinuse.com/typefaces/86662/rhymes",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5027/440/4/5bcb35c0/rhymes.png"
-    },
-    {
-     "id": "79460",
-     "name": "ABC Diatype",
-     "url": "https://fontsinuse.com/typefaces/79460/abc-diatype",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4584/440/4/5ee9bf2f/abc-diatype.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305230/upto-700xauto/6abc88df/1%20MAdM-1_3200_rev.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305241/upto-700xauto/6abc8a8f/12%20MAdM-18_3200_REV.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305231/upto-700xauto/6abc8a8f/2%20MAdM-2_3200.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305232/upto-700xauto/6abc8a8b/3%20MAdM-2up.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305233/upto-700xauto/6abc8a8b/4%20MAdM-4_3200_v3.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305234/upto-700xauto/6abc8a87/5%20MAdM-8_3200.jpeg"
-   ],
-   "excerpt": "As the bass player for the iconic ’90s alternative rock bands Hole and Smashing Pumpkins , Melissa Auf der Maur toured the world, documenting life backstage, onstage and in the crowd."
-  },
-  {
-   "id": "80462",
-   "title": "Nurture",
-   "url": "https://fontsinuse.com/uses/80462/nurture",
-   "date": "2026-10-24T03:16:00.000Z",
-   "author": "Mark Forscher",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "240623",
-     "name": "Marund",
-     "url": "https://fontsinuse.com/typefaces/240623/marund",
-     "sample": "https://assets.fontsinuse.com/static/samples/15/14432/440/4/675823d2/marund.png"
-    },
-    {
-     "id": "237491",
-     "name": "Geist Mono",
-     "url": "https://fontsinuse.com/typefaces/237491/geist-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13964/440/4/66e999a3/geist-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305571/upto-700xauto/6abfc7a6/nurture-og-image.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305574/upto-700xauto/6adcf5a5/nurture-brand-imagery.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305575/upto-700xauto/6adcf5a8/nurture-accelerated-adaptation-design-system.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305572/upto-700xauto/6adcf5a8/nurture-logo-system.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305573/upto-700xauto/6adcf5a8/nurture-typography.webp",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305576/upto-700xauto/6abfc7a6/nurture-editorial-01.webp"
-   ],
-   "excerpt": "Nurture builds the infrastructure for epigenomics – the science of the chemical tags and structural changes across a genome that control gene expression without altering the DNA beneath them. Its tools read the epigenome, software interprets it, and…"
-  },
-  {
-   "id": "80434",
-   "title": "Usages du bambou japonais",
-   "url": "https://fontsinuse.com/uses/80434/usages-du-bambou-japonais",
-   "date": "2026-10-23T10:48:42.000Z",
-   "author": "Proof of Words",
-   "staffPick": true,
-   "typefaces": [
-    {
-     "id": "229327",
-     "name": "PoW Garnier",
-     "url": "https://fontsinuse.com/typefaces/229327/pow-garnier",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11964/440/4/674de440/pow-garnier.png"
-    },
-    {
-     "id": "48061",
-     "name": "IBM Plex Mono",
-     "url": "https://fontsinuse.com/typefaces/48061/ibm-plex-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/5/4059/440/4/62d98dac/ibm-plex-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305338/upto-700xauto/6abe2a43/garnier-inuse_bamboo_01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305339/upto-700xauto/6abe2a66/garnier-inuse_bamboo_02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305340/upto-700xauto/6abe2a47/garnier-inuse_bamboo_03.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305341/upto-700xauto/6abe2a48/garnier-inuse_bamboo_04.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305342/upto-700xauto/6abe2a49/garnier-inuse_bamboo_05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305343/upto-700xauto/6abe2a4a/garnier-inuse_bamboo_06.jpeg"
-   ],
-   "excerpt": "Usages du bambou japonais (“applications of Japanese bamboo”) is the fourth volume in a series of exhibition catalogues dedicated to Japanese arts and crafts, designed as part of the Exhibition construction course in the “Master 2 Patrimoine culturel et…"
   }
  ]
 }
