@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-29T16:29:08.441Z",
+ "updated": "2026-12-30T16:15:12.603Z",
  "day": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "picks": [
-   "195459",
-   "250415",
-   "230859",
-   "10507",
-   "233653",
-   "1143",
-   "4101",
-   "113763",
-   "183835"
+   "250302",
+   "156192",
+   "124062",
+   "130247",
+   "250563",
+   "243123",
+   "186146",
+   "247548",
+   "7195"
   ]
  },
  "history": [
-  {
-   "date": "2026-11-29",
-   "picks": [
-    "242594",
-    "210364",
-    "229542",
-    "245069",
-    "231307",
-    "250302",
-    "133120",
-    "250336",
-    "232874"
-   ]
-  },
   {
    "date": "2026-11-30",
    "picks": [
@@ -434,9 +420,180 @@
     "113763",
     "183835"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "picks": [
+    "250302",
+    "156192",
+    "124062",
+    "130247",
+    "250563",
+    "243123",
+    "186146",
+    "247548",
+    "7195"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82408",
+   "title": "Frankie Paul – Live & Love album art",
+   "url": "https://fontsinuse.com/uses/82408/frankie-paul-live-and-love-album-art",
+   "date": "2026-12-30T10:45:43.000Z",
+   "author": "Jakob Maser",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "35",
+     "name": "Franklin Gothic",
+     "url": "https://fontsinuse.com/typefaces/35/franklin-gothic",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7745/440/4/600bc9f1/franklin-gothic.png"
+    },
+    {
+     "id": "1683",
+     "name": "ITC Benguiat Gothic",
+     "url": "https://fontsinuse.com/typefaces/1683/itc-benguiat-gothic",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1683/400/4/6b34e0d8/itc-benguiat-gothic.png"
+    },
+    {
+     "id": "44",
+     "name": "Helvetica",
+     "url": "https://fontsinuse.com/typefaces/44/helvetica",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
+    },
+    {
+     "id": "72590",
+     "name": "Theme",
+     "url": "https://fontsinuse.com/typefaces/72590/theme",
+     "sample": "https://assets.fontsinuse.com/static/samples/5/4119/440/4/5a290f3e/theme.png"
+    },
+    {
+     "id": "238093",
+     "name": "Univers",
+     "url": "https://fontsinuse.com/typefaces/238093/univers-selectric",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14116/440/4/6706e1e8/univers-selectric.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315068/upto-700xauto/6b34d703/frankie-paul--live-and-love--a.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315069/upto-700xauto/6b282be7/frankie-paul--live-and-love-b.jpeg"
+   ],
+   "excerpt": "Designed by Orville “Bagga” Case of StudioCase, the sleeve for Frankie Paul ’s Live & Love , released on VP Records and produced by King Jammy, features an eclectic mix of sans-serif typefaces."
+  },
+  {
+   "id": "81254",
+   "title": "Men at Work – Business as Usual album art",
+   "url": "https://fontsinuse.com/uses/81254/men-at-work-business-as-usual-album-art",
+   "date": "2026-12-30T10:42:27.000Z",
+   "author": "ronin",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "7718",
+     "name": "Trooper Roman",
+     "url": "https://fontsinuse.com/typefaces/7718/trooper-roman",
+     "sample": "https://assets.fontsinuse.com/static/renders/101/7718/400/4/6b34e014/trooper-roman.png"
+    },
+    {
+     "id": "7683",
+     "name": "Quicksilver",
+     "url": "https://fontsinuse.com/typefaces/7683/quicksilver",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/298/440/4/664a15ab/quicksilver.png"
+    },
+    {
+     "id": "31705",
+     "name": "Akzidenz-Grotesk Condensed",
+     "url": "https://fontsinuse.com/typefaces/31705/akzidenz-grotesk-condensed",
+     "sample": "https://assets.fontsinuse.com/static/samples/1/895/440/4/570e2072/akzidenz-grotesk-condensed.png"
+    },
+    {
+     "id": "1247",
+     "name": "Glaser Stencil",
+     "url": "https://fontsinuse.com/typefaces/1247/glaser-stencil",
+     "sample": "https://assets.fontsinuse.com/static/renders/2/1247/400/4/6b34e014/glaser-stencil.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315010/upto-700xauto/6b26bc07/lp_business-as-usual_men-at-work_0000.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315011/upto-700xauto/6b26bc08/lp_business-as-usual_men-at-work_0001.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315012/upto-700xauto/6b26bc0a/lp_business-as-usual_men-at-work_0002.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315013/upto-700xauto/6b26bc0c/lp_business-as-usual_men-at-work_0003.jpeg"
+   ],
+   "excerpt": "Business as Usual is the debut album by Men at Work under CBS in Australia (1981) and Columbia in the United States (1982). It contains the chart-toppers “ Who Can It Be Now? ” and “ Down Under ”."
+  },
+  {
+   "id": "64488",
+   "title": "Tchaikovsky Favorites album art",
+   "url": "https://fontsinuse.com/uses/64488/tchaikovsky-favorites-album-art",
+   "date": "2026-12-30T09:57:59.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "40359",
+     "name": "Greco Adornado",
+     "url": "https://fontsinuse.com/typefaces/40359/greco-adornado",
+     "sample": "https://assets.fontsinuse.com/static/renders/43/40359/400/4/6b34d5a8/greco-adornado.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/242/241751/upto-700xauto/6b34d5b8/54118574930_cf10554a08_4k.jpeg",
+    "https://assets.fontsinuse.com/static/use-media-items/246/245135/upto-700xauto/69b5f349/tschaikovsky-favorites_pyotr-ilyich-tchaikovsky.jpeg"
+   ],
+   "excerpt": "This album with favorite compositions by Tchaikovsky was recorded by the Viennese Symphonic Orchestra and released around 1953 by Plymouth Records . Otto Rado ’s cover design combines an illustrated skyline of Eastern European folk architecture with…"
+  },
+  {
+   "id": "82527",
+   "title": "Meddmia – “Unfriendly Hater” (feat. Hatsune Miku and KAFU) lyrics video",
+   "url": "https://fontsinuse.com/uses/82527/meddmia-unfriendly-hater-feat-hatsune-miku-an",
+   "date": "2026-12-30T09:57:54.000Z",
+   "author": "Yuliadhi Wicaksono",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "248417",
+     "name": "Vdl Lineg",
+     "url": "https://fontsinuse.com/typefaces/248417/vdl-lineg",
+     "sample": "https://assets.fontsinuse.com/static/samples/19/18395/440/4/6a1d5573/vdl-lineg.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315491/upto-700xauto/6b2f21f4/Screenshot%20%2825%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315492/upto-700xauto/6b2f2204/Screenshot%20%2826%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315493/upto-700xauto/6b2f2210/Screenshot%20%2827%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315494/upto-700xauto/6b2f2257/Screenshot%20%2828%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315495/upto-700xauto/6b2f2261/Screenshot%20%2829%29.png",
+    "https://assets.fontsinuse.com/static/use-media-items/316/315496/upto-700xauto/6b2f226f/Screenshot%20%2830%29.png"
+   ],
+   "excerpt": "“絶対敵対メチャキライヤー” (“Unfriendly Hater”) is a Japanese song produced by Meddmia featuring Hatsune Miku and KAFU, released on 23 April 2022 with video clip illustration by WOOMA and Arusechika . The typeface used for the Japanese lyrics is the retro-styled Showa…"
+  },
+  {
+   "id": "81774",
+   "title": "Bossa playlist",
+   "url": "https://fontsinuse.com/uses/81774/bossa-playlist",
+   "date": "2026-12-30T08:54:00.000Z",
+   "author": "Mark van Leeuwen",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "237769",
+     "name": "Cortese Sans",
+     "url": "https://fontsinuse.com/typefaces/237769/cortese-sans",
+     "sample": "https://assets.fontsinuse.com/static/samples/15/14014/440/4/66f13926/cortese-sans.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/312/311872/upto-700xauto/6b048def/7a1007216740675-Y3JvcCw3MTcsNTYxLDM0MSwxMTM.png",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311878/upto-700xauto/6b048dfc/3710fe216740675-67869c5e33847.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311875/upto-700xauto/6b048e00/7dcae1216740675-678552df2f7bb.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311877/upto-700xauto/6b048e78/3283db216740675-6785504cb6141.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311886/upto-700xauto/6b048f14/4a6676216740675-67855048c6c70.webp",
+    "https://assets.fontsinuse.com/static/use-media-items/312/311885/upto-700xauto/6b048f14/538f31216740675-6787bb8cb01d2.webp"
+   ],
+   "excerpt": "“Bossa” is a vibrant playlist that celebrates the irresistible Brazilian combination of jazz and samba. Drawing inspiration from Bossa Nova classic album covers, the visual identity system highlights artists with modular and adaptable frames that visually…"
+  },
   {
    "id": "82104",
    "title": "The Mountain Goats at The Fillmore poster series",
@@ -566,8 +723,8 @@
   },
   {
    "id": "82133",
-   "title": "Edward Scissorhands movie posters and title sequence",
-   "url": "https://fontsinuse.com/uses/82133/edward-scissorhands-movie-posters-and-title-s",
+   "title": "Edward Scissorhands movie poster and title sequence",
+   "url": "https://fontsinuse.com/uses/82133/edward-scissorhands-movie-poster-and-title-se",
    "date": "2026-12-29T11:49:30.000Z",
    "author": "Kenneth Irvine",
    "staffPick": true,
@@ -19266,170 +19423,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/306/305743/upto-700xauto/6ac35fde/6-GalerieCarpeaux-Marqueterie-PhotoDeniseMerlette_2026.jpeg"
    ],
    "excerpt": "EB Reklame is a contemporary redesign of Windsor , a typeface from the early 20th century, particularly associated with the Art Nouveau movement. My idea behind the publication of EB Reklame is to look at Windsor with fresh eyes, stripping it back and…"
-  },
-  {
-   "id": "80492",
-   "title": "Ami Ami",
-   "url": "https://fontsinuse.com/uses/80492/ami-ami-1",
-   "date": "2026-10-25T13:51:00.000Z",
-   "author": "ToStudio",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "160541",
-     "name": "ToTemper",
-     "url": "https://fontsinuse.com/typefaces/160541/to-temper",
-     "sample": "https://assets.fontsinuse.com/static/samples/9/8342/440/4/671ba88c/to-temper.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305699/upto-700xauto/6ac23dc6/towebsite1535.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305698/upto-700xauto/6ac23dc9/to_guidelines_v214.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305697/upto-700xauto/6ac23dcc/to_guidelines_v210.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305696/upto-700xauto/6ac23dd0/to_guidelines_v213.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305695/upto-700xauto/6ac23dcf/to_guidelines_v212.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305700/upto-700xauto/6ac23e23/to_guidelines_v211.jpeg"
-   ],
-   "excerpt": "AmiAmi is a swiss brand founded by Jean-Sébastien Amiguet, whose purpose is to support the work of local independent industrial designers by producing their objects in limited editions. It is a passion-driven project in which all the profits are reinvested…"
-  },
-  {
-   "id": "80517",
-   "title": "Pryce Digital portfolio website",
-   "url": "https://fontsinuse.com/uses/80517/pryce-digital-portfolio-website",
-   "date": "2026-10-25T13:50:30.000Z",
-   "author": "Graham Sissons",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "194847",
-     "name": "Martian Mono",
-     "url": "https://fontsinuse.com/typefaces/194847/martian-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13012/440/4/65d890e8/martian-mono.png"
-    },
-    {
-     "id": "237491",
-     "name": "Geist Mono",
-     "url": "https://fontsinuse.com/typefaces/237491/geist-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13964/440/4/66e999a3/geist-mono.png"
-    },
-    {
-     "id": "237493",
-     "name": "Geist Sans",
-     "url": "https://fontsinuse.com/typefaces/237493/geist-sans",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13965/440/4/66e99a43/geist-sans.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305783/upto-700xauto/6ac382c7/fiu-1-hero-2000w.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305784/upto-700xauto/6ac382c8/fiu-2-manifesto-2000w.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305785/upto-700xauto/6ac382ca/fiu-3-commitments-2000w.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305786/upto-700xauto/6ade08d9/fiu-4-studio-2000w.png"
-   ],
-   "excerpt": "Pryce Digital is a Melbourne studio that hand-codes websites for Australian and New Zealand businesses. The site reads like a specification sheet: near-black ink, one hazard-yellow accent, Martian Mono headlines over Geist Sans body copy and a faint…"
-  },
-  {
-   "id": "80500",
-   "title": "Carter Ogunsola portfolio website",
-   "url": "https://fontsinuse.com/uses/80500/carter-ogunsola-portfolio-website",
-   "date": "2026-10-25T13:33:28.000Z",
-   "author": "Carter Ogunsola",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "167746",
-     "name": "ABC Oracle",
-     "url": "https://fontsinuse.com/typefaces/167746/abc-oracle",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9097/440/4/617d3b6a/abc-oracle.png"
-    },
-    {
-     "id": "232952",
-     "name": "Neue Montreal Mono",
-     "url": "https://fontsinuse.com/typefaces/232952/neue-montreal-mono",
-     "sample": "https://assets.fontsinuse.com/static/samples/13/12935/440/4/65c349b9/neue-montreal-mono.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305727/upto-700xauto/6ac2d238/01-home--desk-dark.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305728/upto-700xauto/6ac2d239/02-about--desk-dark.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305729/upto-700xauto/6ac2d239/03-studio--desk-light.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305730/upto-700xauto/6ac2d23a/04-contact--desk-light.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305731/upto-700xauto/6ac2d23a/05-writing--desk-dark.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305732/upto-700xauto/6ade0536/06-lab--desk-dark.jpeg"
-   ],
-   "excerpt": "My portfolio website is built like a print shop. ABC Oracle carries everything you read on the site, from the big page titles down to the body copy. Neue Montreal Mono only shows up where something is being measured or typed: the header readout with the…"
-  },
-  {
-   "id": "80459",
-   "title": "The Sense of Beauty: Six Centuries of Painting from Museo de Arte de Ponce",
-   "url": "https://fontsinuse.com/uses/80459/the-sense-of-beauty-six-centuries-of-painting",
-   "date": "2026-10-25T13:12:03.000Z",
-   "author": "Yorlmar Campos",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "229972",
-     "name": "Atlante Display",
-     "url": "https://fontsinuse.com/typefaces/229972/atlante-display",
-     "sample": "https://assets.fontsinuse.com/static/renders/75/229972/400/4/6ade0024/atlante-display.png"
-    },
-    {
-     "id": "229991",
-     "name": "Atlante Text",
-     "url": "https://fontsinuse.com/typefaces/229991/atlante-text",
-     "sample": "https://assets.fontsinuse.com/static/renders/75/229991/400/4/6ade0024/atlante-text.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305554/upto-700xauto/6ade0038/atlante-tsob-01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305555/upto-700xauto/6abfbeae/atlante-tsob-02.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305558/upto-700xauto/6ade0985/atlante-tsob-05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305559/upto-700xauto/6abfbeb8/atlante-tsob-06.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305560/upto-700xauto/6abfbeee/atlante-tsob-07.jpeg"
-   ],
-   "excerpt": "Drawn from the Museo de Arte de Ponce , The Sense of Beauty brings together celebrated works by leading European and North American artists. Visitors will encounter paintings by masters ranging from Lucas Cranach the Elder and Peter Paul Rubens to…"
-  },
-  {
-   "id": "80449",
-   "title": "Découvrez Lessines",
-   "url": "https://fontsinuse.com/uses/80449/decouvrez-lessines",
-   "date": "2026-10-25T13:02:22.000Z",
-   "author": "Pascal Liénard",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "41049",
-     "name": "Stratos",
-     "url": "https://fontsinuse.com/typefaces/41049/stratos",
-     "sample": "https://assets.fontsinuse.com/static/samples/3/2255/440/4/570e215d/stratos.png"
-    },
-    {
-     "id": "47752",
-     "name": "Heading",
-     "url": "https://fontsinuse.com/typefaces/47752/heading",
-     "sample": "https://assets.fontsinuse.com/static/samples/10/9711/440/4/6234749b/heading.png"
-    },
-    {
-     "id": "3097",
-     "name": "Supria Sans",
-     "url": "https://fontsinuse.com/typefaces/3097/supria-sans",
-     "sample": "https://assets.fontsinuse.com/static/renders/4/3097/400/4/6addfddf/supria-sans.png"
-    },
-    {
-     "id": "32441",
-     "name": "Astloch",
-     "url": "https://fontsinuse.com/typefaces/32441/astloch",
-     "sample": "https://assets.fontsinuse.com/static/samples/2/1310/440/4/570e20b9/astloch.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305500/upto-700xauto/6addfc74/pascallienard_Decouvrez-Lessines_HNDR_0013.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305489/upto-700xauto/6addfc74/pascallienard_Decouvrez-Lessines_HNDR_0002.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305499/upto-700xauto/6addfc74/pascallienard_Decouvrez-Lessines_HNDR_0012.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305490/upto-700xauto/6addfc74/pascallienard_Decouvrez-Lessines_HNDR_0003.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305492/upto-700xauto/6addfc74/pascallienard_Decouvrez-Lessines_HNDR_0005.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305495/upto-700xauto/6addfc75/pascallienard_Decouvrez-Lessines_HNDR_0008.jpeg"
-   ],
-   "excerpt": "Découvrez Lessines (“Discover Lessines”) is a 54-page walking guide to the Belgian town of Lessines, initiated by the Hôpital Notre-Dame à la Rose and published in February 2022 in French and Dutch editions. Two routes lead the reader through the town's…"
   }
  ]
 }
