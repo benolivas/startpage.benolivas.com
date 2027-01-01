@@ -1,34 +1,20 @@
 {
- "updated": "2026-12-31T16:19:12.295Z",
+ "updated": "2027-01-01T16:36:23.805Z",
  "day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "picks": [
-   "250442",
-   "159408",
-   "218787",
-   "139321",
-   "247697",
-   "15484",
-   "5094",
-   "32696",
-   "45942"
+   "236362",
+   "12",
+   "168710",
+   "6789",
+   "54012",
+   "250292",
+   "7385",
+   "7277",
+   "248524"
   ]
  },
  "history": [
-  {
-   "date": "2026-12-01",
-   "picks": [
-    "168710",
-    "3483",
-    "6789",
-    "250292",
-    "236362",
-    "12",
-    "54012",
-    "210409",
-    "217443"
-   ]
-  },
   {
    "date": "2026-12-03",
    "picks": [
@@ -434,9 +420,177 @@
     "32696",
     "45942"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "picks": [
+    "236362",
+    "12",
+    "168710",
+    "6789",
+    "54012",
+    "250292",
+    "7385",
+    "7277",
+    "248524"
+   ]
   }
  ],
  "uses": [
+  {
+   "id": "82634",
+   "title": "The American Furniture Co. bicycles ad",
+   "url": "https://fontsinuse.com/uses/82634/the-american-furniture-co-bicycles-ad",
+   "date": "2027-01-01T14:54:08.000Z",
+   "author": "fangly",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "209843",
+     "name": "Makart",
+     "url": "https://fontsinuse.com/typefaces/209843/makart",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10501/440/4/63395704/makart.png"
+    },
+    {
+     "id": "6032",
+     "name": "Spiral",
+     "url": "https://fontsinuse.com/typefaces/6032/spiral",
+     "sample": "https://assets.fontsinuse.com/static/samples/11/10096/440/4/62b6d88d/spiral.png"
+    },
+    {
+     "id": "44987",
+     "name": "Erratick",
+     "url": "https://fontsinuse.com/typefaces/44987/erratick",
+     "sample": "https://assets.fontsinuse.com/static/samples/10/9954/440/4/628d06d0/erratick.png"
+    },
+    {
+     "id": "251145",
+     "name": "Gothic No. 9",
+     "url": "https://fontsinuse.com/typefaces/251145/gothic-no-9",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19853/440/4/6b37bd5e/gothic-no-9.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315815/upto-700xauto/6b37be5e/roadbookofboston00unde_0018.jpeg"
+   ],
+   "excerpt": "This advertisement for bicycles from The American Furniture Co. was published in the seventh edition of Road Book of Boston and Vicinity in 1893."
+  },
+  {
+   "id": "81226",
+   "title": "Social Party at Beck’s Hall ticket",
+   "url": "https://fontsinuse.com/uses/81226/social-party-at-beck-s-hall-ticket",
+   "date": "2027-01-01T14:53:07.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "250503",
+     "name": "Ornamented",
+     "url": "https://fontsinuse.com/typefaces/250503/ornamented-msandj",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19397/440/4/6ad4a76a/ornamented-msandj.png"
+    },
+    {
+     "id": "247230",
+     "name": "Argentine",
+     "url": "https://fontsinuse.com/typefaces/247230/argentine",
+     "sample": "https://assets.fontsinuse.com/static/samples/18/17919/440/4/69c5044a/argentine.png"
+    },
+    {
+     "id": "251148",
+     "name": "Gothic Extended",
+     "url": "https://fontsinuse.com/typefaces/251148/gothic-extended-msandj",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19852/440/4/6b37b775/gothic-extended-msandj.png"
+    },
+    {
+     "id": "251150",
+     "name": "Script",
+     "url": "https://fontsinuse.com/typefaces/251150/script-msandj",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19851/440/4/6b37b2c9/script-msandj.png"
+    },
+    {
+     "id": "161135",
+     "name": "Marble Heart",
+     "url": "https://fontsinuse.com/typefaces/161135/marble-heart",
+     "sample": "https://assets.fontsinuse.com/static/samples/9/8365/440/4/60ce4eef/marble-heart.png"
+    },
+    {
+     "id": "4970",
+     "name": "Modern/Scotch",
+     "url": "https://fontsinuse.com/typefaces/4970/modern-and-scotch",
+     "sample": "https://assets.fontsinuse.com/static/renders/5/4970/400/4/6b37bdd4/modern-and-scotch.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/310/309223/upto-700xauto/6b37be53/55620325413_2c9e7767cc_c.jpeg"
+   ],
+   "excerpt": "A complimentary ticket for a social party at Beck’s Hall on February 22, 1867. The occasion may have been a celebration of Washington’s Birthday , but I haven’t been able to determine the location of Beck’s Hall."
+  },
+  {
+   "id": "44571",
+   "title": "Die besten Glückwünsche zum neuen Jahr 1951",
+   "url": "https://fontsinuse.com/uses/44571/die-besten-glueckwuensche-zum-neuen-jahr-1951",
+   "date": "2026-12-31T22:56:00.000Z",
+   "author": "Florian Hardwig",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "221057",
+     "name": "Civilité",
+     "url": "https://fontsinuse.com/typefaces/221057/civilite",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19849/440/4/6b3696af/civilite.png"
+    },
+    {
+     "id": "7209",
+     "name": "Fleischmann",
+     "url": "https://fontsinuse.com/typefaces/7209/fleischmann",
+     "sample": "https://assets.fontsinuse.com/static/samples/20/19850/440/4/6b369cc0/fleischmann.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/155/154854/upto-700xauto/6b36a415/af692ee762c865c43b1f1a2f3fa70121.jpeg"
+   ],
+   "excerpt": "Jan and Edith Tschichold are sending their best wishes for the New Year!"
+  },
+  {
+   "id": "14198",
+   "title": "Moxon Chappel invitation",
+   "url": "https://fontsinuse.com/uses/14198/moxon-chappel-invitation",
+   "date": "2026-12-31T19:18:18.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "16530",
+     "name": "Civilite Atf",
+     "url": "https://fontsinuse.com/typefaces/16530/civilite-atf",
+     "sample": "https://assets.fontsinuse.com/static/renders/21/16530/400/4/6b36aa7b/civilite-atf.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/112/111992/upto-700xauto/69b55645/tumblr_o9v0u7f4t51ro8qo5o1_1280.jpeg"
+   ],
+   "excerpt": "Invitation to the Moxon Chappel meeting held at Philoxenia Press in late August of 2016. The format is about 7″x7″. It is set in 18 point ATF Civilité , printed in dark brown, with 18 point Bixler #397 borders. The device is from the McKellar, Smiths &…"
+  },
+  {
+   "id": "82599",
+   "title": "The Clash – “London Calling” single cover",
+   "url": "https://fontsinuse.com/uses/82599/the-clash-london-calling-single-cover",
+   "date": "2026-12-31T19:00:22.000Z",
+   "author": "",
+   "staffPick": false,
+   "typefaces": [
+    {
+     "id": "35",
+     "name": "Franklin Gothic",
+     "url": "https://fontsinuse.com/typefaces/35/franklin-gothic",
+     "sample": "https://assets.fontsinuse.com/static/samples/8/7745/440/4/600bc9f1/franklin-gothic.png"
+    }
+   ],
+   "images": [
+    "https://assets.fontsinuse.com/static/use-media-items/316/315724/upto-700xauto/6b35133f/55731433268_1b2dd6493f_k.jpeg"
+   ],
+   "excerpt": "Picture sleeve for “ London Calling ” b/w “ Armageddon Time ”, released 7 December 1979. “The Clash” is in Franklin Gothic Extra Condensed , the song name is custom scipt lettering. Illustration by Ray Lowry ( 1944–2008)."
+  },
   {
    "id": "82408",
    "title": "Frankie Paul – Live & Love album art",
@@ -19274,155 +19428,6 @@
     "https://assets.fontsinuse.com/static/use-media-items/293/292711/upto-700xauto/6a185ca7/7.jpeg"
    ],
    "excerpt": "Garage Bentivoglio 2023–2026 documents the first three years of Garage Bentivoglio, a street-facing exhibition space embedded in Palazzo Bentivoglio , Bologna, conceived as a place of encounter between the collection, the city, and its passers-by."
-  },
-  {
-   "id": "78170",
-   "title": "Bisou Festival 2022 poster",
-   "url": "https://fontsinuse.com/uses/78170/bisou-festival-2022-poster",
-   "date": "2026-10-26T08:14:52.000Z",
-   "author": "Ilya Naumoff",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "147517",
-     "name": "Factor A",
-     "url": "https://fontsinuse.com/typefaces/147517/factor-a",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7582/440/4/5fd2397c/factor-a.png"
-    },
-    {
-     "id": "109876",
-     "name": "Cako",
-     "url": "https://fontsinuse.com/typefaces/109876/cako",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5970/440/4/5d889a86/cako.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/295/294142/upto-700xauto/6a28249b/651788417_18074120957171952_2418925121393445227_n.jpeg"
-   ],
-   "excerpt": "Studio OUAM worked with La Nef Angoulême to design a new visual identity for Bisou Festival . The identity changes completely each year. This poster is from the 2022/23 edition."
-  },
-  {
-   "id": "79056",
-   "title": "Auctor",
-   "url": "https://fontsinuse.com/uses/79056/auctor",
-   "date": "2026-10-26T08:06:23.000Z",
-   "author": "Store Norske Skriftkompani",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "217860",
-     "name": "Store Norske Skandia",
-     "url": "https://fontsinuse.com/typefaces/217860/store-norske-skandia",
-     "sample": "https://assets.fontsinuse.com/static/samples/12/11235/440/4/640076d4/store-norske-skandia.png"
-    },
-    {
-     "id": "243123",
-     "name": "Season Mix",
-     "url": "https://fontsinuse.com/typefaces/243123/season-mix",
-     "sample": "https://assets.fontsinuse.com/static/samples/16/15058/440/4/67fc1d17/season-mix.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305439/upto-700xauto/6abf6ffe/7.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305434/upto-700xauto/6abf6feb/2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305433/upto-700xauto/6abf6fe1/1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305436/upto-700xauto/6abf6fe0/4.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305438/upto-700xauto/6abf6fe0/6.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305437/upto-700xauto/6abf6fe1/5.jpeg"
-   ],
-   "excerpt": "Auctor is an AI software platform for professional-services teams and system integrators. The website presents the product as a shared system for managing software implementations from initial sales conversations through delivery and ongoing project work."
-  },
-  {
-   "id": "80514",
-   "title": "Just Spaghetti no Regretti",
-   "url": "https://fontsinuse.com/uses/80514/just-spaghetti-no-regretti",
-   "date": "2026-10-26T06:53:00.000Z",
-   "author": "Andreas Gnass",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "47727",
-     "name": "GT Super Display",
-     "url": "https://fontsinuse.com/typefaces/47727/gt-super-display",
-     "sample": "https://assets.fontsinuse.com/static/samples/4/3963/440/4/59cb7b2f/gt-super-display.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305821/upto-700xauto/6adf152b/U9ers_00.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305825/upto-700xauto/6adf1538/_MG_3178-1.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305822/upto-700xauto/6ac3d3e9/U9ers_05.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306080/upto-700xauto/6ac65420/U9ers_04sm.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/307/306081/upto-700xauto/6ac65422/U9ers_09sm.jpeg"
-   ],
-   "excerpt": "Teams calls, Zoom calls, meetings – one after another. Screen time keeps growing, while working together has never been easier. But something gets lost along the way: the unexpected perspectives that come from actually being in the same room."
-  },
-  {
-   "id": "80511",
-   "title": "Of Soil & Smoke: Recipes and Stories from Georgia",
-   "url": "https://fontsinuse.com/uses/80511/of-soil-and-smoke-recipes-and-stories-from-ge",
-   "date": "2026-10-25T14:15:26.000Z",
-   "author": "gestalten",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "196497",
-     "name": "Ortica Angular",
-     "url": "https://fontsinuse.com/typefaces/196497/ortica-angular",
-     "sample": "https://assets.fontsinuse.com/static/samples/11/10017/440/4/6623c484/ortica-angular.png"
-    },
-    {
-     "id": "104204",
-     "name": "Ortica Linear",
-     "url": "https://fontsinuse.com/typefaces/104204/ortica-linear",
-     "sample": "https://assets.fontsinuse.com/static/samples/6/5765/440/4/6623c62c/ortica-linear.png"
-    },
-    {
-     "id": "44",
-     "name": "Helvetica",
-     "url": "https://fontsinuse.com/typefaces/44/helvetica",
-     "sample": "https://assets.fontsinuse.com/static/samples/8/7433/440/4/67af27e7/helvetica.png"
-    },
-    {
-     "id": "130247",
-     "name": "Sacred Letter",
-     "url": "https://fontsinuse.com/typefaces/130247/sacred-letter",
-     "sample": "https://assets.fontsinuse.com/static/renders/140/130247/400/4/6ade0eff/sacred-letter.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305750/upto-700xauto/6ade0f13/GOCOB_1.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305751/upto-700xauto/6ac3664d/GOCOB_2.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305752/upto-700xauto/6ac36d96/Screenshot%202026-10-05%20at%2010-57-12.png",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305760/upto-700xauto/6ac3703c/DSCF0641.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305762/upto-700xauto/6ac370b9/DSCF0631.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305763/upto-700xauto/6ac370d8/DSCF0629.jpeg"
-   ],
-   "excerpt": "Of Soil & Smoke: Recipes and Stories from Georgia was authored by Anano Itriashvili and edited by Ia Dzagania, Iris Hempelmann, and François-Luc Giraldeau, and published by Gestalten ."
-  },
-  {
-   "id": "80507",
-   "title": "Marqueterie: nouvelles perspectives sur un savoir-faire",
-   "url": "https://fontsinuse.com/uses/80507/marqueterie-nouvelles-perspectives-sur-un-s-2",
-   "date": "2026-10-25T14:07:35.000Z",
-   "author": "Électro Bibliothèque",
-   "staffPick": false,
-   "typefaces": [
-    {
-     "id": "235050",
-     "name": "EB Reklame",
-     "url": "https://fontsinuse.com/typefaces/235050/eb-reklame",
-     "sample": "https://assets.fontsinuse.com/static/samples/14/13506/440/4/66708935/eb-reklame.png"
-    }
-   ],
-   "images": [
-    "https://assets.fontsinuse.com/static/use-media-items/306/305738/upto-700xauto/6ac35fc1/1-GalerieCarpeaux-Marqueterie-PhotoDeniseMerlette_2026.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305739/upto-700xauto/6ac35fca/2-EB-Reklame-FIU-RL-Affiche-01.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305740/upto-700xauto/6ac35fce/3-GalerieCarpeaux-Marqueterie-PhotoDeniseMerlette_2026.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305741/upto-700xauto/6ac35fd5/4-GalerieCarpeaux-Marqueterie-PhotoDeniseMerlette_2026.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305742/upto-700xauto/6ac35fd9/5-EB-Reklame-FIU-RL-Affiche-2.jpeg",
-    "https://assets.fontsinuse.com/static/use-media-items/306/305743/upto-700xauto/6ac35fde/6-GalerieCarpeaux-Marqueterie-PhotoDeniseMerlette_2026.jpeg"
-   ],
-   "excerpt": "EB Reklame is a contemporary redesign of Windsor , a typeface from the early 20th century, particularly associated with the Art Nouveau movement. My idea behind the publication of EB Reklame is to look at Windsor with fresh eyes, stripping it back and…"
   }
  ]
 }
